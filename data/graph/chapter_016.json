@@ -1,0 +1,1096 @@
+{
+  "chapter": 16,
+  "chapter_name": "第十六回",
+  "entities": [
+    {
+      "name": "管夷吾",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "管仲",
+          "仲父"
+        ],
+        "title": [
+          "相国",
+          "大宰"
+        ],
+        "gender": "男",
+        "description": "齐国杰出政治家、军事家、经济学家，法家先驱，辅佐齐桓公成就霸业的核心谋臣。",
+        "family": {
+          "father": "管庄",
+          "son": "管兴"
+        },
+        "faction": "齐桓公改革派",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "齐桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "公子小白"
+        ],
+        "title": [
+          "齐侯",
+          "方伯"
+        ],
+        "gender": "男",
+        "description": "姜姓，吕氏，名小白，齐僖公之子，齐襄公之弟。前685年即位，任用管仲改革，首霸诸侯。",
+        "family": {
+          "father": "齐僖公",
+          "brother": "齐襄公",
+          "uncle": "齐襄公"
+        },
+        "faction": "齐国公室",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "隰朋",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "大司行"
+        ],
+        "gender": "男",
+        "description": "齐国重臣，精通礼仪外交，管仲所荐‘五杰’之一，主管朝聘、会盟、辞令。",
+        "family": {},
+        "faction": "齐桓公改革派",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "宁越",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "大司田"
+        ],
+        "gender": "男",
+        "description": "齐国农政专家，管仲所荐‘五杰’之一，主管垦荒、水利、粮食储备与土地开发。",
+        "family": {},
+        "faction": "齐桓公改革派",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "王子成父",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "大司马"
+        ],
+        "gender": "男",
+        "description": "齐国军事统帅，管仲所荐‘五杰’之一，主管军制、训练、装备与作战指挥。",
+        "family": {
+          "prince": "齐国公族"
+        },
+        "faction": "齐桓公改革派",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "宾须无",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "大司理"
+        ],
+        "gender": "男",
+        "description": "齐国司法大臣，管仲所荐‘五杰’之一，主管刑狱、律法、审判与平反冤狱。",
+        "family": {},
+        "faction": "齐桓公改革派",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "东郭牙",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "大谏之官"
+        ],
+        "gender": "男",
+        "description": "齐国直谏重臣，管仲所荐‘五杰’之一，专司规劝君过、举荐贤才、监督百官。",
+        "family": {},
+        "faction": "齐桓公改革派",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "鲍叔牙",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "大夫",
+          "将领"
+        ],
+        "gender": "男",
+        "description": "齐国老臣，早年辅佐公子小白，知人善任（力荐管仲），长勺之战统帅。",
+        "family": {},
+        "faction": "齐桓公改革派",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "鲁庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬同"
+        ],
+        "title": [
+          "鲁侯"
+        ],
+        "gender": "男",
+        "description": "姬姓，名同，鲁桓公之子，鲁国第十六任国君，长勺之战鲁军统帅。",
+        "family": {
+          "father": "鲁桓公"
+        },
+        "faction": "鲁国公室",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "施伯",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "鲁国大夫"
+        ],
+        "gender": "男",
+        "description": "鲁国谋臣，识才荐贤（举荐曹刿），主张对齐强硬。",
+        "family": {},
+        "faction": "鲁国公室",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "曹刿",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "曹沫"
+        ],
+        "title": [
+          "鲁国武士",
+          "军事谋士"
+        ],
+        "gender": "男",
+        "description": "鲁国平民出身的军事战略家，长勺之战实际指挥者，以‘一鼓作气’战术大破齐军。",
+        "family": {},
+        "faction": "鲁国士人阶层",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "name": "齐",
+        "ruler": "齐桓公",
+        "capital": "临淄",
+        "description": "姜姓诸侯国，西周初年封于营丘（后迁临淄），春秋首霸之国，经济富庶，兵甲强盛。",
+        "status": "霸主国",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "name": "鲁",
+        "ruler": "鲁庄公",
+        "capital": "曲阜",
+        "description": "姬姓诸侯国，周公旦封地，宗周礼乐重镇，文化昌盛但军力逊于齐。",
+        "status": "二等诸侯国",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "临淄",
+      "type": "地点",
+      "attributes": {
+        "name": "临淄",
+        "type": "都城",
+        "location": "今山东淄博东北",
+        "description": "齐国自献公元年起定都之地，春秋时期东方最大工商业都市，人口逾十万。",
+        "significance": "齐国政治、经济、军事中心",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "曲阜",
+      "type": "地点",
+      "attributes": {
+        "name": "曲阜",
+        "type": "都城",
+        "location": "今山东曲阜",
+        "description": "鲁国自伯禽始封以来的都城，周礼文化保存最完整之地。",
+        "significance": "鲁国政治与文化中心",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "长勺",
+      "type": "地点",
+      "attributes": {
+        "name": "长勺",
+        "type": "战场",
+        "location": "鲁国汶阳之野，今山东莱芜东北",
+        "description": "春秋著名战役‘长勺之战’发生地，地形利于设伏与固守。",
+        "significance": "以弱胜强的经典战例发生地",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "乾时",
+      "type": "地点",
+      "attributes": {
+        "name": "乾时",
+        "type": "战场",
+        "location": "齐国西部边境，今山东临淄西南",
+        "description": "前685年齐国内战关键战场，公子小白击败公子纠处，奠定即位基础。",
+        "significance": "齐桓公夺位决定性战役发生地",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "东平之乡",
+      "type": "地点",
+      "attributes": {
+        "name": "东平之乡",
+        "type": "乡邑",
+        "location": "鲁国境内，今山东东平一带",
+        "description": "曹刿隐居之地，属鲁国边鄙小邑。",
+        "significance": "曹刿出仕前居所",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "长勺之战",
+      "type": "事件",
+      "attributes": {
+        "name": "长勺之战",
+        "time": "公元前684年春",
+        "location": "长勺",
+        "participants": [
+          "齐桓公",
+          "鲍叔牙",
+          "鲁庄公",
+          "曹刿",
+          "施伯"
+        ],
+        "cause": "鲁国欲报乾时之仇，齐桓公欲先发制人巩固霸权",
+        "process": "齐军三鼓进攻，鲁军按兵不动；待齐军气竭，曹刿令击鼓反击，大破齐师；战后曹刿下车察敌迹，确认可追，遂追击三十余里。",
+        "result": "鲁军以少胜多，大败齐军，缴获辎重甲兵无数；齐桓公暂缓争霸步伐，转而专注内政。",
+        "significance": "中国战争史上最早记载‘后发制人’‘彼竭我盈’战术思想的战例；确立曹刿军事地位；延缓齐国霸业进程",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "管仲拜相",
+      "type": "事件",
+      "attributes": {
+        "name": "管仲拜相",
+        "time": "公元前685年秋",
+        "location": "临淄",
+        "participants": [
+          "齐桓公",
+          "管夷吾",
+          "隰朋",
+          "宁越",
+          "王子成父",
+          "宾须无",
+          "东郭牙"
+        ],
+        "cause": "齐桓公即位后国势未稳，亟需治国能臣",
+        "process": "桓公与夷吾连谈三昼夜；斋戒告庙；夷吾荐‘五杰’；桓公拜夷吾为相国，赐市租一年；五人各授要职。",
+        "result": "确立以管仲为核心的齐国新政体系；启动‘四民分业’‘寓军于政’等重大改革。",
+        "significance": "齐国霸业奠基性政治事件；标志春秋官僚制度改革开端",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "内政改革",
+      "type": "事件",
+      "attributes": {
+        "name": "内政改革",
+        "time": "公元前685–前684年",
+        "location": "齐国",
+        "participants": [
+          "管夷吾",
+          "齐桓公",
+          "十五乡士民",
+          "六工商乡"
+        ],
+        "cause": "整顿纲纪、富国强兵、稳定社会",
+        "process": "划国为二十一乡（士乡十五、工商乡六）；建轨、里、连、乡四级组织；推行‘四民分业’‘赎刑制’‘盐铁官营’‘女闾三百’等政策。",
+        "result": "齐国财政充盈、军备精良、社会有序、商旅辐辏；三军成制，甲兵足用。",
+        "significance": "中国历史上首次系统性国家治理现代化实践；为后世郡县制、兵农合一制提供雏形",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "相国",
+      "type": "官职",
+      "attributes": {
+        "name": "相国",
+        "rank": "上卿（最高行政长官）",
+        "duties": "总领百官、参决军国大政、主持变法、统摄六官",
+        "holder": "管夷吾",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "大司行",
+      "type": "官职",
+      "attributes": {
+        "name": "大司行",
+        "rank": "上卿",
+        "duties": "主管朝聘、会盟、使节往来、外交辞令、邦交礼仪",
+        "holder": "隰朋",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "大司田",
+      "type": "官职",
+      "attributes": {
+        "name": "大司田",
+        "rank": "上卿",
+        "duties": "主管垦荒、水利、农桑、仓储、土地分配与赋税征收",
+        "holder": "宁越",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "大司马",
+      "type": "官职",
+      "attributes": {
+        "name": "大司马",
+        "rank": "上卿",
+        "duties": "主管全国军政、军队编制、武备建设、军事训练与作战指挥",
+        "holder": "王子成父",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "大司理",
+      "type": "官职",
+      "attributes": {
+        "name": "大司理",
+        "rank": "上卿",
+        "duties": "主管刑狱、律法制定、案件审理、平反冤狱、司法监察",
+        "holder": "宾须无",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "大谏之官",
+      "type": "官职",
+      "attributes": {
+        "name": "大谏之官",
+        "rank": "上卿",
+        "duties": "专司规谏君主、举荐贤才、弹劾不法、监督百官、参与决策",
+        "holder": "东郭牙",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "犀甲",
+      "type": "物品",
+      "attributes": {
+        "name": "犀甲",
+        "type": "兵器/甲胄",
+        "description": "以犀牛皮制成的高级铠甲，防御力强，为重罪赎刑标的物。",
+        "owner": "齐国府库",
+        "significance": "体现‘以刑代罚’经济化司法思想；反映齐国手工业水平",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "鞼盾",
+      "type": "物品",
+      "attributes": {
+        "name": "鞼盾",
+        "type": "兵器/盾牌",
+        "description": "饰有彩色纹样的皮盾，用于轻罪赎刑。",
+        "owner": "齐国府库",
+        "significance": "赎刑制度实物载体；兼具实用与礼制功能",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "束矢",
+      "type": "物品",
+      "attributes": {
+        "name": "束矢",
+        "type": "礼器/诉讼凭证",
+        "description": "一束箭矢，讼理相当者缴纳，作为准许和解的凭证。",
+        "owner": "齐国司理署",
+        "significance": "古代调解制度的物质象征；降低诉讼成本",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "女闾三百",
+      "type": "物品",
+      "attributes": {
+        "name": "女闾三百",
+        "type": "官营机构",
+        "description": "齐国设立的三百处官方妓院，由政府管理，向商人征税。",
+        "owner": "齐国政府",
+        "significance": "中国历史上最早的官营性服务业；增加财政收入、吸引商旅的重要经济政策",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "name": "市租",
+      "type": "物品",
+      "attributes": {
+        "name": "市租",
+        "type": "财政收入",
+        "description": "临淄市场交易税，一年之额赐予管仲为俸禄。",
+        "owner": "管夷吾",
+        "significance": "突破世卿世禄制，体现功绩酬劳思想；强化相权经济基础",
+        "first_chapter": 16,
+        "chapter": 16
+      },
+      "chapter": 16
+    }
+  ],
+  "relations": [
+    {
+      "head": "管夷吾",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "前685年",
+        "description": "被齐桓公拜为相国",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "管夷吾",
+      "attributes": {
+        "time": "前685年",
+        "description": "桓公尊其为仲父，委以国政",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "辅佐",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "前685–前645年",
+        "description": "主导齐国霸业全过程",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "推荐",
+      "tail": "隰朋",
+      "attributes": {
+        "time": "前685年",
+        "description": "荐为大司行",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "推荐",
+      "tail": "宁越",
+      "attributes": {
+        "time": "前685年",
+        "description": "荐为大司田",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "推荐",
+      "tail": "王子成父",
+      "attributes": {
+        "time": "前685年",
+        "description": "荐为大司马",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "推荐",
+      "tail": "宾须无",
+      "attributes": {
+        "time": "前685年",
+        "description": "荐为大司理",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "推荐",
+      "tail": "东郭牙",
+      "attributes": {
+        "time": "前685年",
+        "description": "荐为大谏之官",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "任命",
+      "tail": "隰朋",
+      "attributes": {
+        "time": "前685年",
+        "description": "依管仲所荐拜官",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "任命",
+      "tail": "宁越",
+      "attributes": {
+        "time": "前685年",
+        "description": "依管仲所荐拜官",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "任命",
+      "tail": "王子成父",
+      "attributes": {
+        "time": "前685年",
+        "description": "依管仲所荐拜官",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "任命",
+      "tail": "宾须无",
+      "attributes": {
+        "time": "前685年",
+        "description": "依管仲所荐拜官",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "任命",
+      "tail": "东郭牙",
+      "attributes": {
+        "time": "前685年",
+        "description": "依管仲所荐拜官",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "前685–前643年",
+        "description": "齐国第十六任国君",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "属于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "前693–前662年",
+        "description": "鲁国第十六任国君",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "长勺",
+      "relation": "属于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "春秋时期",
+        "description": "鲁国汶阳之地",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "乾时",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "春秋时期",
+        "description": "齐国西部战场",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "临淄",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "前859年始",
+        "description": "齐国都城",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "曲阜",
+      "relation": "属于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "前1042年始",
+        "description": "鲁国都城",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "出生于",
+      "tail": "颍上",
+      "attributes": {
+        "time": "约前723年",
+        "description": "据《史记·管晏列传》载其为颍上人",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "出生于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "前716年",
+        "description": "生于齐国公宫",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "曹刿",
+      "relation": "居住于",
+      "tail": "东平之乡",
+      "attributes": {
+        "time": "前685年前",
+        "description": "隐居未仕时期",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "长勺之战",
+      "relation": "发生于",
+      "tail": "长勺",
+      "attributes": {
+        "time": "前684年春",
+        "description": "鲁齐主力决战",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管仲拜相",
+      "relation": "发生于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "前685年秋",
+        "description": "齐太庙册命仪式",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "内政改革",
+      "relation": "发生于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "前685–前684年",
+        "description": "系统性制度建设",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "参与",
+      "tail": "长勺之战",
+      "attributes": {
+        "time": "前684年",
+        "description": "决策发动战争",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "鲍叔牙",
+      "relation": "参与",
+      "tail": "长勺之战",
+      "attributes": {
+        "time": "前684年",
+        "description": "齐军统帅",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "参与",
+      "tail": "长勺之战",
+      "attributes": {
+        "time": "前684年",
+        "description": "鲁军统帅",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "曹刿",
+      "relation": "参与",
+      "tail": "长勺之战",
+      "attributes": {
+        "time": "前684年",
+        "description": "实际战术指挥者",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "施伯",
+      "relation": "参与",
+      "tail": "长勺之战",
+      "attributes": {
+        "time": "前684年",
+        "description": "荐曹刿，参与战前谋划",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "参与",
+      "tail": "管仲拜相",
+      "attributes": {
+        "time": "前685年",
+        "description": "受命为相",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "参与",
+      "tail": "管仲拜相",
+      "attributes": {
+        "time": "前685年",
+        "description": "主持册命",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "参与",
+      "tail": "内政改革",
+      "attributes": {
+        "time": "前685–前684年",
+        "description": "总设计师与执行者",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "参与",
+      "tail": "内政改革",
+      "attributes": {
+        "time": "前685–前684年",
+        "description": "最高批准与支持者",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "长勺之战",
+      "relation": "导致",
+      "tail": "齐国暂缓争霸",
+      "attributes": {
+        "time": "前684年后",
+        "description": "迫使桓公转向内政建设",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管仲拜相",
+      "relation": "引发",
+      "tail": "内政改革",
+      "attributes": {
+        "time": "前685年",
+        "description": "新政实施的起点",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "内政改革",
+      "relation": "导致",
+      "tail": "齐国富强",
+      "attributes": {
+        "time": "前684年后",
+        "description": "财政、军备、社会秩序全面提升",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "朋友",
+      "tail": "鲍叔牙",
+      "attributes": {
+        "time": "终生",
+        "description": "少时挚友，共历患难",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "敌对",
+      "tail": "鲁庄公",
+      "attributes": {
+        "time": "前685–前684年",
+        "description": "乾时、长勺两次战争对手",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "敌对",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "前685–前684年",
+        "description": "互为军事对手",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "施伯",
+      "relation": "朋友",
+      "tail": "曹刿",
+      "attributes": {
+        "time": "前684年",
+        "description": "主动招揽，信任荐举",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "辅佐",
+      "tail": "隰朋",
+      "attributes": {
+        "time": "前685年后",
+        "description": "作为相国统领五杰",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "辅佐",
+      "tail": "宁越",
+      "attributes": {
+        "time": "前685年后",
+        "description": "作为相国统领五杰",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "辅佐",
+      "tail": "王子成父",
+      "attributes": {
+        "time": "前685年后",
+        "description": "作为相国统领五杰",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "辅佐",
+      "tail": "宾须无",
+      "attributes": {
+        "time": "前685年后",
+        "description": "作为相国统领五杰",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "辅佐",
+      "tail": "东郭牙",
+      "attributes": {
+        "time": "前685年后",
+        "description": "作为相国统领五杰",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐国",
+      "relation": "同盟",
+      "tail": "周王室",
+      "attributes": {
+        "time": "前684年后",
+        "description": "管仲提出‘尊王攘夷’方略",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐国",
+      "relation": "敌对",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "前685–前684年",
+        "description": "乾时、长勺连续战争",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "管夷吾",
+      "relation": "父子",
+      "tail": "管庄",
+      "attributes": {
+        "time": "前723年前",
+        "description": "据《史记》载其父为管庄",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "父子",
+      "tail": "齐僖公",
+      "attributes": {
+        "time": "前731–前698年",
+        "description": "僖公为桓公之父",
+        "chapter": 16
+      },
+      "chapter": 16
+    },
+    {
+      "head": "齐桓公",
+      "relation": "兄弟",
+      "tail": "齐襄公",
+      "attributes": {
+        "time": "前731–前686年",
+        "description": "襄公为桓公异母兄",
+        "chapter": 16
+      },
+      "chapter": 16
+    }
+  ]
+}

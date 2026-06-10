@@ -1,0 +1,706 @@
+{
+  "chapter": 33,
+  "chapter_name": "第三十三回",
+  "entities": [
+    {
+      "name": "楚王",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "楚成王"
+        ],
+        "title": "楚国君主",
+        "gender": "男",
+        "description": "春秋时期楚国国君，雄才大略、权谋果决，擅以礼为名行霸术之实；本段中主导盂之会劫盟，公然羞辱诸侯、拘执宋襄公。",
+        "family": {
+          "father": "楚文王",
+          "son": "商臣（后弑父即位为楚穆王）"
+        },
+        "faction": "楚国宗室集团",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "宋襄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "子兹父"
+        ],
+        "title": "宋国国君",
+        "gender": "男",
+        "description": "宋桓公之子，奉行‘仁义’政治理念的典型儒家式君主，重礼轻诈，终因迂阔失势；本段在盂之会遭楚人劫持，沦为政治笑柄。",
+        "family": {
+          "father": "宋桓公",
+          "brother": "公子目夷",
+          "son": "宋成公（王臣）"
+        },
+        "faction": "宋国公室正统派",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "公子目夷",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "子鱼"
+        ],
+        "title": "宋国大司马（或左师）",
+        "gender": "男",
+        "description": "宋襄公庶兄，极具政治远见与军事才能；屡谏襄公勿赴楚会，主张‘兵者诡道’；危急时刻被托付守国重任，临乱脱身以存宋祀。",
+        "family": {
+          "brother": "宋襄公",
+          "father": "宋桓公"
+        },
+        "faction": "宋国务实派/军政重臣集团",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "成得臣",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "子玉"
+        ],
+        "title": "楚国令尹",
+        "gender": "男",
+        "description": "楚成王时期核心权臣，骁勇善战而刚愎自负；本段主导坛上武力劫持，亲手拘执宋襄公，是楚国霸权暴力执行的关键人物。",
+        "family": {
+          "son": "成大心（后继任楚国司马）"
+        },
+        "faction": "楚国令尹世家（若敖氏）",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "斗勃",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "子上"
+        ],
+        "title": "楚国司马",
+        "gender": "男",
+        "description": "楚国高级军事长官，成得臣副手；协同实施盂之会突袭行动，负责甲士调度与器物劫掠，体现楚军高度组织性。",
+        "faction": "楚国若敖氏军事集团",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "宋襄公",
+        "capital": "商丘",
+        "description": "周代诸侯国，子姓，始封君微子启；地处中原腹地，文化昌盛但军力薄弱，奉行殷商遗礼，以‘仁义’为立国标榜。",
+        "status": "二等诸侯国，名义上尊周，实际受楚、齐牵制",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "楚国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "楚王",
+        "capital": "郢都",
+        "description": "芈姓熊氏，春秋南方第一强国；自楚武王始僭号称王，推行‘抚夷狄、服诸夏’战略；军事化程度高，礼法观念淡薄，重实效与威慑。",
+        "status": "事实霸主国（尚未获周天子正式册命为霸主）",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "盂地",
+      "type": "地点",
+      "attributes": {
+        "name": "盂",
+        "type": "会盟地/坛址",
+        "location": "宋国与楚国交界地带（今河南睢县或郑州东南一带，史载有争议）",
+        "description": "本次诸侯会盟选址地，筑有祭坛，陈设玉帛礼器，象征周礼秩序。",
+        "significance": "春秋礼崩乐坏标志性空间——表面‘弭兵会盟’，实为楚国以礼为饵、行武力胁迫之始，史称‘盂之会’或‘盂地劫盟’",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "祭坛",
+      "type": "地点",
+      "attributes": {
+        "name": "坛",
+        "type": "礼仪建筑",
+        "location": "盂地",
+        "description": "诸侯会盟所筑高台，用于陈列玉帛、行歃血之礼，象征权力合法性与契约神圣性。",
+        "significance": "礼制空间被暴力解构的物理载体：楚人卸礼服、露重铠、执暗器登坛，完成对周礼符号体系的系统性践踏",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "盂之会",
+      "type": "事件",
+      "attributes": {
+        "name": "盂之会",
+        "time": "公元前639年秋（周襄王十三年）",
+        "location": "盂地",
+        "participants": [
+          "楚王",
+          "宋襄公",
+          "成得臣",
+          "斗勃",
+          "公子目夷",
+          "各国诸侯（未具名）"
+        ],
+        "cause": "楚成王欲借会盟确立中原霸权，宋襄公欲以仁义号令诸侯并争当盟主，双方战略意图根本冲突。",
+        "process": "楚王假意应约赴会；宋襄公不听目夷劝阻执意赴会；楚方于坛下伏甲千人；成得臣、斗勃突袭登坛，拘执宋襄公，劫掠礼器，诸侯溃散。",
+        "result": "宋襄公被掳至楚国囚禁数月；宋国威信扫地；楚国以实力震慑中原诸侯；宋襄公归国后仍坚持仁义路线，终致泓水之败。",
+        "significance": "春秋时期‘礼乐征伐自天子出’彻底终结的里程碑事件；标志霸权逻辑从‘尊王攘夷’转向‘挟力凌礼’；《左传》《史记》《东周列国志》均视其为礼治崩溃的转折点。",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "令尹",
+      "type": "官职",
+      "attributes": {
+        "name": "令尹",
+        "rank": "楚国最高行政与军事长官（相当于中原之相国兼元帅）",
+        "duties": "总揽国政、统率三军、主持外交、任免卿大夫",
+        "holder": "成得臣",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "司马",
+      "type": "官职",
+      "attributes": {
+        "name": "司马",
+        "rank": "楚国最高军事长官（次于令尹，主管军赋、军法、战阵）",
+        "duties": "掌军政、训卒伍、理军纪、统车马",
+        "holder": "斗勃",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "大司马",
+      "type": "官职",
+      "attributes": {
+        "name": "大司马",
+        "rank": "宋国最高军事长官（或称左师，职权近似楚之司马）",
+        "duties": "主征伐、守边圉、练士卒、谏国政",
+        "holder": "公子目夷",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "玉帛器皿",
+      "type": "物品",
+      "attributes": {
+        "name": "玉帛器皿",
+        "type": "礼器",
+        "description": "包括圭、璧、琮、璋等玉器及鼎、簋、尊、彝等青铜礼器，用于会盟歃血、昭告神明、象征信义。",
+        "owner": "宋国（主办国）",
+        "significance": "周代礼制核心物质载体；被楚人劫掠，象征礼制权威被武力剥夺，‘化礼为兵’的暴力转译",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "小红旗",
+      "type": "物品",
+      "attributes": {
+        "name": "小红旗",
+        "type": "军事信物/指挥旗",
+        "description": "成得臣与斗勃藏于礼服内、用作突发行动信号的标识物；一招即发千甲，体现楚军严密预案与战场控制力。",
+        "owner": "成得臣、斗勃",
+        "significance": "礼器（红旗）异化为战争工具的微观符号，暗示仪式空间向战场空间的瞬间转化",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "重铠",
+      "type": "物品",
+      "attributes": {
+        "name": "重铠",
+        "type": "军事装备",
+        "description": "楚国精锐甲士所着复合皮甲或早期铁甲，防护力强，行动仍具敏捷性；礼服下暗藏重铠，暴露楚方全程预谋。",
+        "owner": "成得臣、斗勃及楚国甲士",
+        "significance": "身体政治学隐喻——礼服（文明表象）与重铠（暴力本质）的二元共存，构成楚式霸权的物质基础",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "name": "暗器",
+      "type": "物品",
+      "attributes": {
+        "name": "暗器",
+        "type": "短兵/隐蔽武器",
+        "description": "指匕首、短剑、袖弩等便于隐藏、近身突袭的兵器；楚众‘手执暗器’表明行动性质为非对称突袭而非堂皇宣战。",
+        "owner": "楚国甲士",
+        "significance": "突破‘堂堂之阵’战争伦理的物证，体现春秋晚期战术思想向诡谲实用主义演进",
+        "first_chapter": 33,
+        "chapter": 33
+      },
+      "chapter": 33
+    }
+  ],
+  "relations": [
+    {
+      "head": "楚王",
+      "relation": "君臣",
+      "tail": "成得臣",
+      "attributes": {
+        "time": "公元前639年",
+        "description": "成得臣时任楚国令尹，为楚王霸业核心执行者",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "楚王",
+      "relation": "君臣",
+      "tail": "斗勃",
+      "attributes": {
+        "time": "公元前639年",
+        "description": "斗勃时任楚国司马，直接听命于楚王，参与劫盟行动",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "宋襄公",
+      "relation": "君臣",
+      "tail": "公子目夷",
+      "attributes": {
+        "time": "公元前639年",
+        "description": "公子目夷为宋国大司马，襄公临危托付国政",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "宋襄公",
+      "relation": "兄弟",
+      "tail": "公子目夷",
+      "attributes": {
+        "time": "终身",
+        "description": "同父异母兄弟，目夷让国不受，襄公即位后倚为股肱",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "成得臣",
+      "relation": "任职于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "公元前639年",
+        "description": "担任楚国令尹，统领国政军务",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "斗勃",
+      "relation": "任职于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "公元前639年",
+        "description": "担任楚国司马，主管军事行动",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "公子目夷",
+      "relation": "任职于",
+      "tail": "宋国",
+      "attributes": {
+        "time": "公元前639年",
+        "description": "担任宋国大司马（或左师），主军事与谏议",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "宋襄公",
+      "relation": "发生于",
+      "tail": "盂地",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "宋襄公赴盂地参加会盟",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "盂之会",
+      "relation": "发生于",
+      "tail": "盂地",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "诸侯会盟事件的空间定位",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "盂之会",
+      "relation": "参与",
+      "tail": "楚王",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "楚王作为主导方出席并发动劫盟",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "盂之会",
+      "relation": "参与",
+      "tail": "宋襄公",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "宋襄公作为东道主兼盟主候选人出席",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "盂之会",
+      "relation": "参与",
+      "tail": "成得臣",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "成得臣为现场行动总指挥",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "盂之会",
+      "relation": "参与",
+      "tail": "斗勃",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "斗勃协同成得臣执行武力控制",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "盂之会",
+      "relation": "参与",
+      "tail": "公子目夷",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "公子目夷随侍襄公赴会，危急时奉命返国",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "成得臣",
+      "relation": "导致",
+      "tail": "宋襄公被拘执",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "成得臣亲手捻定襄公两袖，实施物理控制",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "斗勃",
+      "relation": "导致",
+      "tail": "礼器劫掠",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "斗勃指挥甲士掳掠坛上玉帛器皿",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "楚王",
+      "relation": "引发",
+      "tail": "诸侯震恐溃散",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "楚王纵容劫盟行为，致使各国诸侯魂不附体、奔逃离散",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "宋襄公",
+      "relation": "冤杀",
+      "tail": "无（本段未发生死亡）",
+      "attributes": {
+        "time": "N/A",
+        "description": "本段仅拘执，未达冤杀程度；后续泓水之战方有重大伤亡",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "宋襄公",
+      "relation": "流放",
+      "tail": "无（本段为囚禁非流放）",
+      "attributes": {
+        "time": "N/A",
+        "description": "襄公被掳至楚国郢都囚禁，属政治拘押，非流放于荒裔",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "公子目夷",
+      "relation": "脱身于",
+      "tail": "盂地",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "目夷乘乱逃回宋国",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "公子目夷",
+      "relation": "辅佐",
+      "tail": "宋襄公",
+      "attributes": {
+        "time": "长期",
+        "description": "目夷多次谏言襄公，是其最重要辅弼之臣",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "成得臣",
+      "relation": "辅佐",
+      "tail": "楚王",
+      "attributes": {
+        "time": "长期",
+        "description": "成得臣为楚成王霸业主要辅臣",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "斗勃",
+      "relation": "辅佐",
+      "tail": "楚王",
+      "attributes": {
+        "time": "长期",
+        "description": "斗勃为楚成王军事支柱之一",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "宋国",
+      "relation": "属于",
+      "tail": "周朝",
+      "attributes": {
+        "time": "西周初—公元前286年",
+        "description": "宋为周初分封的‘三恪’之一，奉殷商祭祀",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "楚国",
+      "relation": "属于",
+      "tail": "周朝（名义）",
+      "attributes": {
+        "time": "西周初—春秋末",
+        "description": "楚为周封子爵，但自楚武王起僭号称王，形成‘不服周’事实",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "盂地",
+      "relation": "属于",
+      "tail": "宋国势力范围",
+      "attributes": {
+        "time": "公元前639年",
+        "description": "会盟选址于宋境或缓冲地带，由宋国主导筹备",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "祭坛",
+      "relation": "属于",
+      "tail": "盂地",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "人工构筑于盂地的礼仪空间",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "玉帛器皿",
+      "relation": "属于",
+      "tail": "祭坛",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "陈设于坛上，为会盟核心礼器",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "小红旗",
+      "relation": "属于",
+      "tail": "成得臣",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "成得臣腰间所插，用作行动信号",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "小红旗",
+      "relation": "属于",
+      "tail": "斗勃",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "斗勃腰间所插，与成得臣同步发令",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "重铠",
+      "relation": "属于",
+      "tail": "成得臣",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "成得臣内穿重铠，为突袭准备",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "重铠",
+      "relation": "属于",
+      "tail": "斗勃",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "斗勃内穿重铠，参与突袭",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "暗器",
+      "relation": "属于",
+      "tail": "楚国甲士",
+      "attributes": {
+        "time": "公元前639年秋",
+        "description": "千余名楚甲士皆执暗器登坛",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "宋襄公",
+      "relation": "出生于",
+      "tail": "商丘",
+      "attributes": {
+        "time": "约公元前650年",
+        "description": "宋国都城，宋襄公出生及成长地",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "公子目夷",
+      "relation": "出生于",
+      "tail": "商丘",
+      "attributes": {
+        "time": "约公元前660年",
+        "description": "与襄公同为宋桓公之子，生于宋都",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "成得臣",
+      "relation": "出生于",
+      "tail": "郢都",
+      "attributes": {
+        "time": "不详",
+        "description": "若敖氏世居楚都，推定生于郢",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "斗勃",
+      "relation": "出生于",
+      "tail": "郢都",
+      "attributes": {
+        "time": "不详",
+        "description": "楚国司马，属楚宗室或世族，推定生于郢",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "盂之会",
+      "relation": "导致",
+      "tail": "宋国国际威望崩塌",
+      "attributes": {
+        "time": "公元前639年后",
+        "description": "宋襄公被执成为中原诸侯笑柄，宋国丧失领导诸侯资格",
+        "chapter": 33
+      },
+      "chapter": 33
+    },
+    {
+      "head": "盂之会",
+      "relation": "引发",
+      "tail": "泓水之战",
+      "attributes": {
+        "time": "公元前638年",
+        "description": "襄公归国后仍执仁义之说，次年与楚战于泓水，惨败身亡",
+        "chapter": 33
+      },
+      "chapter": 33
+    }
+  ]
+}

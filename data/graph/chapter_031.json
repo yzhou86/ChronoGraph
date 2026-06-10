@@ -1,0 +1,2322 @@
+{
+  "chapter": 31,
+  "chapter_name": "第三十一回",
+  "entities": [
+    {
+      "name": "晋惠公",
+      "type": "人物",
+      "attributes": {
+        "alias": "夷吾",
+        "title": "晋国国君",
+        "gender": "男",
+        "description": "晋献公之子，与重耳为兄弟，因秦助而即位，背秦约、负恩德，性褊急寡恩",
+        "family": [
+          "晋献公",
+          "穆姬"
+        ],
+        "faction": "晋国内亲惠公派",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "庆郑",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫、车右",
+        "gender": "男",
+        "description": "忠直敢谏之臣，韩原之战中力谏不乘小驷、不伐秦、不拒和，战败后不逃，主动受刑而死",
+        "family": [],
+        "faction": "晋国忠谏派",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "穆姬",
+      "type": "人物",
+      "attributes": {
+        "alias": "秦穆公夫人",
+        "gender": "女",
+        "description": "晋献公之女，晋惠公之姐，秦穆公之妻；为救惠公登台请死，以衣袂自缚于柴垛，感动秦穆公",
+        "family": [
+          "晋献公",
+          "晋惠公"
+        ],
+        "faction": "秦晋婚姻纽带核心人物",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "秦穆公",
+      "type": "人物",
+      "attributes": {
+        "alias": "嬴任好",
+        "title": "秦国国君",
+        "gender": "男",
+        "description": "春秋五霸之一，重信义，念婚姻之好，宽释晋惠公，设宾礼厚待",
+        "family": [],
+        "faction": "秦国",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "韩简",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "晋惠公被囚时随侍之臣，曾劝谏惠公勿诿过于婚秦，明言败德在己",
+        "family": [],
+        "faction": "晋国务实派",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "公孙枝",
+      "type": "人物",
+      "attributes": {
+        "title": "秦国大夫",
+        "gender": "男",
+        "description": "秦穆公使臣，赴灵台山宣复归之约，后护送晋惠公归国",
+        "family": [],
+        "faction": "秦国",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "郤乞",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "晋惠公遣归晋传命割地、质子者",
+        "family": [],
+        "faction": "晋国惠公近臣",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "吕省",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "晋惠公委以交割河外五城及议质子事务的重臣，赴王城会秦穆公",
+        "family": [],
+        "faction": "晋国惠公近臣",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "虢射",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "随惠公战败被俘，病死于秦，未归晋",
+        "family": [],
+        "faction": "晋国惠公近臣",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "蛾晰",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "劝庆郑避祸未果；庆郑死后请尸葬之，称‘报载我之恩’",
+        "family": [],
+        "faction": "晋国忠义派",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "狐突",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫、老国舅",
+        "gender": "男",
+        "description": "太子圉（晋怀公）岳父，重耳舅父；闻勃鞮密谋，密书告重耳促其出奔",
+        "family": [
+          "狐毛",
+          "狐偃",
+          "太子圉"
+        ],
+        "faction": "晋国旧族/重耳支持派",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "狐毛",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "狐突之子，重耳舅表兄弟，随重耳出亡",
+        "family": [
+          "狐突",
+          "狐偃"
+        ],
+        "faction": "重耳流亡集团",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "狐偃",
+      "type": "人物",
+      "attributes": {
+        "alias": "子犯",
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "狐突之子，重耳舅表兄弟，流亡期间主要谋士，主张适齐图国",
+        "family": [
+          "狐突",
+          "狐毛"
+        ],
+        "faction": "重耳流亡集团",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "太子圉",
+      "type": "人物",
+      "attributes": {
+        "alias": "晋怀公",
+        "title": "晋国太子",
+        "gender": "男",
+        "description": "晋惠公之子，入秦为质，娶秦女怀嬴，后逃归即位",
+        "family": [
+          "晋惠公",
+          "穆姬"
+        ],
+        "faction": "晋国储君派",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "郤芮",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "晋惠公心腹，主谋诛除重耳，荐勃鞮行刺",
+        "family": [],
+        "faction": "晋国惠公核心派",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "寺人勃鞮",
+      "type": "人物",
+      "attributes": {
+        "alias": "履鞮",
+        "title": "晋国宦官、内侍",
+        "gender": "男",
+        "description": "曾奉惠公命伐蒲，斩重耳衣袂；后受命刺杀重耳，事泄未成",
+        "family": [],
+        "faction": "晋国惠公鹰犬",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "重耳",
+      "type": "人物",
+      "attributes": {
+        "alias": "晋文公",
+        "title": "晋国公子",
+        "gender": "男",
+        "description": "晋献公之子，晋惠公之兄，流亡翟国十二年，以仁德著称，后返国为君，开创晋国霸业",
+        "family": [
+          "晋献公",
+          "晋惠公",
+          "狐突"
+        ],
+        "faction": "晋国流亡正统派",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "季隗",
+      "type": "人物",
+      "attributes": {
+        "title": "重耳之妻",
+        "gender": "女",
+        "description": "翟国咎如部族之女，叔隗之妹，嫁重耳，生伯鲦、叔刘",
+        "family": [
+          "叔隗",
+          "重耳"
+        ],
+        "faction": "翟国-晋流亡联姻方",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "叔隗",
+      "type": "人物",
+      "attributes": {
+        "title": "赵衰之妻",
+        "gender": "女",
+        "description": "翟国咎如部族之女，季隗之姐，嫁赵衰，生赵盾",
+        "family": [
+          "季隗",
+          "赵衰"
+        ],
+        "faction": "翟国-晋流亡联姻方",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "赵衰",
+      "type": "人物",
+      "attributes": {
+        "alias": "成季",
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "重耳重要辅臣，娶叔隗，流亡中随行，后为晋国执政",
+        "family": [
+          "叔隗",
+          "赵盾",
+          "重耳"
+        ],
+        "faction": "重耳流亡集团",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "梁繇靡",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "韩原之战中围困秦穆公，因庆郑呼救而弃之，深恨庆郑，力主诛之",
+        "family": [],
+        "faction": "晋国惠公派武将",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "司马说",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国司马",
+        "gender": "男",
+        "description": "晋国军政要员，参与郊迎惠公，奉命执行庆郑死刑",
+        "family": [],
+        "faction": "晋国军方",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "家仆徒",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "惠公近臣，召庆郑问罪，后谏赦其死",
+        "family": [],
+        "faction": "晋国惠公近臣",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "屠岸夷",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "战死于韩原，惠公归国后追赠以上大夫之礼安葬，子嗣袭中大夫",
+        "family": [],
+        "faction": "晋国战殁忠臣",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "壶叔",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "重耳家臣，负责整顿车乘，追送犊车一乘",
+        "family": [],
+        "faction": "重耳流亡集团",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "头须",
+      "type": "人物",
+      "attributes": {
+        "title": "晋国守藏小吏",
+        "gender": "男",
+        "description": "掌管财物，重耳出奔时卷金帛潜逃，下落不明",
+        "family": [],
+        "faction": "晋国底层吏员（叛离者）",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "臼季",
+      "type": "人物",
+      "attributes": {
+        "alias": "胥臣",
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "重耳辅臣，流亡中步行追随",
+        "family": [],
+        "faction": "重耳流亡集团",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "晋国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "晋惠公",
+        "capital": "绛",
+        "description": "春秋诸侯国，姬姓，始封于唐叔虞，此时处于内忧外患、君臣失和状态",
+        "status": "战败被胁、割地纳质",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "秦国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "秦穆公",
+        "capital": "雍",
+        "description": "嬴姓诸侯国，地处西陲，经穆公经营渐强，重信义，善用贤",
+        "status": "战胜国、主导秦晋关系",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "翟国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "翟君",
+        "capital": "不详",
+        "description": "北狄部族政权，收留重耳十二年，与晋有姻亲（叔隗、季隗）",
+        "status": "庇护晋公子之邦",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "灵台山",
+      "type": "地点",
+      "attributes": {
+        "type": "山地",
+        "location": "秦国境内",
+        "description": "晋惠公被囚之所",
+        "significance": "秦拘晋侯之地，秦晋关系转折点",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "绛",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "今山西翼城东南",
+        "description": "晋国都城",
+        "significance": "晋国政治中心",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "王城",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "秦国境内（或指秦都雍附近行政中心）",
+        "description": "吕省与秦穆公会盟交割五城之地处",
+        "significance": "秦晋割地交涉地",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "渭水之滨",
+      "type": "地点",
+      "attributes": {
+        "type": "河流沿岸",
+        "location": "翟国境内",
+        "description": "重耳与翟君狩猎之地",
+        "significance": "重耳获警讯、仓皇出奔起点",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "韩原",
+      "type": "地点",
+      "attributes": {
+        "type": "古战场",
+        "location": "今陕西韩城西南",
+        "description": "晋秦韩原之战发生地，晋军大败",
+        "significance": "决定晋惠公被俘、秦晋关系逆转的关键战役地",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "河外五城",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑群",
+        "location": "晋国黄河以西领土",
+        "description": "晋惠公向秦割让的五座城池，具体名未列",
+        "significance": "秦晋战后领土赔偿",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "韩原之战",
+      "type": "事件",
+      "attributes": {
+        "time": "晋惠公九年（公元前645年）九月",
+        "location": "韩原",
+        "participants": [
+          "晋惠公",
+          "秦穆公",
+          "庆郑",
+          "梁繇靡",
+          "韩简",
+          "虢射"
+        ],
+        "cause": "晋惠公背秦援立之恩，拒还河西五城，又饥岁闭籴，激怒秦国",
+        "process": "秦伐晋，两军战于韩原；晋惠公乘小驷陷泥泞，呼庆郑不至；梁繇靡几获秦君，因庆郑呼救而弃之；晋军大败，惠公被俘",
+        "result": "晋惠公被囚灵台山，晋割河外五城、太子圉为质",
+        "significance": "标志秦强晋弱格局形成，亦暴露晋国内部君臣离心",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "晋惠公归国",
+      "type": "事件",
+      "attributes": {
+        "time": "晋惠公九年十一月",
+        "location": "绛",
+        "participants": [
+          "晋惠公",
+          "秦穆公",
+          "公孙枝",
+          "吕省",
+          "太子圉",
+          "庆郑",
+          "蛾晰",
+          "狐突"
+        ],
+        "cause": "穆姬登台请死，秦穆公顾念婚姻之好",
+        "process": "秦释惠公，以七牢宾礼待之，割地纳质后由秦军护送归绛",
+        "result": "惠公复位，诛庆郑，遣子入秦为质",
+        "significance": "秦以德服人之典范，亦埋下晋国内乱伏笔",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "庆郑就刑",
+      "type": "事件",
+      "attributes": {
+        "time": "晋惠公归国当日",
+        "location": "绛郊",
+        "participants": [
+          "晋惠公",
+          "庆郑",
+          "梁繇靡",
+          "司马说",
+          "蛾晰",
+          "家仆徒"
+        ],
+        "cause": "惠公衔恨庆郑战时不救，且视其谏言为羞辱",
+        "process": "惠公郊迎见庆郑即怒责；庆郑自陈三罪请死；梁繇靡数其三宜死；惠公命司马说行刑",
+        "result": "庆郑被杀，天昏地惨，诸大夫流涕",
+        "significance": "暴君滥刑典型，寒忠臣之心，损晋国法度威信",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "重耳出奔",
+      "type": "事件",
+      "attributes": {
+        "time": "晋惠公十年初（紧接归国后）",
+        "location": "翟国→齐国方向",
+        "participants": [
+          "重耳",
+          "狐毛",
+          "狐偃",
+          "赵衰",
+          "季隗",
+          "叔隗",
+          "壶叔",
+          "臼季"
+        ],
+        "cause": "晋惠公遣勃鞮刺杀重耳",
+        "process": "狐突密书预警；重耳罢猎仓皇徒步出城；仅得犊车一乘，众人步行；头须携资叛逃",
+        "result": "重耳离翟，启程赴齐，开启十九年流亡生涯",
+        "significance": "晋国正统力量转移，为日后文公霸业奠基",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "七牢",
+      "type": "物品",
+      "attributes": {
+        "type": "礼制规格",
+        "description": "古代最高规格聘享之礼，牛羊豕各七具，共二十一牲；此处秦以七牢馈晋侯，极尽尊崇",
+        "owner": "秦穆公",
+        "significance": "秦示修好诚意，彰显霸主德威兼济之风",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "小驷",
+      "type": "物品",
+      "attributes": {
+        "type": "马匹",
+        "description": "郑国所献之马，惠公执意乘之赴韩原，致陷泥泞不能脱",
+        "owner": "晋惠公",
+        "significance": "战败直接诱因，象征刚愎拒谏",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "太子圉为质",
+      "type": "事件",
+      "attributes": {
+        "time": "晋惠公归国后即行",
+        "location": "秦国",
+        "participants": [
+          "太子圉",
+          "公孙枝",
+          "秦穆公"
+        ],
+        "cause": "秦释惠公之条件",
+        "process": "吕省交割五城后，太子圉随公孙枝入秦",
+        "result": "太子圉居秦为质，娶怀嬴",
+        "significance": "秦控晋储君，强化对晋影响力",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "勃鞮",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "寺人",
+        "gender": "男",
+        "description": "晋献公、惠公时期宦者，奉命追杀重耳未果",
+        "family": "",
+        "faction": "晋惠公阵营",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "晋献公",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "晋君",
+        "gender": "男",
+        "description": "晋国国君，重耳与夷吾之父",
+        "family": "子：重耳、夷吾等",
+        "faction": "晋国公室",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "老国舅",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "国舅",
+        "gender": "男",
+        "description": "向重耳两次通风报信者，身份未明但为晋国旧臣",
+        "family": "",
+        "faction": "倾向重耳的晋国旧势力",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "翟君",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "翟国君主",
+        "gender": "男",
+        "description": "收留重耳于翟国十二年，后协助其避祸",
+        "family": "",
+        "faction": "翟国公室",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "宁速",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "上卿",
+        "gender": "男",
+        "description": "卫国上卿，主张礼迎重耳",
+        "family": "",
+        "faction": "卫国卿族",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "卫文公",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "卫君",
+        "gender": "男",
+        "description": "卫国国君，立国楚丘，拒纳重耳",
+        "family": "",
+        "faction": "卫国公室",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "魏犨",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "",
+        "gender": "男",
+        "description": "重耳随从力士，性刚烈",
+        "family": "",
+        "faction": "重耳流亡集团",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "颠颉",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "",
+        "gender": "男",
+        "description": "重耳随从，与魏犨同谏卫文公",
+        "family": "",
+        "faction": "重耳流亡集团",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "介子推",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "",
+        "gender": "男",
+        "description": "重耳忠臣，割股啖君",
+        "family": "",
+        "faction": "重耳流亡集团",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "齐桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": "小白",
+        "title": "齐侯",
+        "gender": "男",
+        "description": "春秋五霸之首，礼遇重耳，赠宗女、马匹、粮肉",
+        "family": "",
+        "faction": "齐国公室",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "鲍叔牙",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐相",
+        "gender": "男",
+        "description": "齐桓公重臣，管仲托孤之友，谏阻复用竖刁等三人",
+        "family": "",
+        "faction": "齐国卿族",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "竖刁",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "宦者",
+        "gender": "男",
+        "description": "齐桓公宠信宦官，被管仲视为祸患，后复职乱政",
+        "family": "",
+        "faction": "齐桓公近侍集团",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "雍巫",
+      "type": "人物",
+      "attributes": {
+        "alias": "易牙",
+        "title": "庖人",
+        "gender": "男",
+        "description": "齐桓公膳夫，善调味，被管仲视为奸佞",
+        "family": "",
+        "faction": "齐桓公近侍集团",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "开方",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "卫公子",
+        "gender": "男",
+        "description": "卫国公子，仕于齐，被管仲视为不忠不孝",
+        "family": "卫国公族",
+        "faction": "齐桓公近侍集团",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "长卫姬",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐桓公宠姬",
+        "gender": "女",
+        "description": "劝齐桓公召回竖刁等三人",
+        "family": "",
+        "faction": "齐宫内廷",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "卫文公",
+        "capital": "楚丘",
+        "description": "姬姓诸侯国，与晋同姓而未通盟好",
+        "status": "存续",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "齐桓公",
+        "capital": "临淄",
+        "description": "姜姓诸侯国，春秋首霸，厚待重耳",
+        "status": "存续",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "五鹿",
+      "type": "地点",
+      "attributes": {
+        "type": "地名",
+        "location": "卫国境内",
+        "description": "重耳乞食遭戏弄之地，田夫以土块相戏",
+        "significance": "象征得国之兆",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "楚丘",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "卫国",
+        "description": "卫文公所立新都",
+        "significance": "卫国政治中心",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "临淄",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "齐国",
+        "description": "齐国都城",
+        "significance": "齐国政治经济文化中心",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "蒲",
+      "type": "地点",
+      "attributes": {
+        "type": "地名",
+        "location": "晋国",
+        "description": "重耳早年封邑，献公曾遣勃鞮伐之",
+        "significance": "重耳早期根据地",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "追杀重耳事件",
+      "type": "事件",
+      "attributes": {
+        "time": "晋惠公在位初期",
+        "location": "翟国及边境",
+        "participants": [
+          "勃鞮",
+          "重耳",
+          "翟君",
+          "老国舅"
+        ],
+        "cause": "晋惠公忌惮重耳威胁君位",
+        "process": "勃鞮奉惠公命纠合力士疾赴翟国行刺，因老国舅泄密及翟国严查，未及得手",
+        "result": "重耳成功出逃，勃鞮无功而返",
+        "significance": "加剧晋国内部权力矛盾，推动重耳流亡进程",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "卫国拒纳重耳事件",
+      "type": "event",
+      "attributes": {
+        "time": "重耳离翟后",
+        "location": "卫国边境及都城楚丘",
+        "participants": [
+          "重耳",
+          "卫文公",
+          "宁速",
+          "魏犨",
+          "颠颉",
+          "赵衰",
+          "狐偃"
+        ],
+        "cause": "卫文公自认未受晋助，轻视出亡公子",
+        "process": "关吏报讯，宁速请迎，卫文公拒之并令守门不纳，重耳绕城而行",
+        "result": "重耳受辱于卫，继续东行",
+        "significance": "暴露卫文公短视，反衬重耳隐忍之德",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "五鹿乞食事件",
+      "type": "事件",
+      "attributes": {
+        "time": "重耳过卫途中",
+        "location": "五鹿",
+        "participants": [
+          "重耳",
+          "田夫",
+          "狐偃",
+          "魏犨"
+        ],
+        "cause": "重耳君臣断粮",
+        "process": "狐偃代求食，田夫戏以土块，魏犨怒碎器，狐偃解为得国之兆，重耳拜受",
+        "result": "重耳得精神激励，坚其复国之志",
+        "significance": "关键象征事件，预示重耳终将得晋国土地",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "介子推割股事件",
+      "type": "事件",
+      "attributes": {
+        "time": "五鹿之后、至齐之前",
+        "location": "行路途中树下",
+        "participants": [
+          "重耳",
+          "介子推",
+          "狐毛",
+          "魏犨",
+          "赵衰"
+        ],
+        "cause": "重耳饥甚不能食野菜",
+        "process": "介子推割大腿肉煮汤奉上，重耳食之美，问知乃股肉",
+        "result": "重耳垂泪感念，介子推申明忠义不望报",
+        "significance": "彰显臣节极致，成为忠臣典范",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "齐桓公礼遇重耳事件",
+      "type": "事件",
+      "attributes": {
+        "time": "周襄王八年，齐桓公四十二年",
+        "location": "齐国临淄郊及公馆",
+        "participants": [
+          "重耳",
+          "齐桓公",
+          "赵衰",
+          "长卫姬",
+          "鲍叔牙"
+        ],
+        "cause": "齐桓公素闻重耳贤名，欲结贤援",
+        "process": "遣使郊迎、设宴、赐宗女、赠马二十乘、廪粟庖肉日供",
+        "result": "重耳安顿于齐，暂脱困厄",
+        "significance": "重耳流亡关键转折，获大国庇护与政治资本",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "齐桓公复用三佞事件",
+      "type": "事件",
+      "attributes": {
+        "time": "齐桓公晚年，前事稍后",
+        "location": "齐国宫廷",
+        "participants": [
+          "齐桓公",
+          "长卫姬",
+          "鲍叔牙",
+          "竖刁",
+          "雍巫",
+          "开方"
+        ],
+        "cause": "桓公思念三人，长卫姬进言",
+        "process": "先召雍巫调五味，继而开方、竖刁皆复职，鲍叔牙力谏不听，愤郁而卒",
+        "result": "三人专权，齐政日坏",
+        "significance": "标志齐桓公晚节不保，霸业衰微之始",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "寺人",
+      "type": "官职",
+      "attributes": {
+        "rank": "宦官，无品级",
+        "duties": "宫廷侍从、传达、近侍",
+        "holder": [
+          "勃鞮"
+        ],
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "上卿",
+      "type": "官职",
+      "attributes": {
+        "rank": "最高卿职",
+        "duties": "辅佐国君、参决军政大事",
+        "holder": [
+          "宁速"
+        ],
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "壶餐",
+      "type": "物品",
+      "attributes": {
+        "type": "食物容器与内容",
+        "description": "竹笥所盛饭食，赵衰携以奉重耳",
+        "owner": "赵衰",
+        "significance": "体现臣子忠谨，亦为流亡中珍贵补给",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "土块",
+      "type": "物品",
+      "attributes": {
+        "type": "自然物",
+        "description": "田夫戏赠重耳之物，狐偃解为土地象征",
+        "owner": "田夫（后归重耳）",
+        "significance": "得国之兆，政治合法性隐喻",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "name": "股肉",
+      "type": "物品",
+      "attributes": {
+        "type": "人体组织",
+        "description": "介子推所割大腿之肉，煮汤奉重耳",
+        "owner": "介子推",
+        "significance": "忠君极致之物证，道德典范载体",
+        "first_chapter": 31,
+        "chapter": 31
+      },
+      "chapter": 31
+    }
+  ],
+  "relations": [
+    {
+      "head": "晋惠公",
+      "relation": "父子",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "",
+        "description": "文本明确晋惠公为晋献公之子",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "兄弟",
+      "tail": "重耳",
+      "attributes": {
+        "time": "",
+        "description": "同为晋献公之子，文本称‘晋惠公之兄’",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "兄弟",
+      "tail": "穆姬",
+      "attributes": {
+        "time": "",
+        "description": "穆姬为晋献公之女，晋惠公之姐",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "夫妻",
+      "tail": "太子圉之母（未具名）",
+      "attributes": {
+        "time": "",
+        "description": "太子圉为晋惠公之子，故其母为惠公妻，但文本未载姓名，不单独建实体，故此关系不输出",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "穆姬",
+      "relation": "夫妻",
+      "tail": "秦穆公",
+      "attributes": {
+        "time": "",
+        "description": "明确称‘秦穆公夫人’",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "夫妻",
+      "tail": "季隗",
+      "attributes": {
+        "time": "",
+        "description": "明确‘以季隗妻重耳’",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "赵衰",
+      "relation": "夫妻",
+      "tail": "叔隗",
+      "attributes": {
+        "time": "",
+        "description": "明确‘以叔隗妻赵衰’",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "季隗",
+      "relation": "姐妹",
+      "tail": "叔隗",
+      "attributes": {
+        "time": "",
+        "description": "明确‘叔隗、季隗’为咎如二女，姐妹关系",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "狐突",
+      "relation": "父亲",
+      "tail": "狐毛",
+      "attributes": {
+        "time": "",
+        "description": "称‘狐突之子’",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "狐突",
+      "relation": "父亲",
+      "tail": "狐偃",
+      "attributes": {
+        "time": "",
+        "description": "称‘狐突之子’",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "狐突",
+      "relation": "岳父",
+      "tail": "太子圉",
+      "attributes": {
+        "time": "",
+        "description": "称‘太子圉岳父’",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "表兄弟",
+      "tail": "狐毛",
+      "attributes": {
+        "time": "",
+        "description": "狐突为重耳舅父，故狐毛为其表兄弟",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "表兄弟",
+      "tail": "狐偃",
+      "attributes": {
+        "time": "",
+        "description": "同上",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "君臣",
+      "tail": "庆郑",
+      "attributes": {
+        "time": "",
+        "description": "庆郑为晋大夫、车右",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "君臣",
+      "tail": "韩简",
+      "attributes": {
+        "time": "",
+        "description": "韩简为晋大夫，随囚于秦",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "君臣",
+      "tail": "梁繇靡",
+      "attributes": {
+        "time": "",
+        "description": "梁繇靡为晋大夫，数庆郑罪",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "君臣",
+      "tail": "司马说",
+      "attributes": {
+        "time": "",
+        "description": "司马说为晋司马，奉命行刑",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "君臣",
+      "tail": "家仆徒",
+      "attributes": {
+        "time": "",
+        "description": "家仆徒为晋大夫，召庆郑",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "君臣",
+      "tail": "郤芮",
+      "attributes": {
+        "time": "",
+        "description": "郤芮为晋大夫，惠公心腹",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "君臣",
+      "tail": "寺人勃鞮",
+      "attributes": {
+        "time": "",
+        "description": "勃鞮为晋内侍，受密令",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "秦穆公",
+      "relation": "君臣",
+      "tail": "公孙枝",
+      "attributes": {
+        "time": "",
+        "description": "公孙枝为秦大夫，使臣",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "秦穆公",
+      "relation": "君臣",
+      "tail": "孟明",
+      "attributes": {
+        "time": "",
+        "description": "孟明视，秦将，文本称‘命孟明往定五城之界’",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋国",
+      "relation": "属于",
+      "tail": "周朝",
+      "attributes": {
+        "time": "",
+        "description": "东周列国，晋为周诸侯国；但文本未明言，不提取",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "秦国",
+      "relation": "属于",
+      "tail": "周朝",
+      "attributes": {
+        "time": "",
+        "description": "同上，不提取",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "翟国",
+      "relation": "属于",
+      "tail": "北狄",
+      "attributes": {
+        "time": "",
+        "description": "文本称‘翟人’，属狄族，但‘北狄’非实体，不提取",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "任职于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "",
+        "description": "为晋国国君",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "秦穆公",
+      "relation": "任职于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "",
+        "description": "为秦国国君",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "庆郑",
+      "relation": "任职于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "",
+        "description": "为晋国大夫、车右",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "韩原之战",
+      "relation": "发生于",
+      "tail": "韩原",
+      "attributes": {
+        "time": "公元前645年九月",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公归国",
+      "relation": "发生于",
+      "tail": "绛",
+      "attributes": {
+        "time": "公元前645年十一月",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳出奔",
+      "relation": "发生于",
+      "tail": "渭水之滨",
+      "attributes": {
+        "time": "晋惠公十年初",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "冤杀",
+      "tail": "庆郑",
+      "attributes": {
+        "time": "归国当日",
+        "description": "庆郑忠谏反被诛，诗叹‘杀忠谋’",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "流放",
+      "tail": "重耳",
+      "attributes": {
+        "time": "即位前已出亡，但本次为再度驱逐",
+        "description": "虽非直接下令流放，但遣勃鞮刺杀致其被迫远遁，构成事实流放",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "寺人勃鞮",
+      "relation": "刺杀",
+      "tail": "重耳",
+      "attributes": {
+        "time": "晋惠公十年初",
+        "description": "受密令行刺，未遂",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "狐突",
+      "relation": "辅佐",
+      "tail": "重耳",
+      "attributes": {
+        "time": "",
+        "description": "密书预警，实为关键辅佐行动",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "狐毛",
+      "relation": "辅佐",
+      "tail": "重耳",
+      "attributes": {
+        "time": "",
+        "description": "流亡核心谋士",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "狐偃",
+      "relation": "辅佐",
+      "tail": "重耳",
+      "attributes": {
+        "time": "",
+        "description": "流亡核心谋士，献策适齐",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "赵衰",
+      "relation": "辅佐",
+      "tail": "重耳",
+      "attributes": {
+        "time": "",
+        "description": "流亡重臣",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "庆郑",
+      "relation": "参与",
+      "tail": "韩原之战",
+      "attributes": {
+        "time": "公元前645年九月",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "参与",
+      "tail": "韩原之战",
+      "attributes": {
+        "time": "公元前645年九月",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "秦穆公",
+      "relation": "参与",
+      "tail": "韩原之战",
+      "attributes": {
+        "time": "公元前645年九月",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "梁繇靡",
+      "relation": "参与",
+      "tail": "韩原之战",
+      "attributes": {
+        "time": "公元前645年九月",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "韩原之战",
+      "relation": "导致",
+      "tail": "晋惠公被囚",
+      "attributes": {
+        "time": "公元前645年九月",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公被囚",
+      "relation": "导致",
+      "tail": "晋惠公归国",
+      "attributes": {
+        "time": "公元前645年十一月",
+        "description": "囚禁是归国前提",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公归国",
+      "relation": "导致",
+      "tail": "庆郑就刑",
+      "attributes": {
+        "time": "归国当日",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公归国",
+      "relation": "导致",
+      "tail": "太子圉为质",
+      "attributes": {
+        "time": "归国后即行",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "敌对",
+      "tail": "重耳",
+      "attributes": {
+        "time": "即位后始终",
+        "description": "惠公视重耳为‘心腹之疾’，必欲除之",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "庆郑",
+      "relation": "敌对",
+      "tail": "梁繇靡",
+      "attributes": {
+        "time": "韩原之战时",
+        "description": "梁繇靡因庆郑呼救致失擒秦君，‘深恨庆郑’",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋国",
+      "relation": "同盟",
+      "tail": "秦国",
+      "attributes": {
+        "time": "秦穆公在位前期",
+        "description": "有婚姻之盟，文本称‘婚姻之好’",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋国",
+      "relation": "敌对",
+      "tail": "秦国",
+      "attributes": {
+        "time": "韩原之战前后",
+        "description": "因背约而交恶，爆发战争",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "居住于",
+      "tail": "翟国",
+      "attributes": {
+        "time": "流亡十二年",
+        "description": "明确‘在翟十二年’",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "居住于",
+      "tail": "灵台山",
+      "attributes": {
+        "time": "被囚期间",
+        "description": "囚于灵台山",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "晋惠公",
+      "relation": "出生于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "",
+        "description": "为晋献公之子，生于晋",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "出生于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "",
+        "description": "为晋献公之子，生于晋",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "秦穆公",
+      "relation": "出生于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "",
+        "description": "为秦德公之子，生于秦",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "庆郑",
+      "relation": "出生于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "",
+        "description": "晋国大夫，当生于晋",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "勃鞮",
+      "relation": "任职于",
+      "tail": "晋惠公",
+      "attributes": {
+        "time": "晋惠公在位初期",
+        "description": "奉惠公命追杀重耳",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "勃鞮",
+      "relation": "任职于",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "晋献公晚期",
+        "description": "曾奉献公命伐蒲",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "父子",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "兄弟",
+      "tail": "晋惠公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "狐偃",
+      "relation": "舅父",
+      "tail": "重耳",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "狐毛",
+      "relation": "兄弟",
+      "tail": "狐偃",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "参与",
+      "tail": "追杀重耳事件",
+      "attributes": {
+        "time": "晋惠公在位初期",
+        "description": "被追杀对象",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "勃鞮",
+      "relation": "参与",
+      "tail": "追杀重耳事件",
+      "attributes": {
+        "time": "晋惠公在位初期",
+        "description": "执行者",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "老国舅",
+      "relation": "参与",
+      "tail": "追杀重耳事件",
+      "attributes": {
+        "time": "晋惠公在位初期",
+        "description": "两次送信预警",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "翟君",
+      "relation": "参与",
+      "tail": "追杀重耳事件",
+      "attributes": {
+        "time": "晋惠公在位初期",
+        "description": "下令严查关津助重耳脱身",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "参与",
+      "tail": "卫国拒纳重耳事件",
+      "attributes": {
+        "time": "离翟后",
+        "description": "被拒者",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "卫文公",
+      "relation": "参与",
+      "tail": "卫国拒纳重耳事件",
+      "attributes": {
+        "time": "离翟后",
+        "description": "决策拒纳",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "宁速",
+      "relation": "参与",
+      "tail": "卫国拒纳重耳事件",
+      "attributes": {
+        "time": "离翟后",
+        "description": "主张迎纳",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "参与",
+      "tail": "五鹿乞食事件",
+      "attributes": {
+        "time": "过卫途中",
+        "description": "乞食者，拜受土块",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "狐偃",
+      "relation": "参与",
+      "tail": "五鹿乞食事件",
+      "attributes": {
+        "time": "过卫途中",
+        "description": "代求食，解土为吉兆",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "魏犨",
+      "relation": "参与",
+      "tail": "五鹿乞食事件",
+      "attributes": {
+        "time": "过卫途中",
+        "description": "怒碎食器",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "田夫",
+      "relation": "参与",
+      "tail": "五鹿乞食事件",
+      "attributes": {
+        "time": "过卫途中",
+        "description": "戏赠土块",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "参与",
+      "tail": "介子推割股事件",
+      "attributes": {
+        "time": "五鹿之后",
+        "description": "受食者",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "介子推",
+      "relation": "参与",
+      "tail": "介子推割股事件",
+      "attributes": {
+        "time": "五鹿之后",
+        "description": "割股奉君",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "参与",
+      "tail": "齐桓公礼遇重耳事件",
+      "attributes": {
+        "time": "周襄王八年",
+        "description": "被礼遇对象",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "齐桓公",
+      "relation": "参与",
+      "tail": "齐桓公礼遇重耳事件",
+      "attributes": {
+        "time": "周襄王八年",
+        "description": "主导礼遇",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "赵衰",
+      "relation": "参与",
+      "tail": "齐桓公礼遇重耳事件",
+      "attributes": {
+        "time": "周襄王八年",
+        "description": "随行辅臣",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "发生于",
+      "tail": "五鹿",
+      "attributes": {
+        "time": "过卫途中",
+        "description": "五鹿乞食事件发生地",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "发生于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "离翟后",
+        "description": "卫国拒纳事件发生地",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "发生于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "周襄王八年",
+        "description": "齐桓公礼遇事件发生地",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "勃鞮",
+      "relation": "发生于",
+      "tail": "翟国",
+      "attributes": {
+        "time": "晋惠公在位初期",
+        "description": "追杀重耳事件发生地",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "勃鞮",
+      "relation": "出生于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "齐桓公",
+      "relation": "出生于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "卫文公",
+      "relation": "出生于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "居住于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "周襄王八年始",
+        "description": "流亡中期庇护所",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "卫国",
+      "relation": "属于",
+      "tail": "周朝",
+      "attributes": {
+        "time": "",
+        "description": "诸侯国",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "齐国",
+      "relation": "属于",
+      "tail": "周朝",
+      "attributes": {
+        "time": "",
+        "description": "诸侯国",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "介子推",
+      "relation": "辅佐",
+      "tail": "重耳",
+      "attributes": {
+        "time": "流亡全程",
+        "description": "忠义之臣",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "魏犨",
+      "relation": "辅佐",
+      "tail": "重耳",
+      "attributes": {
+        "time": "流亡全程",
+        "description": "勇力随从",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "鲍叔牙",
+      "attributes": {
+        "time": "齐桓公在位中后期",
+        "description": "鲍叔牙为相谏诤",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "竖刁",
+      "attributes": {
+        "time": "齐桓公晚年",
+        "description": "复职为近侍",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "雍巫",
+      "attributes": {
+        "time": "齐桓公晚年",
+        "description": "复职为庖人",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "开方",
+      "attributes": {
+        "time": "齐桓公晚年",
+        "description": "复职为近臣",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "鲍叔牙",
+      "relation": "冤杀",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "齐桓公晚年",
+        "description": "因谏不听，愤郁而卒，实为政治迫害致死",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "竖刁",
+      "relation": "敌对",
+      "tail": "鲍叔牙",
+      "attributes": {
+        "time": "复职前后",
+        "description": "政见根本对立",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "雍巫",
+      "relation": "敌对",
+      "tail": "鲍叔牙",
+      "attributes": {
+        "time": "复职前后",
+        "description": "政见根本对立",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "开方",
+      "relation": "敌对",
+      "tail": "鲍叔牙",
+      "attributes": {
+        "time": "复职前后",
+        "description": "政见根本对立",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "重耳",
+      "relation": "导致",
+      "tail": "齐桓公礼遇重耳事件",
+      "attributes": {
+        "time": "周襄王八年",
+        "description": "因其贤名与流亡身份引发礼遇",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "齐桓公",
+      "relation": "导致",
+      "tail": "齐桓公复用三佞事件",
+      "attributes": {
+        "time": "齐桓公晚年",
+        "description": "主观决断致佞臣复起",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "长卫姬",
+      "relation": "引发",
+      "tail": "齐桓公复用三佞事件",
+      "attributes": {
+        "time": "齐桓公晚年",
+        "description": "进言促成复召",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "土块",
+      "relation": "象征",
+      "tail": "晋国土地",
+      "attributes": {
+        "time": "五鹿乞食时",
+        "description": "狐偃解为得国之兆",
+        "chapter": 31
+      },
+      "chapter": 31
+    },
+    {
+      "head": "股肉",
+      "relation": "象征",
+      "tail": "忠臣之义",
+      "attributes": {
+        "time": "割股时",
+        "description": "介子推自述‘忠臣杀身以事其君’",
+        "chapter": 31
+      },
+      "chapter": 31
+    }
+  ]
+}

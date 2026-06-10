@@ -1,0 +1,1554 @@
+{
+  "chapter": 28,
+  "chapter_name": "第二十八回",
+  "entities": [
+    {
+      "name": "重耳",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "公子重耳"
+        ],
+        "title": "",
+        "gender": "男",
+        "description": "晋献公之子，晋文公，贤德著称，后为晋君",
+        "family": {
+          "father": "晋献公",
+          "brother": [
+            "夷吾",
+            "申生"
+          ]
+        },
+        "faction": "流亡派/贤臣支持派",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "夷吾",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "公子夷吾",
+          "晋惠公"
+        ],
+        "title": "晋君",
+        "gender": "男",
+        "description": "晋献公之子，继位为晋惠公，背信寡恩，失众望",
+        "family": {
+          "father": "晋献公",
+          "brother": [
+            "重耳",
+            "申生"
+          ]
+        },
+        "faction": "秦-supported即位派",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "公子絷",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "秦国大夫",
+        "gender": "男",
+        "description": "秦穆公使臣，奉命赴梁吊夷吾并议纳君之事",
+        "family": "",
+        "faction": "秦国使臣",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "郤芮",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "中大夫",
+        "gender": "男",
+        "description": "夷吾心腹谋臣，主张背约拒割地，后被丕郑父指为阻挠纳秦者",
+        "family": "",
+        "faction": "夷吾亲信派",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "里克",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "大夫",
+        "gender": "男",
+        "description": "晋国重臣，曾杀奚齐、卓子，迎立夷吾，后因谏割地被郤芮胁迫噤声",
+        "family": "",
+        "faction": "晋国旧臣派/拥立派",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "丕郑父",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "丕郑"
+        ],
+        "title": "大夫",
+        "gender": "男",
+        "description": "晋国大夫，曾受夷吾许田之诺，后因失信怨恨，密谋反夷吾、迎重耳",
+        "family": "",
+        "faction": "反夷吾派/重耳支持派",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "秦穆公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "秦伯"
+        ],
+        "title": "秦国国君",
+        "gender": "男",
+        "description": "秦国君主，欲借纳晋君以成名于天下，初欲纳重耳，后听公子絷劝而纳夷吾",
+        "family": {
+          "spouse": "穆姬"
+        },
+        "faction": "秦国君主",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "穆姬",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "秦穆公夫人",
+        "gender": "女",
+        "description": "晋世子申生之妹，幼育于贾君宫，贤德，劝夷吾厚待贾君及群公子",
+        "family": {
+          "brother": "申生",
+          "stepmother": "贾君"
+        },
+        "faction": "晋秦联姻纽带",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "贾君",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "晋献公次妃",
+        "gender": "女",
+        "description": "晋献公次妃，抚养穆姬，夷吾即位后被要求厚待",
+        "family": {
+          "foster-daughter": "穆姬"
+        },
+        "faction": "晋宫旧族",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "申生",
+      "type": "人物",
+      "attributes": {
+        "alias": "晋世子",
+        "title": "晋国太子",
+        "gender": "男",
+        "description": "晋献公嫡长子，穆姬之兄，早逝",
+        "family": {
+          "father": "晋献公",
+          "sister": "穆姬"
+        },
+        "faction": "晋国正统继承人（已故）",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "吕饴甥",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "中大夫",
+        "gender": "男",
+        "description": "夷吾心腹，力主拒割河西五城，后被丕郑父指为阻挠纳秦者",
+        "family": "",
+        "faction": "夷吾亲信派",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "虢射",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "上大夫",
+        "gender": "男",
+        "description": "夷吾所任上大夫，与吕饴甥同为拒割地主张者",
+        "family": "",
+        "faction": "夷吾亲信派",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "狐突",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "上大夫",
+        "gender": "男",
+        "description": "晋国老臣，被里克、丕郑父请为迎夷吾主事者",
+        "family": {
+          "son": [
+            "狐毛",
+            "狐偃"
+          ]
+        },
+        "faction": "晋国旧臣派",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "屠岸夷",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "下大夫",
+        "gender": "男",
+        "description": "夷吾所任下大夫",
+        "family": "",
+        "faction": "夷吾亲信派",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "公孙枝",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "秦国大夫",
+        "gender": "男",
+        "description": "秦穆公使臣，率车三百乘纳夷吾入晋",
+        "family": "",
+        "faction": "秦国使臣",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "齐桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "齐侯"
+        ],
+        "title": "齐国国君",
+        "gender": "男",
+        "description": "春秋霸主，闻晋乱欲合诸侯谋之，亲至高梁，后因秦师已出而返",
+        "family": "",
+        "faction": "中原霸主",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "周惠王",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "周天子",
+        "gender": "男",
+        "description": "东周天子，遣王子党率师助纳夷吾",
+        "family": "",
+        "faction": "周王室",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "王子党",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "周大夫",
+        "gender": "男",
+        "description": "周惠王所遣大夫，率师至晋助纳夷吾",
+        "family": "",
+        "faction": "周王室使臣",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "公孙隰朋",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "齐桓公使臣，会周、秦之师纳夷吾",
+        "family": "",
+        "faction": "齐国使臣",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "梁繇靡",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "夷吾所遣使臣，从王子党如周谢恩",
+        "family": "",
+        "faction": "夷吾使臣",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "韩简",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "夷吾所遣使臣，从隰朋如齐谢恩",
+        "family": "",
+        "faction": "夷吾使臣",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "冷至",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "秦国大夫",
+        "gender": "男",
+        "description": "秦穆公所遣聘使，随丕郑父赴晋诱杀吕饴甥、郤芮",
+        "family": "",
+        "faction": "秦国使臣",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "秦国",
+      "type": "国家",
+      "attributes": {
+        "name": "秦国",
+        "ruler": "秦穆公",
+        "capital": "雍",
+        "description": "春秋强国，位于西陲，与晋有姻亲及政治博弈关系",
+        "status": "强盛",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "晋国",
+      "type": "国家",
+      "attributes": {
+        "name": "晋国",
+        "ruler": "晋惠公（夷吾）",
+        "capital": "绛都",
+        "description": "春秋大国，内乱频仍，献公死后诸子争位",
+        "status": "新君初立，政局未稳",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "name": "齐国",
+        "ruler": "齐桓公",
+        "capital": "临淄",
+        "description": "春秋首霸，欲主导诸侯事务",
+        "status": "霸权鼎盛",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "name": "周",
+        "ruler": "周惠王",
+        "capital": "洛邑",
+        "description": "天下共主，权威衰微但仍有象征性号召力",
+        "status": "衰微而具礼制权威",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "梁",
+      "type": "地点",
+      "attributes": {
+        "name": "梁",
+        "type": "城邑",
+        "location": "晋西南，近黄河",
+        "description": "夷吾流亡所居之地",
+        "significance": "夷吾政治基地，秦使吊唁及议约之地",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "绛都",
+      "type": "地点",
+      "attributes": {
+        "name": "绛都",
+        "type": "都城",
+        "location": "晋国核心区域",
+        "description": "晋国都城，夷吾即位处",
+        "significance": "晋国政治中心",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "高梁",
+      "type": "地点",
+      "attributes": {
+        "name": "高梁",
+        "type": "地名",
+        "location": "晋国境内",
+        "description": "齐桓公亲至之地",
+        "significance": "诸侯干预晋政的地理节点",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "河外五城",
+      "type": "地点",
+      "attributes": {
+        "name": "河外五城",
+        "type": "城邑群",
+        "location": "黄河以西，东尽虢地，南及华山，内以解梁为界",
+        "description": "夷吾许诺割让予秦国之地",
+        "significance": "秦晋矛盾焦点，背信导火索",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "虢地",
+      "type": "地点",
+      "attributes": {
+        "name": "虢地",
+        "type": "古国故地",
+        "location": "今河南陕县、山西平陆一带",
+        "description": "原虢国疆域，晋所灭，属河外五城东界",
+        "significance": "战略要地，晋秦边界",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "华山",
+      "type": "地点",
+      "attributes": {
+        "name": "华山",
+        "type": "山岳",
+        "location": "今陕西华阴",
+        "description": "河外五城南界",
+        "significance": "地理标志，秦晋分野",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "解梁",
+      "type": "地点",
+      "attributes": {
+        "name": "解梁",
+        "type": "城邑",
+        "location": "今山西运城临猗县西南",
+        "description": "河外五城内界",
+        "significance": "晋国旧邑，割地谈判关键坐标",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "汾阳之田",
+      "type": "地点",
+      "attributes": {
+        "name": "汾阳之田",
+        "type": "田邑",
+        "location": "晋国汾水之北",
+        "description": "夷吾曾许里克之田，后未兑现",
+        "significance": "引发里克与郤芮冲突的利害焦点",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "负葵之田",
+      "type": "地点",
+      "attributes": {
+        "name": "负葵之田",
+        "type": "田邑",
+        "location": "晋国境内",
+        "description": "夷吾曾许丕郑父之田，后未兑现",
+        "significance": "丕郑父怨恨并密谋反叛的直接动因",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "屈城",
+      "type": "地点",
+      "attributes": {
+        "name": "屈城",
+        "type": "城邑",
+        "location": "晋国境内",
+        "description": "吕饴甥（吕甥）所据之地，其自屈城来会纳夷吾",
+        "significance": "晋国地方势力据点",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "纳夷吾入晋",
+      "type": "事件",
+      "attributes": {
+        "name": "纳夷吾入晋",
+        "time": "晋惠公元年（周襄王二年）",
+        "location": "梁→绛都",
+        "participants": [
+          "秦穆公",
+          "公子絷",
+          "公孙枝",
+          "夷吾",
+          "里克",
+          "丕郑父",
+          "狐突",
+          "齐桓公",
+          "周惠王",
+          "王子党",
+          "公孙隰朋"
+        ],
+        "cause": "晋献公死后内乱，夷吾求秦援以争位",
+        "process": "公子絷先见重耳不果，转吊夷吾；夷吾许割河外五城及金玉；秦遣公孙枝率车三百乘，联合齐、周之师纳之；里克等迎于晋界；夷吾入绛即位",
+        "result": "夷吾即位为晋惠公，秦索地未果，埋下秦晋交恶伏笔",
+        "significance": "秦首次深度干预晋国内政，开启秦晋数十年博弈序幕",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "许割河外五城",
+      "type": "事件",
+      "attributes": {
+        "name": "许割河外五城",
+        "time": "夷吾在梁时",
+        "location": "梁",
+        "participants": [
+          "夷吾",
+          "公子絷"
+        ],
+        "cause": "为换取秦国军事支持以入主晋国",
+        "process": "夷吾握絷手，面呈契书，承诺割让河外五城，并赠金玉",
+        "result": "秦接受许诺，启动纳君行动",
+        "significance": "构成夷吾对秦首要政治信用，后续背约为失信之始",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "拒割河外五城",
+      "type": "事件",
+      "attributes": {
+        "name": "拒割河外五城",
+        "time": "夷吾即位后",
+        "location": "绛都",
+        "participants": [
+          "夷吾",
+          "郤芮",
+          "吕饴甥",
+          "里克",
+          "丕郑父"
+        ],
+        "cause": "既得国，惧损实力，且大臣反对",
+        "process": "郤芮、吕饴甥力主不割；里克谏而被郤芮斥；夷吾最终采纳吕饴甥建议，作书辞秦",
+        "result": "秦穆公大怒，决意废夷吾、改纳重耳",
+        "significance": "直接导致秦晋关系破裂，催生丕郑父密谋",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "丕郑父使秦",
+      "type": "事件",
+      "attributes": {
+        "name": "丕郑父使秦",
+        "time": "拒割地后",
+        "location": "晋→秦",
+        "participants": [
+          "丕郑父",
+          "公孙枝",
+          "秦穆公"
+        ],
+        "cause": "夷吾背约不与负葵之田，丕郑父怀怨，假出使诉秦",
+        "process": "丕郑父呈国书，激怒穆公；密陈诛吕、郤、迎重耳之计",
+        "result": "秦穆公采纳，遣冷至行聘诱杀吕、郤",
+        "significance": "夷吾政权内部瓦解开端，重耳复国运动重要转折",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "中大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "中大夫",
+        "rank": "中等",
+        "duties": "参议国政，辅佐国君",
+        "holder": [
+          "吕饴甥",
+          "郤芮"
+        ],
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "上大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "上大夫",
+        "rank": "高等",
+        "duties": "执掌朝政，决策军国大事",
+        "holder": [
+          "狐突",
+          "虢射"
+        ],
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "下大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "下大夫",
+        "rank": "低等",
+        "duties": "执行政令，处理具体事务",
+        "holder": [
+          "屠岸夷"
+        ],
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "黄金四十镒",
+      "type": "物品",
+      "attributes": {
+        "name": "黄金四十镒",
+        "type": "贵金属",
+        "description": "夷吾贿赂公子絷之物，一镒约合二十两",
+        "owner": "夷吾",
+        "significance": "夷吾收买秦臣以促成纳君的关键财物",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "name": "白玉之珩六双",
+      "type": "物品",
+      "attributes": {
+        "name": "白玉之珩六双",
+        "type": "礼器/佩玉",
+        "description": "古代冠冕两侧悬瑱之玉饰，象征身份与诚意",
+        "owner": "夷吾",
+        "significance": "夷吾向秦国使臣示诚的重要礼器",
+        "first_chapter": 28,
+        "chapter": 28
+      },
+      "chapter": 28
+    }
+  ],
+  "relations": [
+    {
+      "head": "公子絷",
+      "relation": "任职于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "",
+        "description": "秦国大夫",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "父子",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "重耳",
+      "relation": "父子",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "申生",
+      "relation": "父子",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "兄弟",
+      "tail": "重耳",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "兄弟",
+      "tail": "申生",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "重耳",
+      "relation": "兄弟",
+      "tail": "申生",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "穆姬",
+      "relation": "夫妻",
+      "tail": "秦穆公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "穆姬",
+      "relation": "兄妹",
+      "tail": "申生",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "穆姬",
+      "relation": "母子",
+      "tail": "贾君",
+      "attributes": {
+        "time": "",
+        "description": "贾君抚育穆姬",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "参与",
+      "tail": "纳夷吾入晋",
+      "attributes": {
+        "time": "晋惠公元年",
+        "description": "被纳者",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "秦穆公",
+      "relation": "参与",
+      "tail": "纳夷吾入晋",
+      "attributes": {
+        "time": "晋惠公元年",
+        "description": "主导纳君者",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "公子絷",
+      "relation": "参与",
+      "tail": "纳夷吾入晋",
+      "attributes": {
+        "time": "晋惠公元年",
+        "description": "前期使节",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "公孙枝",
+      "relation": "参与",
+      "tail": "纳夷吾入晋",
+      "attributes": {
+        "time": "晋惠公元年",
+        "description": "军事执行者",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "里克",
+      "relation": "参与",
+      "tail": "纳夷吾入晋",
+      "attributes": {
+        "time": "晋惠公元年",
+        "description": "晋国内应迎立者",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "丕郑父",
+      "relation": "参与",
+      "tail": "纳夷吾入晋",
+      "attributes": {
+        "time": "晋惠公元年",
+        "description": "晋国内应迎立者",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "狐突",
+      "relation": "参与",
+      "tail": "纳夷吾入晋",
+      "attributes": {
+        "time": "晋惠公元年",
+        "description": "迎立主事者",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "齐桓公",
+      "relation": "参与",
+      "tail": "纳夷吾入晋",
+      "attributes": {
+        "time": "晋惠公元年",
+        "description": "联合干预者",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "周惠王",
+      "relation": "参与",
+      "tail": "纳夷吾入晋",
+      "attributes": {
+        "time": "晋惠公元年",
+        "description": "联合干预者",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "王子党",
+      "relation": "参与",
+      "tail": "纳夷吾入晋",
+      "attributes": {
+        "time": "晋惠公元年",
+        "description": "周室代表",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "公孙隰朋",
+      "relation": "参与",
+      "tail": "纳夷吾入晋",
+      "attributes": {
+        "time": "晋惠公元年",
+        "description": "齐国代表",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "发生于",
+      "tail": "梁",
+      "attributes": {
+        "time": "",
+        "description": "流亡居所及秦使吊唁地",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "发生于",
+      "tail": "绛都",
+      "attributes": {
+        "time": "即位时",
+        "description": "即位地点",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "纳夷吾入晋",
+      "relation": "发生于",
+      "tail": "梁",
+      "attributes": {
+        "time": "",
+        "description": "起始地",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "纳夷吾入晋",
+      "relation": "发生于",
+      "tail": "绛都",
+      "attributes": {
+        "time": "",
+        "description": "完成地",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "许割河外五城",
+      "relation": "发生于",
+      "tail": "梁",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "拒割河外五城",
+      "relation": "发生于",
+      "tail": "绛都",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "丕郑父使秦",
+      "relation": "发生于",
+      "tail": "晋→秦",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "导致",
+      "tail": "拒割河外五城",
+      "attributes": {
+        "time": "",
+        "description": "决策者",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "郤芮",
+      "relation": "辅佐",
+      "tail": "夷吾",
+      "attributes": {
+        "time": "即位前后",
+        "description": "核心谋臣",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "吕饴甥",
+      "relation": "辅佐",
+      "tail": "夷吾",
+      "attributes": {
+        "time": "即位前后",
+        "description": "核心谋臣",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "虢射",
+      "relation": "辅佐",
+      "tail": "夷吾",
+      "attributes": {
+        "time": "即位后",
+        "description": "上大夫",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "狐突",
+      "relation": "辅佐",
+      "tail": "夷吾",
+      "attributes": {
+        "time": "即位时",
+        "description": "迎立主事者",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "里克",
+      "relation": "辅佐",
+      "tail": "夷吾",
+      "attributes": {
+        "time": "即位时",
+        "description": "迎立功臣",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "丕郑父",
+      "relation": "辅佐",
+      "tail": "夷吾",
+      "attributes": {
+        "time": "即位时",
+        "description": "迎立功臣",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "吕饴甥",
+      "relation": "冤杀",
+      "tail": "丕郑父",
+      "attributes": {
+        "time": "未来",
+        "description": "丕郑父密谋后，吕、郤将被秦诱杀，但文本未发生",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "郤芮",
+      "relation": "冤杀",
+      "tail": "丕郑父",
+      "attributes": {
+        "time": "未来",
+        "description": "同上",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "流放",
+      "tail": "里克",
+      "attributes": {
+        "time": "未来",
+        "description": "文本未发生，仅暗示矛盾激化",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "流放",
+      "tail": "丕郑父",
+      "attributes": {
+        "time": "未来",
+        "description": "丕郑父出使实为脱身密谋，非真流放",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "君臣",
+      "tail": "郤芮",
+      "attributes": {
+        "time": "即位后",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "君臣",
+      "tail": "吕饴甥",
+      "attributes": {
+        "time": "即位后",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "君臣",
+      "tail": "虢射",
+      "attributes": {
+        "time": "即位后",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "君臣",
+      "tail": "狐突",
+      "attributes": {
+        "time": "即位后",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "君臣",
+      "tail": "里克",
+      "attributes": {
+        "time": "即位时",
+        "description": "后因谏被胁",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "君臣",
+      "tail": "丕郑父",
+      "attributes": {
+        "time": "即位时",
+        "description": "后因失信生怨",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "秦穆公",
+      "relation": "君臣",
+      "tail": "公子絷",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "秦穆公",
+      "relation": "君臣",
+      "tail": "公孙枝",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "秦穆公",
+      "relation": "君臣",
+      "tail": "冷至",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "朋友",
+      "tail": "里克",
+      "attributes": {
+        "time": "求立时",
+        "description": "夷吾许诺酬谢",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "朋友",
+      "tail": "丕郑父",
+      "attributes": {
+        "time": "求立时",
+        "description": "夷吾许诺酬谢",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "里克",
+      "relation": "朋友",
+      "tail": "丕郑父",
+      "attributes": {
+        "time": "共同迎立时",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "里克",
+      "relation": "敌对",
+      "tail": "郤芮",
+      "attributes": {
+        "time": "拒割地议时",
+        "description": "当廷冲突",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "丕郑父",
+      "relation": "敌对",
+      "tail": "郤芮",
+      "attributes": {
+        "time": "使秦前",
+        "description": "指其阻挠",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "丕郑父",
+      "relation": "敌对",
+      "tail": "吕饴甥",
+      "attributes": {
+        "time": "使秦前",
+        "description": "指其阻挠",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "秦国",
+      "relation": "同盟",
+      "tail": "夷吾",
+      "attributes": {
+        "time": "纳君前",
+        "description": "以割地为条件的政治同盟",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "齐国",
+      "relation": "同盟",
+      "tail": "周王室",
+      "attributes": {
+        "time": "纳君时",
+        "description": "联合出兵",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "秦国",
+      "relation": "同盟",
+      "tail": "周王室",
+      "attributes": {
+        "time": "纳君时",
+        "description": "联合出兵",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "秦国",
+      "relation": "同盟",
+      "tail": "齐国",
+      "attributes": {
+        "time": "纳君时",
+        "description": "联合出兵",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "出生于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "重耳",
+      "relation": "出生于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "申生",
+      "relation": "出生于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "穆姬",
+      "relation": "出生于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "秦穆公",
+      "relation": "居住于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "居住于",
+      "tail": "梁",
+      "attributes": {
+        "time": "流亡期",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "居住于",
+      "tail": "绛都",
+      "attributes": {
+        "time": "即位后",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "里克",
+      "relation": "居住于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "丕郑父",
+      "relation": "居住于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "河外五城",
+      "relation": "属于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "割让前",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "负葵之田",
+      "relation": "属于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "许诺前",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "汾阳之田",
+      "relation": "属于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "许诺前",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "解梁",
+      "relation": "属于",
+      "tail": "河外五城",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "虢地",
+      "relation": "属于",
+      "tail": "河外五城",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "华山",
+      "relation": "属于",
+      "tail": "河外五城",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 28
+      },
+      "chapter": 28
+    },
+    {
+      "head": "夷吾",
+      "relation": "引发",
+      "tail": "丕郑父使秦",
+      "attributes": {
+        "time": "",
+        "description": "因失信致丕郑父怨而密谋",
+        "chapter": 28
+      },
+      "chapter": 28
+    }
+  ]
+}

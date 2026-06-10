@@ -1,0 +1,2614 @@
+{
+  "chapter": 10,
+  "chapter_name": "第十回",
+  "entities": [
+    {
+      "name": "陈桓公",
+      "type": "人物",
+      "attributes": {
+        "gender": "男",
+        "description": "陈国君主，被庶子公子佗弑杀",
+        "faction": "陈国公室",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "公子跃",
+      "type": "人物",
+      "attributes": {
+        "name": "公子跃",
+        "alias": "陈厉公",
+        "gender": "男",
+        "description": "陈桓公庶子，蔡侯外甥，后被蔡季拥立为陈国君主",
+        "family": "父：陈桓公；母：蔡姬；舅：蔡侯封人",
+        "faction": "陈国公室",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "蔡侯封人",
+      "type": "人物",
+      "attributes": {
+        "name": "蔡侯封人",
+        "title": "蔡侯",
+        "gender": "男",
+        "description": "蔡国君主，蔡姬之兄，公子跃之舅",
+        "faction": "蔡国公室",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "伯爰诸",
+      "type": "人物",
+      "attributes": {
+        "name": "伯爰诸",
+        "title": "陈国大夫",
+        "gender": "男",
+        "description": "陈国将领，参与伐郑，向蔡季密告陈佗失政",
+        "faction": "陈国卿族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "蔡季",
+      "type": "人物",
+      "attributes": {
+        "name": "蔡季",
+        "title": "蔡国公子、将领",
+        "gender": "男",
+        "description": "蔡侯之弟，率军袭杀陈佗，拥立公子跃为陈厉公",
+        "family": "兄：蔡侯封人",
+        "faction": "蔡国公室",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "公子佗",
+      "type": "人物",
+      "attributes": {
+        "name": "公子佗",
+        "alias": "陈废公",
+        "gender": "男",
+        "description": "陈桓公庶子，弑君篡位，仅在位一年零六个月即被蔡季诛杀",
+        "family": "父：陈桓公；侄：公子跃（继任者）",
+        "faction": "陈国公室（篡位派）",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "周桓王",
+      "type": "人物",
+      "attributes": {
+        "name": "周桓王",
+        "title": "周天子",
+        "gender": "男",
+        "description": "东周君主，于𦈡葛之战败于郑庄公",
+        "faction": "周王室",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "熊通",
+      "type": "人物",
+      "attributes": {
+        "name": "熊通",
+        "alias": "楚武王",
+        "title": "楚君",
+        "gender": "男",
+        "description": "楚国国君，蚡冒之弟，弑蚡冒之子自立，后僭号称王",
+        "family": "兄：蚡冒；侄：蚡冒之子（被弑）",
+        "faction": "楚国芈姓王族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "蚡冒",
+      "type": "人物",
+      "attributes": {
+        "name": "蚡冒",
+        "title": "楚君",
+        "gender": "男",
+        "description": "楚国国君，熊仪（若敖）之孙，熊眴之号，卒后其子被熊通所弑",
+        "faction": "楚国芈姓王族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "斗伯比",
+      "type": "人物",
+      "attributes": {
+        "name": "斗伯比",
+        "title": "楚国令尹",
+        "gender": "男",
+        "description": "楚国重臣，为熊通献计制服诸侯、图谋称王",
+        "faction": "楚国斗氏卿族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "薳章",
+      "type": "人物",
+      "attributes": {
+        "name": "薳章",
+        "title": "楚国大夫",
+        "gender": "男",
+        "description": "楚国使臣，奉熊通命赴随求成，后受命责黄、随",
+        "faction": "楚国薳氏贵族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "季梁",
+      "type": "人物",
+      "attributes": {
+        "name": "季梁",
+        "title": "随国贤臣",
+        "gender": "男",
+        "description": "随国重臣，屡谏随侯避楚锋芒、修德备御，识破楚示弱之计",
+        "faction": "随国公室辅臣",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "少师",
+      "type": "人物",
+      "attributes": {
+        "name": "少师",
+        "title": "随国谀臣",
+        "gender": "男",
+        "description": "随侯宠臣，浅薄好谀，误国致败，战死于青林山",
+        "faction": "随国佞幸集团",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "随侯",
+      "type": "人物",
+      "attributes": {
+        "name": "随侯",
+        "title": "随国君主",
+        "gender": "男",
+        "description": "汉东大国随国君主，轻信少师，拒谏出战，兵败几亡国",
+        "faction": "随国公室",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "屈瑕",
+      "type": "人物",
+      "attributes": {
+        "name": "屈瑕",
+        "title": "楚国大夫",
+        "gender": "男",
+        "description": "楚国使臣，奉熊通命责随不赴沈鹿之会",
+        "faction": "楚国屈氏贵族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "斗丹",
+      "type": "人物",
+      "attributes": {
+        "name": "斗丹",
+        "title": "楚国将领",
+        "gender": "男",
+        "description": "楚将，阵斩少师于青林山之战",
+        "faction": "楚国斗氏军事贵族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "熊率比",
+      "type": "人物",
+      "attributes": {
+        "name": "熊率比",
+        "title": "楚国大夫",
+        "gender": "男",
+        "description": "楚臣，质疑斗伯比对少师示弱之策的有效性",
+        "faction": "楚国熊氏宗族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "鬻熊",
+      "type": "人物",
+      "attributes": {
+        "name": "鬻熊",
+        "title": "火正、周文王武王之师",
+        "gender": "男",
+        "description": "楚先祖，博学有道，周文王、武王尊为师，芈姓熊氏始祖",
+        "faction": "楚国先祖",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "熊绎",
+      "type": "人物",
+      "attributes": {
+        "name": "熊绎",
+        "title": "楚国始封君",
+        "gender": "男",
+        "description": "鬻熊曾孙，周成王时受封于荆蛮，子爵，都丹阳，楚国开国之君",
+        "faction": "楚国芈姓王族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "熊渠",
+      "type": "人物",
+      "attributes": {
+        "name": "熊渠",
+        "title": "楚君",
+        "gender": "男",
+        "description": "楚国国君，五传至熊渠，得江汉民心，僭号称王，后因周厉王暴虐去王号",
+        "faction": "楚国芈姓王族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "熊仪",
+      "type": "人物",
+      "attributes": {
+        "name": "熊仪",
+        "alias": "若敖",
+        "title": "楚君",
+        "gender": "男",
+        "description": "楚国国君，熊渠之后八传至熊仪，号若敖",
+        "faction": "楚国芈姓王族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "熊眴",
+      "type": "人物",
+      "attributes": {
+        "name": "熊眴",
+        "alias": "蚡冒",
+        "title": "楚君",
+        "gender": "男",
+        "description": "若敖之孙，蚡冒之号，卒后其子被熊通所弑",
+        "faction": "楚国芈姓王族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "陈国",
+      "type": "国家",
+      "attributes": {
+        "name": "陈国",
+        "ruler": "陈桓公、公子佗、陈厉公（公子跃）",
+        "capital": "陈邑",
+        "description": "妫姓诸侯国，周初封国，地处中原东南，与蔡国关系密切",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "蔡国",
+      "type": "国家",
+      "attributes": {
+        "name": "蔡国",
+        "ruler": "蔡侯封人",
+        "capital": "上蔡",
+        "description": "姬姓诸侯国，周武王弟叔度之后，与陈国联姻，干预陈国内政",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "楚国",
+      "type": "国家",
+      "attributes": {
+        "name": "楚国",
+        "ruler": "熊通",
+        "capital": "丹阳",
+        "description": "芈姓诸侯国，原为子爵，居荆蛮之地，熊通时僭号称王，崛起于南方",
+        "status": "周朝诸侯国（僭越称王）",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "随国",
+      "type": "国家",
+      "attributes": {
+        "name": "随国",
+        "ruler": "随侯",
+        "capital": "随邑",
+        "description": "汉东姬姓诸侯国，扼守汉水要冲，为汉淮诸国之首，楚之主要征伐对象",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "name": "周王室",
+        "ruler": "周桓王",
+        "capital": "洛邑",
+        "description": "天下共主，但权威衰落，𦈡葛之战败于郑，加速诸侯离心",
+        "status": "名义天下共主",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "黄国",
+      "type": "国家",
+      "attributes": {
+        "name": "黄国",
+        "description": "嬴姓诸侯国，位于今河南潢川，汉东小国之一，未赴沈鹿之会后遣使谢罪",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "巴国",
+      "type": "国家",
+      "attributes": {
+        "name": "巴国",
+        "description": "姬姓（一说廪君蛮）诸侯国，位于汉水上游及川东，参与沈鹿之会",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "庸国",
+      "type": "国家",
+      "attributes": {
+        "name": "庸国",
+        "description": "姞姓诸侯国，位于鄂西、陕南，参与沈鹿之会",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "濮国",
+      "type": "国家",
+      "attributes": {
+        "name": "濮国",
+        "description": "西南部族方国统称，此处指参与沈鹿之会的濮人部族",
+        "status": "方国/部族",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "邓国",
+      "type": "国家",
+      "attributes": {
+        "name": "邓国",
+        "description": "曼姓诸侯国，位于今湖北襄阳北，参与沈鹿之会",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "鄾国",
+      "type": "国家",
+      "attributes": {
+        "name": "鄾国",
+        "description": "姬姓小国，邓之附庸，参与沈鹿之会",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "绞国",
+      "type": "国家",
+      "attributes": {
+        "name": "绞国",
+        "description": "偃姓小国，位于汉水流域，参与沈鹿之会",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "罗国",
+      "type": "国家",
+      "attributes": {
+        "name": "罗国",
+        "description": "熊姓小国，位于今湖北宜城西，参与沈鹿之会",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "郧国",
+      "type": "国家",
+      "attributes": {
+        "name": "郧国",
+        "description": "妘姓小国，位于今湖北安陆，参与沈鹿之会",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "贰国",
+      "type": "国家",
+      "attributes": {
+        "name": "贰国",
+        "description": "偃姓小国，位于今湖北应山，参与沈鹿之会",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "轸国",
+      "type": "国家",
+      "attributes": {
+        "name": "轸国",
+        "description": "偃姓小国，位于今湖北应城，参与沈鹿之会",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "申国",
+      "type": "国家",
+      "attributes": {
+        "name": "申国",
+        "description": "姜姓诸侯国，位于今河南南阳，参与沈鹿之会",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "江国",
+      "type": "国家",
+      "attributes": {
+        "name": "江国",
+        "description": "嬴姓诸侯国，位于今河南正阳，参与沈鹿之会",
+        "status": "周朝诸侯国",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "丹阳",
+      "type": "地点",
+      "attributes": {
+        "name": "丹阳",
+        "type": "都城",
+        "location": "荆山一带（今湖北秭归或枝江）",
+        "description": "楚国早期都城，熊绎受封之地",
+        "significance": "楚国发祥地",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "瑕",
+      "type": "地点",
+      "attributes": {
+        "name": "瑕",
+        "type": "军营驻地",
+        "location": "随国边境附近",
+        "description": "楚军屯兵之所，薳章在此与少师结盟",
+        "significance": "楚诱随关键地点",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "沈鹿",
+      "type": "地点",
+      "attributes": {
+        "name": "沈鹿",
+        "type": "会盟地",
+        "location": "楚国境内",
+        "description": "楚国召集汉东诸国会盟之地",
+        "significance": "楚确立区域霸权的标志性会盟",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "青林山",
+      "type": "地点",
+      "attributes": {
+        "name": "青林山",
+        "type": "战场",
+        "location": "随国境内",
+        "description": "随楚交战之地，少师战死、随军大败处",
+        "significance": "楚胜随的关键战役发生地",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "汉水",
+      "type": "地点",
+      "attributes": {
+        "name": "汉水",
+        "type": "河流",
+        "location": "汉东地区",
+        "description": "随国与楚国之间的重要地理分界与交通线",
+        "significance": "楚军伐随驻军地（汉、淮二水之间）",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "淮水",
+      "type": "地点",
+      "attributes": {
+        "name": "淮水",
+        "type": "河流",
+        "location": "汉东地区",
+        "description": "与汉水并列为楚军伐随驻军区域",
+        "significance": "楚军伐随驻军地（汉、淮二水之间）",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "陈桓公之庙",
+      "type": "地点",
+      "attributes": {
+        "name": "陈桓公之庙",
+        "type": "宗庙",
+        "location": "陈国都城",
+        "description": "祭祀陈桓公的宗庙",
+        "significance": "蔡季以逆佗之首祭于此，宣示讨逆合法性",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "弑杀陈佗事件",
+      "type": "事件",
+      "attributes": {
+        "name": "弑杀陈佗事件",
+        "time": "周桓王十四年",
+        "location": "陈国界口、陈都",
+        "participants": [
+          "蔡季",
+          "公子跃",
+          "陈佗",
+          "伯爰诸"
+        ],
+        "cause": "陈佗篡弑陈桓公，人心不服，且荒于田猎",
+        "process": "蔡季依伯爰诸密报，设伏于界口，伪作猎人诱陈佗出猎，擒而枭首",
+        "result": "陈佗被杀，公子跃被拥立为陈厉公，陈蔡关系转睦",
+        "significance": "典型的小国借外力平定内乱、扶立合法君主事件",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "楚僭号称王事件",
+      "type": "event",
+      "attributes": {
+        "name": "楚僭号称王事件",
+        "time": "周桓王兵败𦈡葛之后",
+        "location": "楚国及汉东诸国（瑕、沈鹿、青林山等）",
+        "participants": [
+          "熊通",
+          "斗伯比",
+          "薳章",
+          "屈瑕",
+          "随侯",
+          "季梁",
+          "少师"
+        ],
+        "cause": "周王室衰微，熊通强横，欲借威服诸侯以正王号",
+        "process": "先示弱于随→结盟→诱其追击失败→会盟沈鹿→伐随→迫其请成→借随请周赐王号",
+        "result": "楚实质称王，开启诸侯僭越先河；随降服，汉东诸国多从",
+        "significance": "标志周代分封体系崩溃与南方楚国崛起的里程碑事件",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "沈鹿之会",
+      "type": "事件",
+      "attributes": {
+        "name": "沈鹿之会",
+        "time": "孟夏之朔（某年四月朔日）",
+        "location": "沈鹿",
+        "participants": [
+          "熊通",
+          "巴、庸、濮、邓、鄾、绞、罗、郧、贰、轸、申、江诸国"
+        ],
+        "cause": "楚欲确立汉东霸权，以盟会形式号令诸国",
+        "process": "楚遣使遍告诸国赴会，黄、随不至，楚分别问责",
+        "result": "黄谢罪，随拒会，楚遂伐随",
+        "significance": "楚国首次以盟主身份召集区域性会盟",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "青林山之战",
+      "type": "事件",
+      "attributes": {
+        "name": "青林山之战",
+        "time": "沈鹿之会后不久",
+        "location": "青林山",
+        "participants": [
+          "随侯",
+          "季梁",
+          "少师",
+          "熊通",
+          "斗丹"
+        ],
+        "cause": "随侯拒赴沈鹿之会，楚以叛盟为由伐随",
+        "process": "随侯不听季梁之谏，以少师为戎右出战，中楚诱敌之计，大败",
+        "result": "少师战死，随军十不存三，随侯仅以身免，被迫请成",
+        "significance": "楚确立对汉东霸权的关键战役",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "子爵",
+      "type": "官职",
+      "attributes": {
+        "name": "子爵",
+        "rank": "五等爵第三等（公侯伯子男）",
+        "duties": "镇守边疆、奉王命征伐、朝聘纳贡",
+        "holder": [
+          "楚国（初封）",
+          "楚国（熊绎始封）"
+        ],
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "令尹",
+      "type": "官职",
+      "attributes": {
+        "name": "令尹",
+        "rank": "楚国最高行政军事长官，相当于宰相兼元帅",
+        "duties": "总揽国政、统帅三军、外交决策",
+        "holder": [
+          "斗伯比"
+        ],
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "大夫",
+        "rank": "诸侯国高级官员",
+        "duties": "辅佐国君、领兵出征、出使他国",
+        "holder": [
+          "伯爰诸",
+          "薳章",
+          "屈瑕",
+          "熊率比"
+        ],
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "戎右",
+      "type": "官职",
+      "attributes": {
+        "name": "戎右",
+        "rank": "战车三乘制中的重要职位（车右）",
+        "duties": "护卫国君战车、执戈矛格斗、临阵决断",
+        "holder": [
+          "少师"
+        ],
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "御",
+      "type": "官职",
+      "attributes": {
+        "name": "御",
+        "rank": "战车三乘制中的重要职位（车御）",
+        "duties": "驾驭国君战车、掌控进退节奏、保障君主安全",
+        "holder": [
+          "季梁"
+        ],
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "逆佗之首",
+      "type": "物品",
+      "attributes": {
+        "name": "逆佗之首",
+        "type": "人首（象征物）",
+        "description": "陈佗被斩下的头颅，用以祭奠陈桓公并宣告讨逆成功",
+        "owner": "蔡季",
+        "significance": "政治合法性符号，昭示‘讨贼立君’正当性",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "熊鬻",
+      "type": "人物",
+      "attributes": {
+        "name": "熊鬻",
+        "description": "楚先祖，曾辅佐周文王、武王",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "熊赀",
+      "type": "人物",
+      "attributes": {
+        "name": "熊赀",
+        "title": "楚文王",
+        "description": "熊通之子，继位后迁都郢，役属群蛮",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "郑庄公",
+      "type": "人物",
+      "attributes": {
+        "name": "郑庄公",
+        "title": "郑国君主",
+        "description": "春秋初年强势诸侯，战胜周王师，确立郑国霸业基础",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "公子元",
+      "type": "人物",
+      "attributes": {
+        "name": "公子元",
+        "description": "郑庄公之子，战功卓著，受封栎邑",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "祝聃",
+      "type": "人物",
+      "attributes": {
+        "name": "祝聃",
+        "description": "郑国大夫，射周桓王肩，因功不录愤懑而卒",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "郑昭公",
+      "type": "人物",
+      "attributes": {
+        "name": "郑昭公",
+        "alias": "子忽",
+        "title": "郑国君主",
+        "description": "郑庄公嫡长子，即位仅数月即被废奔卫",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "郑厉公",
+      "type": "人物",
+      "attributes": {
+        "name": "郑厉公",
+        "alias": "子突",
+        "title": "郑国君主",
+        "description": "郑庄公庶子，借宋力夺位，与祭足、雍氏结盟即位",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "祭足",
+      "type": "人物",
+      "attributes": {
+        "name": "祭足",
+        "alias": "祭仲",
+        "title": "郑国上卿、国相",
+        "description": "郑国重臣，拥立昭公，后被迫废忽立突，执掌国政",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "高渠弥",
+      "type": "人物",
+      "attributes": {
+        "name": "高渠弥",
+        "description": "郑国大夫，与子忽有隙，率先支持废立",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "雍姞",
+      "type": "人物",
+      "attributes": {
+        "name": "雍姞",
+        "description": "郑庄公妾，宋雍氏之女，郑厉公（子突）之母",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "宋庄公",
+      "type": "人物",
+      "attributes": {
+        "name": "宋庄公",
+        "title": "宋国君主",
+        "description": "支持公子突归郑，设计囚祭足迫其废立",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "华督",
+      "type": "人物",
+      "attributes": {
+        "name": "华督",
+        "title": "宋国太宰",
+        "description": "胁迫祭足废立，主导宋郑政治交易",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "南宫长万",
+      "type": "人物",
+      "attributes": {
+        "name": "南宫长万",
+        "title": "宋国将领",
+        "description": "受命伏甲囚祭足，拟率六百乘伐郑纳突",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "雍纠",
+      "type": "人物",
+      "attributes": {
+        "name": "雍纠",
+        "description": "雍氏之子，郑厉公妻舅，娶祭足之女雍姬，任郑国大夫",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "雍姬",
+      "type": "人物",
+      "attributes": {
+        "name": "雍姬",
+        "description": "祭足之女，雍纠之妻，郑厉公姻亲",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "邓曼",
+      "type": "人物",
+      "attributes": {
+        "name": "邓曼",
+        "description": "郑庄公元妃，郑昭公（子忽）之母",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "子亹",
+      "type": "人物",
+      "attributes": {
+        "name": "子亹",
+        "description": "郑庄公之子，昭公弟，因惧厉公加害奔蔡",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "子仪",
+      "type": "人物",
+      "attributes": {
+        "name": "子仪",
+        "description": "郑庄公之子，昭公弟，因惧厉公加害奔陈",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "郑国",
+      "type": "国家",
+      "attributes": {
+        "name": "郑国",
+        "ruler": "郑庄公→郑昭公→郑厉公",
+        "capital": "新郑",
+        "description": "春秋初年重要诸侯国，地处中原要冲",
+        "status": "内乱频仍，权臣专政",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "name": "宋国",
+        "ruler": "宋庄公",
+        "capital": "商丘",
+        "description": "殷商后裔之国，干预郑国内政以谋利",
+        "status": "强于郑，挟势干政",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "栎邑",
+      "type": "地点",
+      "attributes": {
+        "name": "栎邑",
+        "type": "城邑",
+        "location": "郑国境内",
+        "description": "郑庄公所筑大城，封予公子元镇守",
+        "significance": "郑国军事重镇，近似附庸",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "郢",
+      "type": "地点",
+      "attributes": {
+        "name": "郢",
+        "type": "都城",
+        "location": "楚国腹地",
+        "description": "楚文王所迁新都",
+        "significance": "楚国政治中心，标志楚国崛起",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "荆山",
+      "type": "地点",
+      "attributes": {
+        "name": "荆山",
+        "type": "山名",
+        "location": "楚国早期疆域",
+        "description": "楚国初封之地，偏远险阻",
+        "significance": "楚国发祥地",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "汉东",
+      "type": "地点",
+      "attributes": {
+        "name": "汉东",
+        "type": "地域",
+        "location": "汉水以东",
+        "description": "随、唐、贰、轸等小国所在区域",
+        "significance": "楚国北扩首要目标，后尽服于楚",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "密室",
+      "type": "地点",
+      "attributes": {
+        "name": "密室",
+        "type": "建筑",
+        "location": "宋国宫中",
+        "description": "宋庄公召见公子突密议废立之地",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "军府",
+      "type": "地点",
+      "attributes": {
+        "name": "军府",
+        "type": "官署",
+        "location": "宋国",
+        "description": "宋国军事机构，祭足被囚于此",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "祭府",
+      "type": "地点",
+      "attributes": {
+        "name": "祭府",
+        "type": "宅邸",
+        "location": "郑国都城",
+        "description": "祭足府邸，公子突藏身及废立事件发生地",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "卫国",
+      "type": "地点",
+      "attributes": {
+        "name": "卫国",
+        "description": "诸侯国，郑昭公出奔之地",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "楚武王自立",
+      "type": "事件",
+      "attributes": {
+        "name": "楚武王自立",
+        "time": "周桓王时期",
+        "location": "楚国中军",
+        "participants": [
+          "熊通",
+          "随人"
+        ],
+        "cause": "周桓王拒赐王号，熊通不满周室赏罚不明",
+        "process": "熊通怒斥周室无赏无罚，援引先祖熊渠旧例，自立为武王",
+        "result": "楚正式僭号称王，与随结盟，汉东诸国称贺",
+        "significance": "标志周王室权威崩塌，诸侯称王开端",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "郑庄公病托国政",
+      "type": "event",
+      "attributes": {
+        "name": "郑庄公病托国政",
+        "time": "周桓王十九年夏",
+        "location": "郑国宫中",
+        "participants": [
+          "郑庄公",
+          "祭足"
+        ],
+        "cause": "庄公病重，欲废嫡立庶传位于子突",
+        "process": "庄公召祭足托付，祭足以礼法劝阻，庄公遂遣子突居宋",
+        "result": "子突出居宋，为日后政变埋下伏笔",
+        "significance": "郑国权力交接失序，引发后续内乱",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "宋囚祭足逼废立",
+      "type": "event",
+      "attributes": {
+        "name": "宋囚祭足逼废立",
+        "time": "郑庄公薨后",
+        "location": "宋国军府",
+        "participants": [
+          "宋庄公",
+          "华督",
+          "南宫长万",
+          "祭足"
+        ],
+        "cause": "宋欲扶植亲宋的公子突为郑君以谋利",
+        "process": "宋设伏囚祭足，华督威逼利诱，迫其盟誓废忽立突",
+        "result": "祭足屈从，与子突、雍氏歃血为盟",
+        "significance": "外力干涉郑国内政，开启宋郑长期博弈",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "九月朔日入郑废立",
+      "type": "event",
+      "attributes": {
+        "name": "九月朔日入郑废立",
+        "time": "九月朔日",
+        "location": "郑国祭府",
+        "participants": [
+          "祭足",
+          "公子突",
+          "雍纠",
+          "高渠弥",
+          "诸大夫"
+        ],
+        "cause": "祭足已盟宋，需完成废立以解宋兵威胁",
+        "process": "祭足伪病召诸大夫，伏甲胁迫，拥立子突；昭公出奔卫",
+        "result": "郑厉公即位，祭足专政，子亹、子仪出奔",
+        "significance": "郑国完成政权更迭，进入厉公—祭足共治时期",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "祝聃射王肩",
+      "type": "event",
+      "attributes": {
+        "name": "祝聃射王肩",
+        "time": "郑庄公胜王师时",
+        "location": "𦈡葛之战战场",
+        "participants": [
+          "祝聃",
+          "周桓王"
+        ],
+        "cause": "周桓王率师伐郑，郑军反击",
+        "process": "祝聃射中周桓王肩膀",
+        "result": "周王师败绩，王室威信扫地",
+        "significance": "标志性事件，宣告周天子军事权威终结",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "召陵之师",
+      "type": "事件",
+      "attributes": {
+        "name": "召陵之师",
+        "description": "齐桓公伐楚会盟事件，遏制楚北侵",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "城濮之战",
+      "type": "事件",
+      "attributes": {
+        "name": "城濮之战",
+        "description": "晋楚争霸关键战役，晋胜楚败",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "上卿",
+      "type": "官职",
+      "attributes": {
+        "name": "上卿",
+        "rank": "最高爵位",
+        "duties": "辅佐国君，总揽国政",
+        "holder": "高渠弥",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "国相",
+      "type": "官职",
+      "attributes": {
+        "name": "国相",
+        "rank": "最高行政长官",
+        "duties": "总理国政，统摄百官",
+        "holder": "祭足",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "太宰",
+      "type": "官职",
+      "attributes": {
+        "name": "太宰",
+        "rank": "宋国最高执政官",
+        "duties": "总领国政，兼司盟誓",
+        "holder": "华督",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "白璧百双",
+      "type": "物品",
+      "attributes": {
+        "name": "白璧百双",
+        "type": "礼器/货币",
+        "description": "玉制礼器，象征贵重聘礼与赎金",
+        "owner": "郑厉公（承诺交付宋）",
+        "significance": "宋助立郑厉公索要的酬谢之一",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "黄金万镒",
+      "type": "物品",
+      "attributes": {
+        "name": "黄金万镒",
+        "type": "货币",
+        "description": "古代重量单位，极巨额黄金",
+        "owner": "郑厉公（承诺交付宋）",
+        "significance": "宋助立郑厉公索要的酬谢之一",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "name": "谷三万锺",
+      "type": "物品",
+      "attributes": {
+        "name": "谷三万锺",
+        "type": "粮食",
+        "description": "古代容量单位，大量军粮储备",
+        "owner": "郑厉公（承诺岁输宋）",
+        "significance": "宋助立郑厉公索要的长期岁贡",
+        "first_chapter": 10,
+        "chapter": 10
+      },
+      "chapter": 10
+    }
+  ],
+  "relations": [
+    {
+      "head": "陈桓公",
+      "relation": "父子",
+      "tail": "公子跃",
+      "attributes": {
+        "description": "陈桓公庶子",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "陈桓公",
+      "relation": "父子",
+      "tail": "公子佗",
+      "attributes": {
+        "description": "陈桓公庶子",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蔡姬",
+      "relation": "母子",
+      "tail": "公子跃",
+      "attributes": {
+        "description": "蔡姬所出",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蔡侯封人",
+      "relation": "舅甥",
+      "tail": "公子跃",
+      "attributes": {
+        "description": "蔡侯封人之甥",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蔡侯封人",
+      "relation": "兄弟",
+      "tail": "蔡季",
+      "attributes": {
+        "description": "蔡侯之弟",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蚡冒",
+      "relation": "兄弟",
+      "tail": "熊通",
+      "attributes": {
+        "description": "蚡冒之弟",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蚡冒之子",
+      "relation": "父子",
+      "tail": "熊通",
+      "attributes": {
+        "description": "熊通弑蚡冒之子而自立",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "鬻熊",
+      "relation": "祖先",
+      "tail": "熊绎",
+      "attributes": {
+        "description": "鬻熊曾孙",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊绎",
+      "relation": "祖先",
+      "tail": "熊渠",
+      "attributes": {
+        "description": "五传至熊渠",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊渠",
+      "relation": "祖先",
+      "tail": "熊仪",
+      "attributes": {
+        "description": "八传至熊仪",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊仪",
+      "relation": "祖先",
+      "tail": "熊眴",
+      "attributes": {
+        "description": "熊眴为熊仪之孙",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊眴",
+      "relation": "祖先",
+      "tail": "熊通",
+      "attributes": {
+        "description": "熊通为蚡冒（熊眴）之弟",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "陈国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "description": "周朝诸侯国",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蔡国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "description": "周朝诸侯国",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "楚国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "description": "名义上属周朝诸侯国",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "随国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "description": "周朝诸侯国",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "黄国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "description": "周朝诸侯国",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "丹阳",
+      "relation": "都城",
+      "tail": "楚国",
+      "attributes": {
+        "description": "楚国都城",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "瑕",
+      "relation": "发生于",
+      "tail": "楚僭号称王事件",
+      "attributes": {
+        "description": "薳章与少师结盟之地",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "沈鹿",
+      "relation": "发生于",
+      "tail": "沈鹿之会",
+      "attributes": {
+        "description": "楚召集汉东诸国会盟之地",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "青林山",
+      "relation": "发生于",
+      "tail": "青林山之战",
+      "attributes": {
+        "description": "随楚决战之地",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "陈桓公之庙",
+      "relation": "发生于",
+      "tail": "弑杀陈佗事件",
+      "attributes": {
+        "description": "蔡季以逆佗之首祭于此",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "公子跃",
+      "relation": "参与",
+      "tail": "弑杀陈佗事件",
+      "attributes": {
+        "description": "被拥立者",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蔡季",
+      "relation": "参与",
+      "tail": "弑杀陈佗事件",
+      "attributes": {
+        "description": "主导者",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊通",
+      "relation": "参与",
+      "tail": "楚僭号称王事件",
+      "attributes": {
+        "description": "主导者",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "斗伯比",
+      "relation": "参与",
+      "tail": "楚僭号称王事件",
+      "attributes": {
+        "description": "主要谋士",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "随侯",
+      "relation": "参与",
+      "tail": "楚僭号称王事件",
+      "attributes": {
+        "description": "被胁迫方",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "季梁",
+      "relation": "参与",
+      "tail": "楚僭号称王事件",
+      "attributes": {
+        "description": "随国核心应对者",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "少师",
+      "relation": "参与",
+      "tail": "楚僭号称王事件",
+      "attributes": {
+        "description": "误国关键人物",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊通",
+      "relation": "任职于",
+      "tail": "楚国",
+      "attributes": {
+        "description": "楚君",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "斗伯比",
+      "relation": "任职于",
+      "tail": "楚国",
+      "attributes": {
+        "description": "令尹",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "薳章",
+      "relation": "任职于",
+      "tail": "楚国",
+      "attributes": {
+        "description": "大夫",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "屈瑕",
+      "relation": "任职于",
+      "tail": "楚国",
+      "attributes": {
+        "description": "大夫",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "伯爰诸",
+      "relation": "任职于",
+      "tail": "陈国",
+      "attributes": {
+        "description": "大夫、将领",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "季梁",
+      "relation": "任职于",
+      "tail": "随国",
+      "attributes": {
+        "description": "贤臣",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "少师",
+      "relation": "任职于",
+      "tail": "随国",
+      "attributes": {
+        "description": "谀臣",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "随侯",
+      "relation": "君臣",
+      "tail": "季梁",
+      "attributes": {
+        "description": "君主与贤臣",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "随侯",
+      "relation": "君臣",
+      "tail": "少师",
+      "attributes": {
+        "description": "君主与佞臣",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊通",
+      "relation": "君臣",
+      "tail": "斗伯比",
+      "attributes": {
+        "description": "君主与令尹",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊通",
+      "relation": "君臣",
+      "tail": "薳章",
+      "attributes": {
+        "description": "君主与使臣",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊通",
+      "relation": "君臣",
+      "tail": "屈瑕",
+      "attributes": {
+        "description": "君主与使臣",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蔡侯封人",
+      "relation": "君臣",
+      "tail": "蔡季",
+      "attributes": {
+        "description": "君主与公子、将领",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "陈桓公",
+      "relation": "君臣",
+      "tail": "伯爰诸",
+      "attributes": {
+        "description": "君主与大夫",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蔡季",
+      "relation": "辅佐",
+      "tail": "公子跃",
+      "attributes": {
+        "description": "拥立并扶助其即位",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "斗伯比",
+      "relation": "辅佐",
+      "tail": "熊通",
+      "attributes": {
+        "description": "献计称王、制霸汉东",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "季梁",
+      "relation": "辅佐",
+      "tail": "随侯",
+      "attributes": {
+        "description": "屡谏匡正，保全社稷",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊通",
+      "relation": "冤杀",
+      "tail": "蚡冒之子",
+      "attributes": {
+        "description": "弑其侄而自立",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蔡季",
+      "relation": "冤杀",
+      "tail": "公子佗",
+      "attributes": {
+        "description": "袭杀篡位者",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "斗丹",
+      "relation": "斩杀",
+      "tail": "少师",
+      "attributes": {
+        "description": "青林山之战阵斩",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "随侯",
+      "relation": "流放",
+      "tail": "季梁",
+      "attributes": {
+        "description": "未发生流放，原文无此行为；此项关系不成立，故删除",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "公子跃",
+      "relation": "朋友",
+      "tail": "蔡季",
+      "attributes": {
+        "description": "甥舅兼政治同盟",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "陈国",
+      "relation": "同盟",
+      "tail": "蔡国",
+      "attributes": {
+        "description": "因公子跃即位而‘甚睦’",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "楚国",
+      "relation": "敌对",
+      "tail": "随国",
+      "attributes": {
+        "description": "伐随、逼降",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "楚国",
+      "relation": "敌对",
+      "tail": "黄国",
+      "attributes": {
+        "description": "责其不赴沈鹿之会",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "随国",
+      "relation": "敌对",
+      "tail": "楚国",
+      "attributes": {
+        "description": "抵抗楚伐",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "陈国",
+      "relation": "敌对",
+      "tail": "郑国",
+      "attributes": {
+        "description": "陈、蔡一同伐郑",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蔡国",
+      "relation": "敌对",
+      "tail": "郑国",
+      "attributes": {
+        "description": "陈、蔡一同伐郑",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "公子跃",
+      "relation": "出生于",
+      "tail": "陈国",
+      "attributes": {
+        "description": "陈桓公庶子，生于陈",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蔡季",
+      "relation": "出生于",
+      "tail": "蔡国",
+      "attributes": {
+        "description": "蔡侯之弟，生于蔡",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊通",
+      "relation": "出生于",
+      "tail": "楚国",
+      "attributes": {
+        "description": "楚国芈姓王族",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "季梁",
+      "relation": "出生于",
+      "tail": "随国",
+      "attributes": {
+        "description": "随国贤臣",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "少师",
+      "relation": "出生于",
+      "tail": "随国",
+      "attributes": {
+        "description": "随国谀臣",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "陈国",
+      "relation": "居住于",
+      "tail": "陈邑",
+      "attributes": {
+        "description": "都城",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "蔡国",
+      "relation": "居住于",
+      "tail": "上蔡",
+      "attributes": {
+        "description": "都城",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "楚国",
+      "relation": "居住于",
+      "tail": "丹阳",
+      "attributes": {
+        "description": "都城",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "随国",
+      "relation": "居住于",
+      "tail": "随邑",
+      "attributes": {
+        "description": "都城",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "逆佗之首",
+      "relation": "属于",
+      "tail": "蔡季",
+      "attributes": {
+        "description": "蔡季所取并用于祭祀",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "随侯",
+      "relation": "臣服于",
+      "tail": "楚国",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊通",
+      "relation": "自立为",
+      "tail": "楚武王",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊通",
+      "relation": "父子",
+      "tail": "熊赀",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊鬻",
+      "relation": "祖先",
+      "tail": "熊通",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "熊渠",
+      "relation": "祖先",
+      "tail": "熊通",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑庄公",
+      "relation": "父子",
+      "tail": "郑昭公",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑庄公",
+      "relation": "父子",
+      "tail": "郑厉公",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑庄公",
+      "relation": "父子",
+      "tail": "子亹",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑庄公",
+      "relation": "父子",
+      "tail": "子仪",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑昭公",
+      "relation": "兄弟",
+      "tail": "郑厉公",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑昭公",
+      "relation": "兄弟",
+      "tail": "子亹",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑昭公",
+      "relation": "兄弟",
+      "tail": "子仪",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑厉公",
+      "relation": "兄弟",
+      "tail": "子亹",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑厉公",
+      "relation": "兄弟",
+      "tail": "子仪",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "雍姞",
+      "relation": "母子",
+      "tail": "郑厉公",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "邓曼",
+      "relation": "母子",
+      "tail": "郑昭公",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "祭足",
+      "relation": "辅佐",
+      "tail": "郑庄公",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "祭足",
+      "relation": "辅佐",
+      "tail": "郑昭公",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "祭足",
+      "relation": "辅佐",
+      "tail": "郑厉公",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "祭足",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "华督",
+      "relation": "任职于",
+      "tail": "宋国",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "南宫长万",
+      "relation": "任职于",
+      "tail": "宋国",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "高渠弥",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "祝聃",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "公子元",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑昭公",
+      "relation": "流放",
+      "tail": "卫国",
+      "attributes": {
+        "time": "九月己亥日",
+        "description": "被祭足废黜后出奔",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "子亹",
+      "relation": "流放",
+      "tail": "蔡国",
+      "attributes": {
+        "time": "九月",
+        "description": "惧郑厉公加害而奔",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "子仪",
+      "relation": "流放",
+      "tail": "陈国",
+      "attributes": {
+        "time": "九月",
+        "description": "惧郑厉公加害而奔",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "宋庄公",
+      "relation": "同盟",
+      "tail": "郑厉公",
+      "attributes": {
+        "description": "通过囚祭足、盟誓建立政治同盟",
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "华督",
+      "relation": "辅佐",
+      "tail": "宋庄公",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "雍纠",
+      "relation": "夫妻",
+      "tail": "雍姬",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "雍纠",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "祭足",
+      "relation": "夫妻",
+      "tail": "雍姬之母（未具名）",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "雍姞",
+      "relation": "属于",
+      "tail": "雍氏",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "雍纠",
+      "relation": "属于",
+      "tail": "雍氏",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑厉公",
+      "relation": "属于",
+      "tail": "雍氏",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "楚国",
+      "relation": "发生于",
+      "tail": "荆山",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "楚国",
+      "relation": "发生于",
+      "tail": "郢",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑国",
+      "relation": "发生于",
+      "tail": "栎邑",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑国",
+      "relation": "发生于",
+      "tail": "祭府",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "宋国",
+      "relation": "发生于",
+      "tail": "军府",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "宋国",
+      "relation": "发生于",
+      "tail": "密室",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "祝聃射王肩",
+      "relation": "参与",
+      "tail": "祝聃",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "祝聃射王肩",
+      "relation": "参与",
+      "tail": "周桓王",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "楚武王自立",
+      "relation": "参与",
+      "tail": "熊通",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "楚武王自立",
+      "relation": "参与",
+      "tail": "随人",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑庄公病托国政",
+      "relation": "参与",
+      "tail": "郑庄公",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑庄公病托国政",
+      "relation": "参与",
+      "tail": "祭足",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "宋囚祭足逼废立",
+      "relation": "参与",
+      "tail": "宋庄公",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "宋囚祭足逼废立",
+      "relation": "参与",
+      "tail": "华督",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "宋囚祭足逼废立",
+      "relation": "参与",
+      "tail": "南宫长万",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "宋囚祭足逼废立",
+      "relation": "参与",
+      "tail": "祭足",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "九月朔日入郑废立",
+      "relation": "参与",
+      "tail": "祭足",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "九月朔日入郑废立",
+      "relation": "参与",
+      "tail": "郑厉公",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "九月朔日入郑废立",
+      "relation": "参与",
+      "tail": "雍纠",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "九月朔日入郑废立",
+      "relation": "参与",
+      "tail": "高渠弥",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "九月朔日入郑废立",
+      "relation": "参与",
+      "tail": "诸大夫",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑厉公",
+      "relation": "导致",
+      "tail": "郑昭公出奔",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "宋囚祭足逼废立",
+      "relation": "引发",
+      "tail": "九月朔日入郑废立",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "郑庄公",
+      "relation": "导致",
+      "tail": "郑国内乱",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "楚武王自立",
+      "relation": "导致",
+      "tail": "周室愈弱",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    },
+    {
+      "head": "楚武王自立",
+      "relation": "导致",
+      "tail": "楚益无厌",
+      "attributes": {
+        "chapter": 10
+      },
+      "chapter": 10
+    }
+  ]
+}

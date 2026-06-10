@@ -1,0 +1,2162 @@
+{
+  "chapter": 7,
+  "chapter_name": "第七回",
+  "entities": [
+    {
+      "name": "郑庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": "郑伯",
+        "title": "郑国君主",
+        "gender": "男",
+        "description": "郑国第十四任君主，春秋初期杰出政治家、军事家，以智谋著称，主导东周初年诸侯争霸格局",
+        "faction": "郑国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "公子忽",
+      "type": "人物",
+      "attributes": {
+        "alias": "世子忽",
+        "title": "郑国世子",
+        "gender": "男",
+        "description": "郑庄公长子，后继位为郑昭公",
+        "family": "郑庄公之子",
+        "faction": "郑国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "夷仲年",
+      "type": "人物",
+      "attributes": {
+        "title": "齐国将领",
+        "gender": "男",
+        "description": "齐僖公之臣，参与石门之盟及伐宋、伐郕之战",
+        "faction": "齐国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "公子翚",
+      "type": "人物",
+      "attributes": {
+        "alias": "公子老挑",
+        "title": "鲁国将领",
+        "gender": "男",
+        "description": "鲁隐公之臣，参与伐宋、取防之战，后献谄弑隐公",
+        "faction": "鲁国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "孔父嘉",
+      "type": "人物",
+      "attributes": {
+        "title": "宋国大司马",
+        "gender": "男",
+        "description": "宋殇公时期重臣，率军攻戴，败于郑庄公",
+        "faction": "宋国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "右宰丑",
+      "type": "人物",
+      "attributes": {
+        "title": "宋国将领",
+        "gender": "男",
+        "description": "孔父嘉副将，攻戴时阵亡",
+        "faction": "宋国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "高渠弥",
+      "type": "人物",
+      "attributes": {
+        "title": "郑国大夫、亚卿",
+        "gender": "男",
+        "description": "郑庄公心腹将领，参与取戴之战，后据中营，助庄公破宋卫蔡联军",
+        "faction": "郑国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "颍考叔",
+      "type": "人物",
+      "attributes": {
+        "title": "郑国大夫",
+        "gender": "男",
+        "description": "郑庄公麾下猛将，勇力过人，能舞蝥弧大旗，与公孙阏争车结怨，后被公孙阏射杀",
+        "faction": "郑国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "公孙阏",
+      "type": "人物",
+      "attributes": {
+        "alias": "子都",
+        "title": "郑国公族大夫",
+        "gender": "男",
+        "description": "郑国第一美男子，恃宠骄横，与颍考叔不睦，后射杀考叔",
+        "faction": "郑国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "瑕叔盈",
+      "type": "人物",
+      "attributes": {
+        "title": "郑国大夫",
+        "gender": "男",
+        "description": "郑庄公麾下将领，能执蝥弧大旗，受赐辂车",
+        "faction": "郑国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "祭足",
+      "type": "人物",
+      "attributes": {
+        "alias": "祭仲",
+        "title": "郑国上卿",
+        "gender": "男",
+        "description": "郑庄公重臣，接替公子吕为正卿，辅佐庄公处理国政",
+        "faction": "郑国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "公子吕",
+      "type": "人物",
+      "attributes": {
+        "alias": "子封",
+        "title": "郑国大将、正卿（追赠）",
+        "gender": "男",
+        "description": "郑庄公首席战将，参与伐宋、救戴、助齐伐郕，途中病卒",
+        "faction": "郑国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "齐僖公",
+      "type": "人物",
+      "attributes": {
+        "title": "齐国君主",
+        "gender": "男",
+        "description": "齐国第十三任君主，与郑庄公结盟，参与伐郕",
+        "faction": "齐国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "鲁隐公",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁国君主",
+        "gender": "男",
+        "description": "鲁国第十四任君主，被公子翚等弑杀",
+        "faction": "鲁国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "戴君",
+      "type": "人物",
+      "attributes": {
+        "title": "戴国国君",
+        "gender": "男",
+        "description": "戴国末代君主，城破后携宫眷奔秦",
+        "faction": "戴国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "郑国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "郑庄公",
+        "capital": "新郑",
+        "description": "姬姓诸侯国，春秋初期强国，地处中原要冲",
+        "status": "诸侯国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "齐僖公",
+        "capital": "临淄",
+        "description": "姜姓诸侯国，春秋初期东方大国",
+        "status": "诸侯国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "鲁隐公",
+        "capital": "曲阜",
+        "description": "姬姓诸侯国，周公旦封地，礼乐文化中心",
+        "status": "诸侯国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "宋殇公",
+        "capital": "商丘",
+        "description": "子姓诸侯国，商朝后裔，王爵之国",
+        "status": "诸侯国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "卫宣公",
+        "capital": "楚丘",
+        "description": "姬姓诸侯国，康叔封地",
+        "status": "诸侯国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "蔡国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "蔡桓侯",
+        "capital": "上蔡",
+        "description": "姬姓诸侯国，周文王后裔",
+        "status": "诸侯国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "郕国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "郕君",
+        "capital": "郕邑",
+        "description": "姬姓小国，位于齐郑之间",
+        "status": "诸侯国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "许国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "许庄公",
+        "capital": "许",
+        "description": "姜姓小国，位于郑国之南",
+        "status": "诸侯国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "戴国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "戴君",
+        "capital": "戴",
+        "description": "子姓小国，位于宋、郑之间，后为郑所灭",
+        "status": "已灭亡",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "秦国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "秦文公",
+        "capital": "汧邑",
+        "description": "嬴姓诸侯国，西陲大国",
+        "status": "诸侯国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "ruler": "周桓王",
+        "capital": "洛邑",
+        "description": "天下共主，名义上统御诸侯",
+        "status": "中央政权",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "郜邑",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "宋国境内",
+        "description": "宋国属邑，被郑、齐、鲁联军所取",
+        "significance": "郑庄公伐宋战利品之一",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "防邑",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "宋国境内",
+        "description": "宋国属邑，被郑、齐、鲁联军所取",
+        "significance": "郑庄公伐宋战利品之一",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "戴",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "宋、郑之间",
+        "description": "戴国都城",
+        "significance": "郑庄公设计夺取，兼并戴国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "时来",
+      "type": "地点",
+      "attributes": {
+        "type": "会盟地",
+        "location": "郑国境内",
+        "description": "郑、齐、鲁三国会面订立伐许师期之地",
+        "significance": "诸侯军事协调重要地点",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "许",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "郑国之南",
+        "description": "许国都城",
+        "significance": "郑齐联军预定会师征讨目标",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "石门",
+      "type": "地点",
+      "attributes": {
+        "type": "会盟地",
+        "location": "齐郑边境",
+        "description": "郑庄公与齐僖公盟誓之地",
+        "significance": "确立‘有事相偕’同盟关系",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "教场",
+      "type": "地点",
+      "attributes": {
+        "type": "军事场所",
+        "location": "郑国都城内",
+        "description": "郑庄公阅兵、选拔先锋之地",
+        "significance": "公孙阏与颍考叔争车事件发生地",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "伐宋之战",
+      "type": "事件",
+      "attributes": {
+        "time": "周桓王五年左右",
+        "location": "宋国郜、防二邑",
+        "participants": [
+          "郑庄公",
+          "夷仲年",
+          "公子翚",
+          "宋国"
+        ],
+        "cause": "郑庄公奉周王命讨伐宋国不朝之罪",
+        "process": "郑联合齐、鲁伐宋，割取郜、防二邑",
+        "result": "郑得郜、防；齐、鲁未受邑；宋受惩",
+        "significance": "确立郑庄公在诸侯中领导地位",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "取戴之战",
+      "type": "事件",
+      "attributes": {
+        "time": "伐宋之后不久",
+        "location": "戴国",
+        "participants": [
+          "郑庄公",
+          "孔父嘉",
+          "右宰丑",
+          "高渠弥",
+          "颍考叔",
+          "公孙阏"
+        ],
+        "cause": "宋、卫、蔡联军围攻戴，郑庄公欲兼并戴国",
+        "process": "郑庄公伪称遣公子吕救戴，实亲率精兵混入戴城，驱逐戴君，又设疑兵计夜袭宋卫蔡联营",
+        "result": "郑得戴国；宋卫蔡全军覆没；右宰丑阵亡；孔父嘉仅以身免",
+        "significance": "展现郑庄公卓越军事才能，扩大郑国疆域",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "石门之盟",
+      "type": "事件",
+      "attributes": {
+        "time": "伐宋之前",
+        "location": "石门",
+        "participants": [
+          "郑庄公",
+          "齐僖公"
+        ],
+        "cause": "巩固郑齐同盟关系",
+        "process": "两国刑牲而盟，约定‘有事相偕’",
+        "result": "确立军事互助义务",
+        "significance": "奠定郑齐合作基础",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "时来会盟",
+      "type": "event",
+      "attributes": {
+        "time": "周桓王八年春",
+        "location": "时来",
+        "participants": [
+          "郑庄公",
+          "齐侯",
+          "鲁侯"
+        ],
+        "cause": "协调伐郕、伐许军事行动",
+        "process": "三国面订师期，约定秋七月朔于许地取齐",
+        "result": "达成联合军事行动协议",
+        "significance": "构建郑齐鲁三方同盟体系",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "教场争车",
+      "type": "事件",
+      "attributes": {
+        "time": "取戴之后、伐许之前",
+        "location": "教场",
+        "participants": [
+          "颍考叔",
+          "公孙阏",
+          "瑕叔盈",
+          "郑庄公"
+        ],
+        "cause": "争夺执掌蝥弧大旗、担任先锋之荣",
+        "process": "瑕叔盈执旗、颍考叔舞旗、公孙阏追戟夺车未果",
+        "result": "颍考叔获赐辂车为先锋；公孙阏怀恨；二人结怨",
+        "significance": "埋下颍考叔被射杀伏笔",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "蝥弧",
+      "type": "物品",
+      "attributes": {
+        "type": "军旗",
+        "description": "郑国大旗，锦制，方一丈二尺，缀金铃二十四，绣‘奉天讨罪’四字，竿长三丈三尺，铁绾固定",
+        "owner": "郑国",
+        "significance": "郑军权威象征，执旗者授先锋之职",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "辂车",
+      "type": "物品",
+      "attributes": {
+        "type": "战车",
+        "description": "天子或诸侯所乘之车，此处为郑庄公赏赐先锋之重器",
+        "owner": "郑庄公",
+        "significance": "军功最高奖赏，象征地位与信任",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "方天画戟",
+      "type": "物品",
+      "attributes": {
+        "type": "兵器",
+        "description": "公孙阏所持长柄武器，用于追赶颍考叔",
+        "owner": "公孙阏",
+        "significance": "体现其勇力与暴烈性格",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "上卿",
+      "type": "官职",
+      "attributes": {
+        "rank": "最高卿位",
+        "duties": "辅佐国君处理军政大事，统领百官",
+        "holder": "祭足",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "亚卿",
+      "type": "官职",
+      "attributes": {
+        "rank": "次于上卿",
+        "duties": "协助上卿理政，统领军务",
+        "holder": "高渠弥",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "大司马",
+      "type": "官职",
+      "attributes": {
+        "rank": "宋国最高军事长官",
+        "duties": "掌全国军政、征伐、军赋",
+        "holder": "孔父嘉",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "许庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "许男"
+        ],
+        "title": "许国国君",
+        "gender": "男",
+        "description": "许国君主，有道之君，素得民心，伐许之役后逃奔卫国",
+        "faction": "许国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "许叔",
+      "type": "人物",
+      "attributes": {
+        "name": "新臣",
+        "alias": [
+          "许叔"
+        ],
+        "title": "许国君主（后立）",
+        "gender": "男",
+        "description": "许庄公之弟，被郑庄公扶立于许国东偏",
+        "faction": "许国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "百里",
+      "type": "人物",
+      "attributes": {
+        "title": "许国大夫",
+        "gender": "男",
+        "description": "许亡后携许叔求三君存祀，受命奉许叔居东偏",
+        "faction": "许国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "鲁桓公",
+      "type": "人物",
+      "attributes": {
+        "name": "轨",
+        "alias": [
+          "公子轨"
+        ],
+        "title": "鲁国国君",
+        "gender": "男",
+        "description": "鲁惠公庶子，仲子所生，受公子翚煽动弑兄即位",
+        "faction": "鲁国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "鲁惠公",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁国国君",
+        "gender": "男",
+        "description": "鲁隐公与鲁桓公之父，欲立轨为嗣未果而薨",
+        "faction": "鲁国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "仲子",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁惠公继室",
+        "gender": "女",
+        "description": "宠妾，生公子轨",
+        "faction": "鲁国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "尹氏",
+      "type": "人物",
+      "attributes": {
+        "title": "郑国大夫",
+        "gender": "男",
+        "description": "曾囚禁鲁隐公于家，后助其逃归鲁国，立锺巫庙",
+        "faction": "郑国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "写氏",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁国大夫",
+        "gender": "男",
+        "description": "被公子翚嫁祸弑君，遭讨伐",
+        "faction": "鲁国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "宋穆公",
+      "type": "人物",
+      "attributes": {
+        "title": "宋国国君",
+        "gender": "男",
+        "description": "宋国第十四任国君，冯之父",
+        "faction": "宋国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "公子冯",
+      "type": "人物",
+      "attributes": {
+        "title": "宋国公子",
+        "gender": "男",
+        "description": "宋穆公之子，避难奔郑多年",
+        "faction": "宋国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "周桓王",
+      "type": "人物",
+      "attributes": {
+        "title": "周天子",
+        "gender": "男",
+        "description": "东周第六位君主，伐许之役所奉‘王命’之主",
+        "faction": "周王室",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "世子忽",
+      "type": "人物",
+      "attributes": {
+        "title": "郑国太子",
+        "gender": "男",
+        "description": "郑庄公长子，留守国都",
+        "faction": "郑国",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "许城",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "许国境内",
+        "description": "许国国都，城不高池不深，被三国围攻",
+        "significance": "伐许之役主战场",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "颍谷",
+      "type": "地点",
+      "attributes": {
+        "type": "邑",
+        "location": "郑国境内",
+        "description": "颍考叔食邑，后立庙处",
+        "significance": "颍考叔封地及祭祀地",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "菟裘",
+      "type": "地点",
+      "attributes": {
+        "type": "邑",
+        "location": "鲁国境内",
+        "description": "鲁隐公营建养老宫室之地",
+        "significance": "鲁隐公让位计划象征地",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "狐壤",
+      "type": "地点",
+      "attributes": {
+        "type": "战场",
+        "location": "郑鲁边境",
+        "description": "鲁隐公曾与郑庄公交战并被俘之地",
+        "significance": "鲁隐公与郑国旧怨起源地",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "越地",
+      "type": "地点",
+      "attributes": {
+        "type": "会盟地",
+        "location": "鲁郑边境",
+        "description": "鲁隐公被弑后，鲁桓公与郑庄公订盟之所",
+        "significance": "鲁郑重修盟好之地",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "锺巫庙",
+      "type": "地点",
+      "attributes": {
+        "type": "庙宇",
+        "location": "鲁国都城外",
+        "description": "鲁隐公所立，祭祀锺巫之神",
+        "significance": "公子翚弑君借口之地",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "伐许之役",
+      "type": "事件",
+      "attributes": {
+        "time": "周桓王九年七月朔日至壬午日（约公元前712年）",
+        "location": "许城",
+        "participants": [
+          "郑庄公",
+          "齐僖公",
+          "鲁隐公",
+          "许庄公",
+          "颍考叔",
+          "公孙阏",
+          "瑕叔盈",
+          "百里"
+        ],
+        "cause": "齐侯檄书数许男不共职贡之罪，奉王命讨伐",
+        "process": "三国围许，颍考叔先登被射杀，瑕叔盈继登举旗，众军破城",
+        "result": "许庄公奔卫，许国分治：东偏归许叔，西偏由郑大夫公孙获监守",
+        "significance": "郑庄公借王命扩张影响力，展现政治权诈",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "鲁隐公被弑",
+      "type": "事件",
+      "attributes": {
+        "time": "周桓王九年冬（伐许后不久）",
+        "location": "鲁国都城，锺巫庙附近（写氏宅）",
+        "participants": [
+          "公子翚",
+          "鲁桓公（轨）",
+          "鲁隐公",
+          "写氏"
+        ],
+        "cause": "公子翚恐隐公告发其煽动弑弟之言，反诬隐公欲害轨",
+        "process": "借冬祭锺巫之机，伏勇士于写氏宅刺杀隐公，嫁祸写氏",
+        "result": "鲁隐公死，鲁桓公即位，公子翚为太宰",
+        "significance": "鲁国内乱开端，暴露宗法继承矛盾与权臣擅杀",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "鲁郑越地会盟",
+      "type": "事件",
+      "attributes": {
+        "time": "周桓王九年夏四月",
+        "location": "越地",
+        "participants": [
+          "郑庄公",
+          "鲁桓公"
+        ],
+        "cause": "鲁新君即位，修先君之好",
+        "process": "双方遣使议定，歃血立誓",
+        "result": "鲁郑重修盟好，信使不绝",
+        "significance": "郑国成功维系与鲁国战略同盟",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "颍考叔附魂索命",
+      "type": "事件",
+      "attributes": {
+        "time": "伐许之役后不久",
+        "location": "郑国都城",
+        "participants": [
+          "颍考叔（魂）",
+          "公孙阏",
+          "郑庄公"
+        ],
+        "cause": "郑庄公咒诅射考叔者，公孙阏心虚应验",
+        "process": "公孙阏在咒诅现场自诉罪行，喷血气绝",
+        "result": "郑庄公知凶手为阏，立颍考叔庙以祀",
+        "significance": "强化颍考叔忠勇形象，反衬郑庄公权术下的人性悲剧",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "锺巫",
+      "type": "物品",
+      "attributes": {
+        "type": "神祇",
+        "description": "尹氏所奉之神，鲁隐公因祷而脱郑囚，立庙报恩",
+        "owner": "鲁隐公",
+        "significance": "被公子翚利用为弑君借口的宗教符号",
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "name": "太宰",
+      "type": "官职",
+      "attributes": {
+        "rank": "卿级",
+        "duties": "掌国政、典祭祀、理刑狱，位极人臣",
+        "holder": [
+          "公子翚"
+        ],
+        "first_chapter": 7,
+        "chapter": 7
+      },
+      "chapter": 7
+    }
+  ],
+  "relations": [
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "公子忽",
+      "attributes": {
+        "description": "世子，法定继承人",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "夷仲年",
+      "attributes": {
+        "description": "齐国将领，参与郑齐同盟军事行动",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "公子翚",
+      "attributes": {
+        "description": "鲁国将领，参与伐宋，后弑鲁隐公",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "孔父嘉",
+      "attributes": {
+        "description": "敌国主将，伐戴时被郑庄公击败",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "右宰丑",
+      "attributes": {
+        "description": "敌国将领，阵亡于取戴之战",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "高渠弥",
+      "attributes": {
+        "description": "心腹将领，取戴之战据中营建功",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "颍考叔",
+      "attributes": {
+        "description": "勇将，教场舞旗获先锋之职",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "公孙阏",
+      "attributes": {
+        "description": "宠臣，与颍考叔争车结怨",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "瑕叔盈",
+      "attributes": {
+        "description": "将领，教场执旗受赏",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "祭足",
+      "attributes": {
+        "description": "继公子吕为上卿，执掌国政",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "公子吕",
+      "attributes": {
+        "description": "首席大将，病卒于伐郕途中",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "齐僖公",
+      "relation": "君臣",
+      "tail": "夷仲年",
+      "attributes": {
+        "description": "齐国将领，奉命伐郕",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁隐公",
+      "relation": "君臣",
+      "tail": "公子翚",
+      "attributes": {
+        "description": "鲁国将领，后弑君",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "宋殇公",
+      "relation": "君臣",
+      "tail": "孔父嘉",
+      "attributes": {
+        "description": "宋国大司马",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "宋殇公",
+      "relation": "君臣",
+      "tail": "右宰丑",
+      "attributes": {
+        "description": "宋国将领",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "description": "名义上为周天子分封诸侯",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "齐国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "description": "名义上为周天子分封诸侯",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "description": "名义上为周天子分封诸侯",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "宋国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "description": "王爵之国，名义上尊礼周室",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郜邑",
+      "relation": "属于",
+      "tail": "宋国",
+      "attributes": {
+        "description": "宋国属邑",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "防邑",
+      "relation": "属于",
+      "tail": "宋国",
+      "attributes": {
+        "description": "宋国属邑",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "戴",
+      "relation": "属于",
+      "tail": "戴国",
+      "attributes": {
+        "description": "戴国都城",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "时来",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国境内会盟地",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "石门",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "description": "齐郑边境会盟地",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "教场",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国都城内军事训练场所",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "伐宋之战",
+      "relation": "参与",
+      "tail": "郑庄公",
+      "attributes": {
+        "description": "主导者",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "伐宋之战",
+      "relation": "参与",
+      "tail": "夷仲年",
+      "attributes": {
+        "description": "齐国参战将领",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "伐宋之战",
+      "relation": "参与",
+      "tail": "公子翚",
+      "attributes": {
+        "description": "鲁国参战将领",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "伐宋之战",
+      "relation": "参与",
+      "tail": "宋国",
+      "attributes": {
+        "description": "被讨伐方",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "取戴之战",
+      "relation": "参与",
+      "tail": "郑庄公",
+      "attributes": {
+        "description": "总指挥，亲冒矢石",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "取戴之战",
+      "relation": "参与",
+      "tail": "孔父嘉",
+      "attributes": {
+        "description": "宋军主将",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "取戴之战",
+      "relation": "参与",
+      "tail": "右宰丑",
+      "attributes": {
+        "description": "宋军副将，阵亡",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "取戴之战",
+      "relation": "参与",
+      "tail": "高渠弥",
+      "attributes": {
+        "description": "郑军将领，据中营",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "取戴之战",
+      "relation": "参与",
+      "tail": "颍考叔",
+      "attributes": {
+        "description": "郑军将领，接战孔父嘉",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "取戴之战",
+      "relation": "参与",
+      "tail": "公孙阏",
+      "attributes": {
+        "description": "郑军将领，接战右宰丑",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "石门之盟",
+      "relation": "参与",
+      "tail": "郑庄公",
+      "attributes": {
+        "description": "缔约方",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "石门之盟",
+      "relation": "参与",
+      "tail": "齐僖公",
+      "attributes": {
+        "description": "缔约方",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "时来会盟",
+      "relation": "参与",
+      "tail": "郑庄公",
+      "attributes": {
+        "description": "主导者",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "时来会盟",
+      "relation": "参与",
+      "tail": "齐侯",
+      "attributes": {
+        "description": "缔约方",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "时来会盟",
+      "relation": "参与",
+      "tail": "鲁侯",
+      "attributes": {
+        "description": "缔约方",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "教场争车",
+      "relation": "参与",
+      "tail": "颍考叔",
+      "attributes": {
+        "description": "舞旗获胜者",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "教场争车",
+      "relation": "参与",
+      "tail": "公孙阏",
+      "attributes": {
+        "description": "追戟夺车失败者",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "教场争车",
+      "relation": "参与",
+      "tail": "瑕叔盈",
+      "attributes": {
+        "description": "执旗受赏者",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "教场争车",
+      "relation": "参与",
+      "tail": "郑庄公",
+      "attributes": {
+        "description": "主持者，裁定者",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "导致",
+      "tail": "取戴之战",
+      "attributes": {
+        "description": "主动策划并实施",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "导致",
+      "tail": "教场争车",
+      "attributes": {
+        "description": "设大旗选先锋制度引发",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公孙阏",
+      "relation": "敌对",
+      "tail": "颍考叔",
+      "attributes": {
+        "description": "因争车结怨，后射杀",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "颍考叔",
+      "relation": "冤杀",
+      "tail": "公孙阏",
+      "attributes": {
+        "description": "被公孙阏暗箭射杀（后续事件）",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公子吕",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国大将、正卿",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "祭足",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "继任上卿",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "高渠弥",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "亚卿",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "孔父嘉",
+      "relation": "任职于",
+      "tail": "宋国",
+      "attributes": {
+        "description": "大司马",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "右宰丑",
+      "relation": "任职于",
+      "tail": "宋国",
+      "attributes": {
+        "description": "将领",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公子翚",
+      "relation": "任职于",
+      "tail": "鲁国",
+      "attributes": {
+        "description": "鲁国将领",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "夷仲年",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "description": "齐国将领",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "发生于",
+      "tail": "教场",
+      "attributes": {
+        "description": "主持大阅、选先锋",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "教场争车",
+      "relation": "发生于",
+      "tail": "教场",
+      "attributes": {
+        "description": "事件地点",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "取戴之战",
+      "relation": "发生于",
+      "tail": "戴",
+      "attributes": {
+        "description": "主战场",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "伐宋之战",
+      "relation": "发生于",
+      "tail": "郜邑",
+      "attributes": {
+        "description": "战场之一",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "伐宋之战",
+      "relation": "发生于",
+      "tail": "防邑",
+      "attributes": {
+        "description": "战场之一",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "石门之盟",
+      "relation": "发生于",
+      "tail": "石门",
+      "attributes": {
+        "description": "会盟地点",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "时来会盟",
+      "relation": "发生于",
+      "tail": "时来",
+      "attributes": {
+        "description": "会盟地点",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "出生于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "生于郑国都城",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公子忽",
+      "relation": "出生于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国世子",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "颍考叔",
+      "relation": "出生于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国大夫",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公孙阏",
+      "relation": "出生于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国公族大夫",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "瑕叔盈",
+      "relation": "出生于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国大夫",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "祭足",
+      "relation": "出生于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国重臣",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公子吕",
+      "relation": "出生于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国大将",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "蝥弧",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国军旗",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "辂车",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑庄公所有，赐予先锋",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "方天画戟",
+      "relation": "属于",
+      "tail": "公孙阏",
+      "attributes": {
+        "description": "公孙阏所持兵器",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "齐僖公",
+      "relation": "同盟",
+      "tail": "鲁隐公",
+      "attributes": {
+        "time": "伐许之役",
+        "description": "三国协力攻许",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "齐僖公",
+      "relation": "同盟",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "伐许之役",
+        "description": "三国联军伐许",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁隐公",
+      "relation": "同盟",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "伐许之役及越地会盟",
+        "description": "鲁郑世好，协同伐许，后重修盟好",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "许庄公",
+      "relation": "兄弟",
+      "tail": "许叔",
+      "attributes": {
+        "time": "伐许前",
+        "description": "许叔为许庄公之弟",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁惠公",
+      "relation": "父子",
+      "tail": "鲁隐公",
+      "attributes": {
+        "time": "鲁隐公即位前",
+        "description": "鲁隐公为鲁惠公庶长子",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁惠公",
+      "relation": "父子",
+      "tail": "鲁桓公",
+      "attributes": {
+        "time": "鲁桓公即位前",
+        "description": "鲁桓公为鲁惠公庶子，仲子所生",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁隐公",
+      "relation": "兄弟",
+      "tail": "鲁桓公",
+      "attributes": {
+        "time": "鲁隐公摄政期间",
+        "description": "二人同父异母兄弟",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公子翚",
+      "relation": "辅佐",
+      "tail": "鲁桓公",
+      "attributes": {
+        "time": "弑君前后",
+        "description": "公子翚策划并执行弑隐公立轨",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公子翚",
+      "relation": "冤杀",
+      "tail": "写氏",
+      "attributes": {
+        "time": "鲁隐公被弑后",
+        "description": "嫁祸写氏弑君，致其被讨伐",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁隐公",
+      "relation": "冤杀",
+      "tail": "鲁桓公",
+      "attributes": {
+        "time": "被弑时",
+        "description": "鲁桓公被动卷入，实为公子翚操控",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "发生于",
+      "tail": "伐许之役",
+      "attributes": {
+        "time": "周桓王九年七月",
+        "description": "郑庄公统兵主导伐许",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "齐僖公",
+      "relation": "发生于",
+      "tail": "伐许之役",
+      "attributes": {
+        "time": "周桓王九年七月",
+        "description": "齐侯出檄书，为伐许提供名分",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁隐公",
+      "relation": "发生于",
+      "tail": "伐许之役",
+      "attributes": {
+        "time": "周桓王九年七月",
+        "description": "鲁侯参与联军，但非主谋",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "许城",
+      "relation": "发生于",
+      "tail": "伐许之役",
+      "attributes": {
+        "time": "周桓王九年七月",
+        "description": "三国围攻许国都城",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "颍谷",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "春秋早期",
+        "description": "郑国属地，颍考叔食邑",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "锺巫庙",
+      "relation": "属于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "鲁隐公时期",
+        "description": "鲁国都城外所建庙宇",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "菟裘",
+      "relation": "属于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "鲁隐公时期",
+        "description": "鲁国邑，隐公筑宫养老之地",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "狐壤",
+      "relation": "属于",
+      "tail": "郑鲁边境",
+      "attributes": {
+        "time": "鲁隐公早年",
+        "description": "鲁隐公被郑所俘之地",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "越地",
+      "relation": "发生于",
+      "tail": "鲁郑越地会盟",
+      "attributes": {
+        "time": "周桓王九年夏四月",
+        "description": "鲁桓公与郑庄公订盟之所",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "颍考叔",
+      "relation": "参与",
+      "tail": "伐许之役",
+      "attributes": {
+        "time": "壬午日",
+        "description": "率先登城",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公孙阏",
+      "relation": "参与",
+      "tail": "伐许之役",
+      "attributes": {
+        "time": "壬午日",
+        "description": "射杀颍考叔",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "瑕叔盈",
+      "relation": "参与",
+      "tail": "伐许之役",
+      "attributes": {
+        "time": "壬午日",
+        "description": "继登举旗，破城",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "百里",
+      "relation": "参与",
+      "tail": "伐许之役",
+      "attributes": {
+        "time": "破城后",
+        "description": "携许叔乞存宗祀",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公子翚",
+      "relation": "导致",
+      "tail": "鲁隐公被弑",
+      "attributes": {
+        "time": "冬月",
+        "description": "主谋策划并实施弑君",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁隐公被弑",
+      "relation": "引发",
+      "tail": "鲁郑越地会盟",
+      "attributes": {
+        "time": "次年夏",
+        "description": "鲁新君主动修好促成会盟",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "伐许之役",
+        "description": "奉周桓王之命讨伐许国",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "齐僖公",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "伐许之役",
+        "description": "以奉王命名义出兵",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁隐公",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "伐许之役",
+        "description": "以奉王命名义出兵",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "许庄公",
+      "relation": "流放",
+      "tail": "卫国",
+      "attributes": {
+        "time": "伐许之役后",
+        "description": "许庄公易服逃奔卫国",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁隐公",
+      "relation": "流放",
+      "tail": "死亡",
+      "attributes": {
+        "time": "被弑时",
+        "description": "被弑身亡，非地理流放",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "颍考叔",
+      "relation": "死于",
+      "tail": "公孙阏",
+      "attributes": {
+        "time": "壬午日",
+        "description": "被公孙阏冷箭射杀",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公孙阏",
+      "relation": "死于",
+      "tail": "颍考叔（魂）",
+      "attributes": {
+        "time": "咒诅仪式中",
+        "description": "被考叔附魂索命而死",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "全期",
+        "description": "郑国国君居新郑",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "许庄公",
+      "relation": "居住于",
+      "tail": "许国",
+      "attributes": {
+        "time": "亡国前",
+        "description": "许国国君居许城",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁隐公",
+      "relation": "居住于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "摄政期间",
+        "description": "鲁国国君居曲阜",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "居住于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "即位后",
+        "description": "鲁国国君居曲阜",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公子冯",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周平王末年至周桓王九年",
+        "description": "宋公子冯避难居郑",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "祭足",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "全期",
+        "description": "郑国上卿居新郑",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "百里",
+      "relation": "居住于",
+      "tail": "许国",
+      "attributes": {
+        "time": "许亡前后",
+        "description": "许国大夫，后奉许叔居东偏",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "许叔",
+      "relation": "居住于",
+      "tail": "许国东偏",
+      "attributes": {
+        "time": "伐许后",
+        "description": "郑庄公分许地，使其居东偏",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "公孙获",
+      "relation": "居住于",
+      "tail": "许国西偏",
+      "attributes": {
+        "time": "伐许后",
+        "description": "郑大夫，受命监守许国西偏",
+        "chapter": 7
+      },
+      "chapter": 7
+    },
+    {
+      "head": "郑庄公",
+      "relation": "父子",
+      "tail": "世子忽",
+      "attributes": {
+        "time": "全期",
+        "description": "世子忽为郑庄公长子",
+        "chapter": 7
+      },
+      "chapter": 7
+    }
+  ]
+}

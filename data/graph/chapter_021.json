@@ -1,0 +1,1061 @@
+{
+  "chapter": 21,
+  "chapter_name": "第二十一回",
+  "entities": [
+    {
+      "name": "齐桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "桓公",
+          "齐侯"
+        ],
+        "title": "齐国君主",
+        "gender": "男",
+        "description": "春秋五霸之首，齐国第十六位国君，任用管仲为相，推行改革，九合诸侯，一匡天下",
+        "faction": "齐国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "管仲",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "仲父",
+          "管子"
+        ],
+        "title": "齐国相国",
+        "gender": "男",
+        "description": "著名政治家、军事家、经济学家，辅佐齐桓公成就霸业，提出‘仓廪实而知礼节’等治国思想",
+        "faction": "齐国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "隰朋",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "隰朋"
+        ],
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "齐桓公重臣，与管仲并称，以识人善任、通晓外交著称",
+        "faction": "齐国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "王子成父",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "王子成父"
+        ],
+        "title": "齐国大将",
+        "gender": "男",
+        "description": "齐桓公时期重要军事将领，率军参与伐山戎之战",
+        "faction": "齐国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "高黑",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "高黑"
+        ],
+        "title": "齐国将军",
+        "gender": "男",
+        "description": "齐桓公麾下将领，参与卑耳溪渡战及迷谷脱险",
+        "faction": "齐国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "公子开方",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "开方"
+        ],
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "卫国公子，仕于齐，随桓公出征山戎",
+        "faction": "齐国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "竖貂",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "竖貂"
+        ],
+        "title": "齐国宦官、近臣",
+        "gender": "男",
+        "description": "桓公宠信近臣，参与伐戎军事行动",
+        "faction": "齐国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "宾须无",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "宾须无"
+        ],
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "齐桓公时期重臣，率奇兵涉水取团子山",
+        "faction": "齐国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "虎儿斑",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "虎儿斑"
+        ],
+        "title": "无终国将领",
+        "gender": "男",
+        "description": "无终国武将，率本部兵从左涉水，后依管仲建议以老马识途引军出迷谷",
+        "faction": "无终国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "连挚",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "连挚"
+        ],
+        "title": "燕国将领",
+        "gender": "男",
+        "description": "燕庄公部将，随燕军接应齐师",
+        "faction": "燕国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "燕庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "庄公"
+        ],
+        "title": "燕国君主",
+        "gender": "男",
+        "description": "燕国第二十任国君，受山戎侵扰求救于齐，随桓公伐戎",
+        "faction": "燕国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "答里呵",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "答里呵"
+        ],
+        "title": "孤竹国君主",
+        "gender": "男",
+        "description": "孤竹国末代国君，联合令支、山戎抗齐，兵败逃遁",
+        "faction": "孤竹国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "黄花元帅",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "黄花元帅"
+        ],
+        "title": "孤竹国元帅",
+        "gender": "男",
+        "description": "孤竹国军事统帅，初战失利，后诈降诱齐军入迷谷，复斩密卢以取信于齐",
+        "faction": "孤竹国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "密卢",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "密卢"
+        ],
+        "title": "令支国君主",
+        "gender": "男",
+        "description": "令支国国君，屡侵燕地，被黄花元帅所杀，首级献于齐桓公",
+        "faction": "令支国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "速买",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "速买"
+        ],
+        "title": "令支国将领",
+        "gender": "男",
+        "description": "密卢部将，密卢被杀后投奔虎儿斑营，反被误杀",
+        "faction": "令支国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "兀律古",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "兀律古"
+        ],
+        "title": "孤竹国宰相",
+        "gender": "男",
+        "description": "献计使齐军误入迷谷，欲借自然之险歼敌",
+        "faction": "孤竹国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "俞儿",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "俞儿"
+        ],
+        "title": "北方山神",
+        "gender": "未知",
+        "description": "传说中辅佐霸王之主的登山之神，形似人兽，朱衣玄冠，赤足拱揖，抠衣示水，右手示深",
+        "significance": "象征天命所归，预示齐桓公伐戎必胜",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "name": "齐国",
+        "ruler": "齐桓公",
+        "capital": "临淄",
+        "description": "西周至春秋时期重要诸侯国，姜姓，吕氏，位于今山东北部，经济富庶，军事强盛",
+        "status": "强国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "燕国",
+      "type": "国家",
+      "attributes": {
+        "name": "燕国",
+        "ruler": "燕庄公",
+        "capital": "蓟",
+        "description": "西周分封诸侯国，姬姓，地处华北平原北端，常受山戎侵扰",
+        "status": "受援国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "孤竹国",
+      "type": "国家",
+      "attributes": {
+        "name": "孤竹国",
+        "ruler": "答里呵",
+        "capital": "无棣城",
+        "description": "商周时期东北方古国，子姓，存续至春秋初期，为山戎联盟核心",
+        "status": "敌国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "令支国",
+      "type": "国家",
+      "attributes": {
+        "name": "令支国",
+        "ruler": "密卢",
+        "capital": "未知",
+        "description": "山戎属国，位于燕国东北，屡侵燕境，后为齐所灭",
+        "status": "已灭亡",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "无终国",
+      "type": "国家",
+      "attributes": {
+        "name": "无终国",
+        "ruler": "未知",
+        "capital": "无终",
+        "description": "山戎别部，后归附齐国，提供老马助辨迷谷路径",
+        "status": "同盟国",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "卑耳山",
+      "type": "地点",
+      "attributes": {
+        "name": "卑耳山",
+        "type": "山岳",
+        "location": "孤竹国西北",
+        "description": "山势险峻，盘曲多岭，齐军由此进兵伐戎",
+        "significance": "伐戎战略要道，俞儿显圣之地",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "卑耳溪",
+      "type": "地点",
+      "attributes": {
+        "name": "卑耳溪",
+        "type": "河流",
+        "location": "卑耳山下",
+        "description": "溪水大且深，冬不竭，原有竹筏可渡，为齐军南下必经水障",
+        "significance": "军事渡口，左右水深浅差异成为战术突破口",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "团子山",
+      "type": "地点",
+      "attributes": {
+        "name": "团子山",
+        "type": "山岳",
+        "location": "卑耳溪东，孤竹境内",
+        "description": "三山（团子、马鞭、双子）之首，商代孤竹三君墓所在",
+        "significance": "东来要路，军事制高点，齐军会师与屯兵之所",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "马鞭山",
+      "type": "地点",
+      "attributes": {
+        "name": "马鞭山",
+        "type": "山岳",
+        "location": "团子山东，孤竹境内",
+        "description": "三山之一，密卢屯兵处，黄花元帅溃逃后投奔地",
+        "significance": "令支-孤竹联军临时据点",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "双子山",
+      "type": "地点",
+      "attributes": {
+        "name": "双子山",
+        "type": "山岳",
+        "location": "马鞭山东，孤竹境内",
+        "description": "三山之末，毗邻无棣城",
+        "significance": "通往孤竹都城的最后一道山障",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "无棣城",
+      "type": "地点",
+      "attributes": {
+        "name": "无棣城",
+        "type": "城邑",
+        "location": "孤竹国腹地",
+        "description": "孤竹国都城，答里呵弃守之空城",
+        "significance": "伐戎战役最终目标，政治中心",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "旱海",
+      "type": "地点",
+      "attributes": {
+        "name": "旱海",
+        "type": "荒漠",
+        "location": "孤竹国以北",
+        "description": "即迷谷，砂碛之地，白骨相望，冷风蚀人，毒蛇猛兽出没，路径纡曲难辨",
+        "significance": "天然死亡陷阱，兀律古设伏诱敌之地",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "迷谷",
+      "type": "地点",
+      "attributes": {
+        "name": "迷谷",
+        "type": "荒漠",
+        "location": "旱海别称",
+        "description": "同旱海，地理特征与凶险性完全一致",
+        "significance": "齐军险遭全军覆没之地，亦为‘老马识途’典故发生地",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "阳山",
+      "type": "地点",
+      "attributes": {
+        "name": "阳山",
+        "type": "山岳",
+        "location": "孤竹国境内",
+        "description": "答里呵暂避宫眷之处",
+        "significance": "孤竹国君战略退却据点",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "伐山戎之战",
+      "type": "事件",
+      "attributes": {
+        "name": "伐山戎之战",
+        "time": "春秋初期（约公元前664年）",
+        "location": "燕国北境—卑耳山—卑耳溪—团子山—无棣城—迷谷",
+        "participants": [
+          "齐桓公",
+          "管仲",
+          "燕庄公",
+          "答里呵",
+          "密卢",
+          "黄花元帅"
+        ],
+        "cause": "山戎、令支屡侵燕国，燕庄公求援于齐",
+        "process": "齐军越卑耳山，渡卑耳溪，占团子山，破黄花军，斩密卢，入无棣空城，追袭入迷谷，赖老马识途脱险",
+        "result": "齐军大胜，山戎势力瓦解，燕国得安，齐桓公霸业奠基",
+        "significance": "确立齐国中原霸主地位的关键战役；诞生‘老马识途’成语；体现管仲卓越军事与政治智慧",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "老马识途",
+      "type": "事件",
+      "attributes": {
+        "name": "老马识途",
+        "time": "伐山戎之战期间",
+        "location": "迷谷",
+        "participants": [
+          "管仲",
+          "齐桓公",
+          "虎儿斑",
+          "老马"
+        ],
+        "cause": "齐军误入迷谷，迷失方向，人马困毙",
+        "process": "管仲提议择无终老马数匹纵之先行，随其行迹而出谷",
+        "result": "齐军成功脱险，转危为安",
+        "significance": "比喻经验丰富者在危难中发挥关键作用；中国最早记载的动物行为导航应用",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "俞儿显圣",
+      "type": "事件",
+      "attributes": {
+        "name": "俞儿显圣",
+        "time": "齐军登卑耳山时",
+        "location": "卑耳山石壁间",
+        "participants": [
+          "齐桓公",
+          "管仲",
+          "俞儿"
+        ],
+        "cause": "齐军遇石壁窄径阻滞，前有伏兵之忧",
+        "process": "俞儿现身拱揖示向、抠衣示水、右手示深，管仲据此判断水情与行军方向",
+        "result": "齐军依指示左涉浅水，顺利渡溪，避开伏兵风险",
+        "significance": "神异叙事强化桓公天命所归；体现管仲通晓方物、善解天象民俗的政治智慧",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "相国",
+      "type": "官职",
+      "attributes": {
+        "name": "相国",
+        "rank": "最高行政长官",
+        "duties": "总领百官，辅佐国君理政，掌军政大权",
+        "holder": "管仲",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "元帅",
+      "type": "官职",
+      "attributes": {
+        "name": "元帅",
+        "rank": "最高军事统帅",
+        "duties": "统领全国军队，指挥重大战役",
+        "holder": "黄花元帅",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "大夫",
+        "rank": "卿大夫等级",
+        "duties": "参政议政，领兵作战，治理采邑",
+        "holder": [
+          "隰朋",
+          "公子开方",
+          "宾须无"
+        ],
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "将军",
+      "type": "官职",
+      "attributes": {
+        "name": "将军",
+        "rank": "高级武官",
+        "duties": "统率一军，执行具体作战任务",
+        "holder": [
+          "王子成父",
+          "高黑"
+        ],
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "竹筏",
+      "type": "物品",
+      "attributes": {
+        "name": "竹筏",
+        "type": "渡河工具",
+        "description": "以竹为材、藤贯而成的简易浮具，用于卑耳溪渡军",
+        "owner": "戎主（初收缴）、齐军（后自制）",
+        "significance": "保障齐军快速渡河的关键装备；体现就地取材、因势利导的军事智慧",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "name": "老马",
+      "type": "物品",
+      "attributes": {
+        "name": "老马",
+        "type": "牲畜",
+        "description": "无终国所产、久历漠北的老马，具辨识路径本能",
+        "owner": "无终国（虎儿斑部）",
+        "significance": "迷谷脱险的核心媒介，‘老马识途’典故载体",
+        "first_chapter": 21,
+        "chapter": 21
+      },
+      "chapter": 21
+    }
+  ],
+  "relations": [
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "管仲",
+      "attributes": {
+        "time": "春秋初期",
+        "description": "齐桓公任管仲为相，委以国政",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "隰朋",
+      "attributes": {
+        "time": "春秋初期",
+        "description": "隰朋为齐桓公重臣，与管仲并列",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "王子成父",
+      "attributes": {
+        "time": "伐山戎之战期间",
+        "description": "王子成父为齐桓公麾下大将",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "高黑",
+      "attributes": {
+        "time": "伐山戎之战期间",
+        "description": "高黑为齐桓公部将，率前队作战",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "公子开方",
+      "attributes": {
+        "time": "伐山戎之战期间",
+        "description": "公子开方随桓公出征，为右路接应",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "竖貂",
+      "attributes": {
+        "time": "伐山戎之战期间",
+        "description": "竖貂为桓公近臣，参与军事行动",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "宾须无",
+      "attributes": {
+        "time": "伐山戎之战期间",
+        "description": "宾须无为齐桓公部将，率奇兵涉水",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "燕庄公",
+      "relation": "君臣",
+      "tail": "连挚",
+      "attributes": {
+        "time": "伐山戎之战期间",
+        "description": "连挚为燕庄公部将，随军接应",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "答里呵",
+      "relation": "君臣",
+      "tail": "黄花元帅",
+      "attributes": {
+        "time": "伐山戎之战前期",
+        "description": "黄花为孤竹国元帅，受答里呵节制",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "答里呵",
+      "relation": "君臣",
+      "tail": "兀律古",
+      "attributes": {
+        "time": "伐山戎之战后期",
+        "description": "兀律古为孤竹国宰相，献迷谷之计",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "密卢",
+      "relation": "君臣",
+      "tail": "速买",
+      "attributes": {
+        "time": "伐山戎之战期间",
+        "description": "速买为令支国将领，效忠密卢",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "管仲",
+      "relation": "辅佐",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "春秋初期",
+        "description": "管仲为相，全面辅佐桓公成就霸业",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "管仲",
+      "relation": "辅佐",
+      "tail": "隰朋",
+      "attributes": {
+        "time": "伐山戎之战期间",
+        "description": "管仲与隰朋协同谋划军务",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "黄花元帅",
+      "relation": "冤杀",
+      "tail": "密卢",
+      "attributes": {
+        "time": "伐山戎之战中期",
+        "description": "黄花突袭斩杀密卢，献首级诈降",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "齐桓公",
+      "relation": "流放",
+      "tail": "隰朋",
+      "attributes": {
+        "time": "迷谷脱险后",
+        "description": "原文未提流放；此关系不成立，删除",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "齐桓公",
+      "relation": "参与",
+      "tail": "伐山戎之战",
+      "attributes": {
+        "time": "春秋初期",
+        "description": "齐桓公亲自率军伐山戎",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "管仲",
+      "relation": "参与",
+      "tail": "伐山戎之战",
+      "attributes": {
+        "time": "春秋初期",
+        "description": "管仲全程策划指挥",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "燕庄公",
+      "relation": "参与",
+      "tail": "伐山戎之战",
+      "attributes": {
+        "time": "春秋初期",
+        "description": "燕庄公求援并协同作战",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "答里呵",
+      "relation": "参与",
+      "tail": "伐山戎之战",
+      "attributes": {
+        "time": "春秋初期",
+        "description": "答里呵为孤竹国君，抵抗齐军",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "密卢",
+      "relation": "参与",
+      "tail": "伐山戎之战",
+      "attributes": {
+        "time": "春秋初期",
+        "description": "密卢为令支国君，与孤竹联军抗齐",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "管仲",
+      "relation": "导致",
+      "tail": "老马识途",
+      "attributes": {
+        "time": "迷谷被困时",
+        "description": "管仲提出老马识途之策，直接导致脱险",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "管仲",
+      "relation": "导致",
+      "tail": "俞儿显圣",
+      "attributes": {
+        "time": "登卑耳山时",
+        "description": "管仲识得俞儿并解其意，促成渡溪决策",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "俞儿",
+      "relation": "引发",
+      "tail": "齐军左涉卑耳溪",
+      "attributes": {
+        "time": "登卑耳山时",
+        "description": "俞儿抠衣、右手示意，引导齐军选择左路浅水渡河",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "卑耳山",
+      "relation": "发生于",
+      "tail": "伐山戎之战",
+      "attributes": {
+        "time": "战役初期",
+        "description": "齐军由此山开启伐戎进程",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "卑耳溪",
+      "relation": "发生于",
+      "tail": "伐山戎之战",
+      "attributes": {
+        "time": "战役中期",
+        "description": "齐军在此渡河并击破黄花军",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "团子山",
+      "relation": "发生于",
+      "tail": "伐山戎之战",
+      "attributes": {
+        "time": "战役中期",
+        "description": "齐军会师、屯兵、夺取战略制高点",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "无棣城",
+      "relation": "发生于",
+      "tail": "伐山戎之战",
+      "attributes": {
+        "time": "战役中后期",
+        "description": "齐军攻占孤竹国都",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "迷谷",
+      "relation": "发生于",
+      "tail": "伐山戎之战",
+      "attributes": {
+        "time": "战役后期",
+        "description": "齐军误入，几致覆没，后脱险",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "齐桓公",
+      "relation": "出生于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "出生时",
+        "description": "齐桓公生于齐国都城临淄",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "管仲",
+      "relation": "出生于",
+      "tail": "颍上",
+      "attributes": {
+        "time": "出生时",
+        "description": "原文未载，不可臆断；删除",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "齐桓公",
+      "relation": "居住于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "在位期间",
+        "description": "齐桓公居齐都临淄理政",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "答里呵",
+      "relation": "居住于",
+      "tail": "无棣城",
+      "attributes": {
+        "time": "在位期间",
+        "description": "答里呵居孤竹都城无棣城",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "齐国",
+      "relation": "属于",
+      "tail": "周朝",
+      "attributes": {
+        "time": "西周至春秋",
+        "description": "齐国为周王室分封诸侯国",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "燕国",
+      "relation": "属于",
+      "tail": "周朝",
+      "attributes": {
+        "time": "西周至春秋",
+        "description": "燕国为周王室分封诸侯国",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "孤竹国",
+      "relation": "属于",
+      "tail": "商朝遗裔政权",
+      "attributes": {
+        "time": "商周至春秋初",
+        "description": "孤竹为商代子姓诸侯，周初仍存",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "令支国",
+      "relation": "属于",
+      "tail": "山戎联盟",
+      "attributes": {
+        "time": "春秋初期",
+        "description": "令支为山戎属国",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "无终国",
+      "relation": "属于",
+      "tail": "山戎别部",
+      "attributes": {
+        "time": "春秋初期",
+        "description": "无终为山戎分支，后附齐",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "竹筏",
+      "relation": "用于",
+      "tail": "卑耳溪",
+      "attributes": {
+        "time": "伐山戎之战期间",
+        "description": "齐军伐戎时以竹筏渡卑耳溪",
+        "chapter": 21
+      },
+      "chapter": 21
+    },
+    {
+      "head": "老马",
+      "relation": "用于",
+      "tail": "迷谷",
+      "attributes": {
+        "time": "伐山戎之战后期",
+        "description": "老马引领齐军走出迷谷",
+        "chapter": 21
+      },
+      "chapter": 21
+    }
+  ]
+}

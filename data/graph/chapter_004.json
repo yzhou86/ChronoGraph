@@ -1,0 +1,1854 @@
+{
+  "chapter": 4,
+  "chapter_name": "第四回",
+  "entities": [
+    {
+      "name": "秦文公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "嬴静（史载名，本段未出但属公认别名，依规范补充）"
+        ],
+        "title": [
+          "秦伯"
+        ],
+        "gender": "男",
+        "description": "秦襄公之子，平王十五年即位，筑鄜畤祀白帝，立陈宝祠，伐梓得青牛，制髦头军制，开秦国制度化祭祀与神权政治先河。",
+        "family": {
+          "father": "秦襄公"
+        },
+        "faction": "嬴秦宗室",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "秦襄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "秦伯"
+        ],
+        "gender": "男",
+        "description": "秦非子六世孙，因勤王护送周平王东迁有功，受封秦伯，获赐岐丰之地，始建国，定都雍。",
+        "family": {
+          "son": "秦文公"
+        },
+        "faction": "嬴秦宗室",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "周平王",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬宜臼"
+        ],
+        "title": [
+          "天子",
+          "周王"
+        ],
+        "gender": "男",
+        "description": "东周第一代君主，因犬戎之乱携王室东迁洛阳，定都成周，开启东周纪元。",
+        "family": {},
+        "faction": "周王室",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "郑庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬寤生"
+        ],
+        "title": [
+          "郑伯"
+        ],
+        "gender": "男",
+        "description": "[本段未直接出场，但标题‘郑庄公掘地见母’为全书著名事件，属核心人物；其事迹构成文本历史语境]",
+        "family": {
+          "mother": "武姜",
+          "father": "郑武公"
+        },
+        "faction": "郑国公室",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "荆国",
+      "type": "国家",
+      "attributes": {
+        "name": "荆国",
+        "ruler": "荆蛮首领（未具名）",
+        "capital": "丹阳（[推]，楚早期都城，原文称‘荆’即楚前身）",
+        "description": "南方蛮夷之国，未参与平王东迁贺礼，贡菁茅一车供缩酒之用。",
+        "status": "半独立藩属",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "name": "周",
+        "ruler": "周平王",
+        "capital": "洛阳（成周）",
+        "description": "东迁后定都洛阳，宫阙壮丽，市井稠密，然王权衰微，诸侯渐不朝。",
+        "status": "名义共主，实权式微",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "秦国",
+      "type": "国家",
+      "attributes": {
+        "name": "秦",
+        "ruler": "秦文公",
+        "capital": "雍",
+        "description": "原为附庸，襄公勤王得岐丰之地，文公时辟地千里，定都雍，始与诸侯通聘，成西方大国。",
+        "status": "新兴诸侯国",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "镐京",
+      "type": "地点",
+      "attributes": {
+        "name": "镐京",
+        "type": "都城",
+        "location": "关中平原，今陕西西安西",
+        "description": "西周故都，平王东迁前王都，文中以‘与镐京无异’衬洛阳之盛。",
+        "significance": "西周政治文化中心，王权正统象征",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "洛阳",
+      "type": "地点",
+      "attributes": {
+        "name": "洛阳",
+        "type": "都城",
+        "location": "伊洛平原，今河南洛阳",
+        "description": "平王东迁后新都，称‘成周’，宫阙壮丽，市井稠密。",
+        "significance": "东周开端标志，王室东迁政治地理枢纽",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "岐丰之地",
+      "type": "地点",
+      "attributes": {
+        "name": "岐丰之地",
+        "type": "地域",
+        "location": "岐山至丰水流域，今陕西关中西部",
+        "description": "周文王、武王发迹之乡，西周核心王畿，时半被犬戎占据。",
+        "significance": "周族龙兴之地，战略与象征双重价值",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "郦邑之野",
+      "type": "地点",
+      "attributes": {
+        "name": "郦邑之野",
+        "type": "郊野",
+        "location": "秦地郦邑郊外（今陕西临潼附近）",
+        "description": "秦文公梦黄蛇降于此，上帝之子授命其为白帝之处。",
+        "significance": "秦国白帝信仰神圣起源地",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "鄜邑",
+      "type": "地点",
+      "attributes": {
+        "name": "鄜邑",
+        "type": "城邑",
+        "location": "今陕西洛川东南",
+        "description": "秦文公筑高台立白帝庙（鄜畤）之地。",
+        "significance": "秦国首个国家级祭祀中心，白帝崇拜制度化起点",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "陈仓",
+      "type": "地点",
+      "attributes": {
+        "name": "陈仓",
+        "type": "城邑",
+        "location": "今陕西宝鸡东",
+        "description": "猎人得猬、遇陈宝童子、雌鸡化石处。",
+        "significance": "陈宝信仰发源地，秦人‘得雄者王，得雌者霸’祥瑞文化载体",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "陈仓山",
+      "type": "地点",
+      "attributes": {
+        "name": "陈仓山",
+        "type": "山",
+        "location": "陈仓境内",
+        "description": "陈宝雌者止于北阪，化为石鸡。",
+        "significance": "陈宝祠所在地，秦人祥瑞地理坐标",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "终南山",
+      "type": "地点",
+      "attributes": {
+        "name": "终南山",
+        "type": "山",
+        "location": "秦岭中段，今陕西西安南",
+        "description": "有大梓树，文公欲伐为殿材，锯砍不断，后得青牛。",
+        "significance": "怒特祠祭祀对象所在地，秦人自然神崇拜重地",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "雍",
+      "type": "地点",
+      "attributes": {
+        "name": "雍",
+        "type": "都城",
+        "location": "今陕西凤翔南",
+        "description": "秦襄公始都，秦文公沿用，秦国正式都城。",
+        "significance": "秦国政治中心，西陲诸侯国建制标志",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "雍水",
+      "type": "地点",
+      "attributes": {
+        "name": "雍水",
+        "type": "河流",
+        "location": "雍地水系（今陕西千河流域）",
+        "description": "青牛投水之处，后居民常见青牛出水。",
+        "significance": "青牛神迹空间载体，怒特祠信仰关联水系",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "犬戎",
+      "type": "地点",
+      "attributes": {
+        "name": "犬戎",
+        "type": "部族聚居地",
+        "location": "岐丰以西及西北荒地",
+        "description": "西戎一支，侵据岐丰半地，被秦襄公驱逐远遁西荒。",
+        "significance": "秦国崛起直接对手，周王室旧敌",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "西荒",
+      "type": "地点",
+      "attributes": {
+        "name": "西荒",
+        "type": "边疆",
+        "location": "西方荒远之地（泛指）",
+        "description": "犬戎主败退所至。",
+        "significance": "边缘地理符号，反衬秦国拓土之功",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "平王东迁",
+      "type": "事件",
+      "attributes": {
+        "name": "平王东迁",
+        "time": "公元前770年（周平王元年）",
+        "location": [
+          "镐京",
+          "洛阳"
+        ],
+        "participants": [
+          "周平王",
+          "秦襄公",
+          "郑武公",
+          "晋文侯",
+          "卫武公",
+          "其他诸侯"
+        ],
+        "cause": "犬戎攻破镐京，杀周幽王，西周灭亡。",
+        "process": "平王在诸侯护送下东迁至洛阳，重建王室。",
+        "result": "东周开始，王室直辖地萎缩，依赖诸侯，王权衰微。",
+        "significance": "中国历史分期关键事件，标志西周终结与东周开启",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "秦襄公勤王",
+      "type": "事件",
+      "attributes": {
+        "name": "秦襄公勤王",
+        "time": "平王东迁当年（前770年）",
+        "location": [
+          "镐京至洛阳沿途"
+        ],
+        "participants": [
+          "秦襄公",
+          "周平王"
+        ],
+        "cause": "周王室遭犬戎覆灭，急需诸侯护送。",
+        "process": "秦襄公率兵护送平王东迁，承担扈从之劳。",
+        "result": "受封秦伯，获赐岐丰之地，由附庸升为诸侯。",
+        "significance": "秦国立国根本事件，奠定其诸侯地位与领土基础",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "秦灭犬戎",
+      "type": "事件",
+      "attributes": {
+        "name": "秦灭犬戎（阶段性）",
+        "time": "秦襄公在位后期（约前770–前766年）",
+        "location": [
+          "岐丰之地",
+          "犬戎聚居地"
+        ],
+        "participants": [
+          "秦襄公",
+          "秦军",
+          "犬戎（孛丁、满也速等）"
+        ],
+        "cause": "犬戎侵占周王室故地岐丰，威胁秦国生存与发展。",
+        "process": "秦襄公整顿戎马，三年内击杀犬戎大将孛丁、满也速，迫戎主远遁。",
+        "result": "尽有岐丰之地，辟地千里，秦国崛起。",
+        "significance": "秦国首次大规模军事胜利，实现领土与实力跃升",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "文公梦白帝",
+      "type": "事件",
+      "attributes": {
+        "name": "文公梦白帝",
+        "time": "秦文公即位初期（平王十五年，前756年左右）",
+        "location": [
+          "郦邑之野"
+        ],
+        "participants": [
+          "秦文公",
+          "上帝之子（黄蛇所化）"
+        ],
+        "cause": "秦文公祈求天命认可与国运昌隆。",
+        "process": "梦黄蛇自天而降，化小儿自称上帝之子，命文公为白帝主西方之祀。",
+        "result": "筑鄜畤立白帝庙，用白牛祭祀，确立秦国白帝信仰体系。",
+        "significance": "秦国构建神权合法性核心事件，开创‘西祀’传统",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "立陈宝祠",
+      "type": "事件",
+      "attributes": {
+        "name": "立陈宝祠",
+        "time": "文公梦白帝后不久",
+        "location": [
+          "陈仓山"
+        ],
+        "participants": [
+          "秦文公",
+          "猎人",
+          "二童子（陈宝精）"
+        ],
+        "cause": "猎人获猬，童子揭示其名陈宝及‘得雄者王，得雌者霸’祥瑞。",
+        "process": "雌陈宝化石鸡于陈仓山北阪，文公据此立祠。",
+        "result": "建立陈宝信仰，成为秦国重要祥瑞崇拜。",
+        "significance": "秦国祥瑞政治学实践，强化统治神圣性",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "伐梓得青牛",
+      "type": "事件",
+      "attributes": {
+        "name": "伐梓得青牛",
+        "time": "秦文公在位中期",
+        "location": [
+          "终南山",
+          "雍水"
+        ],
+        "participants": [
+          "秦文公",
+          "伐木者",
+          "树神",
+          "众鬼",
+          "骑士"
+        ],
+        "cause": "文公欲取终南山大梓树为殿材。",
+        "process": "锯砍不入，夜闻鬼议；依鬼言以朱丝绕树、被发伐之，树断出青牛，投雍水；骑士击牛，牛惧散发行者而遁。",
+        "result": "制髦头于军中，立怒特祠祭梓树神。",
+        "significance": "体现秦人自然神观与军事制度创新（髦头制起源）",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "鲁僭用郊禘",
+      "type": "事件",
+      "attributes": {
+        "name": "鲁僭用郊禘",
+        "time": "秦文公同期（平王中后期）",
+        "location": [
+          "鲁国"
+        ],
+        "participants": [
+          "鲁惠公",
+          "周平王",
+          "鲁太宰"
+        ],
+        "cause": "鲁惠公以周公之后自居，不满王室衰微。",
+        "process": "遣太宰请郊禘之礼被拒，遂自行僭用。",
+        "result": "挑战周礼等级制，开诸侯僭越先例。",
+        "significance": "王室权威崩塌标志性事件，加速礼乐征伐自诸侯出",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "士师",
+      "type": "官职",
+      "attributes": {
+        "name": "士师",
+        "rank": "三公之下司法要职（[推]，尧舜时最高司法官）",
+        "duties": "掌刑狱、执法、司法审判",
+        "holder": [
+          "皋陶"
+        ],
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "畜牧之事",
+      "type": "官职",
+      "attributes": {
+        "name": "畜牧官",
+        "rank": "王室事务官（[推]）",
+        "duties": "主管马牛羊等牲畜繁育与管理",
+        "holder": [
+          "伯翳"
+        ],
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "附庸之君",
+      "type": "官职",
+      "attributes": {
+        "name": "附庸之君",
+        "rank": "低于诸侯的封君（无爵等，[推]）",
+        "duties": "守边、纳贡、听调于诸侯或天子",
+        "holder": [
+          "非子"
+        ],
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "秦伯",
+      "type": "官职",
+      "attributes": {
+        "name": "秦伯",
+        "rank": "伯爵（五等爵第三等）",
+        "duties": "统辖秦国军政，为周王室西藩",
+        "holder": [
+          "秦襄公",
+          "秦文公"
+        ],
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "太史",
+      "type": "官职",
+      "attributes": {
+        "name": "太史",
+        "rank": "王室高级文官（[推]，位列卿士）",
+        "duties": "掌史册、天文、历法、占卜、祭祀礼仪顾问",
+        "holder": [
+          "敦"
+        ],
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "太宰",
+      "type": "官职",
+      "attributes": {
+        "name": "太宰",
+        "rank": "鲁国最高行政长官（[推]，相当于丞相）",
+        "duties": "总领百官、辅佐国君、外交使节",
+        "holder": [
+          "鲁太宰（未具名）"
+        ],
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "黄蛇",
+      "type": "物品",
+      "attributes": {
+        "name": "黄蛇",
+        "type": "神异生物",
+        "description": "自天而降，头如车轮，尾连天，化为小儿，自称上帝之子。",
+        "owner": "上帝",
+        "significance": "白帝信仰具象化神使，秦文公受命合法性凭证",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "白牛",
+      "type": "物品",
+      "attributes": {
+        "name": "白牛",
+        "type": "祭品",
+        "description": "用于祭祀白帝的纯色牺牲，象征西方、金德与肃杀之气。",
+        "owner": "秦国宗庙",
+        "significance": "白帝祭祀核心礼器，确立秦国五行方位神系",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "猬",
+      "type": "物品",
+      "attributes": {
+        "name": "猬",
+        "type": "神异兽",
+        "description": "似猪多刺，击之不死，能言，指认陈宝童子为雉精。",
+        "owner": "猎人（短暂）",
+        "significance": "陈宝信仰中介物，祥瑞叙事关键触发器",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "陈宝",
+      "type": "物品",
+      "attributes": {
+        "name": "陈宝",
+        "type": "神异精怪",
+        "description": "二童子所化雉精，雄者主王，雌者主霸；雌者化为陈仓山石鸡。",
+        "owner": "陈仓山（石鸡形态）",
+        "significance": "秦国核心祥瑞符号，‘得雌者霸’直指秦国崛起命运",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "大梓树",
+      "type": "物品",
+      "attributes": {
+        "name": "大梓树",
+        "type": "神木",
+        "description": "终南山上巨树，锯砍不入，内藏青牛，有树神与众鬼。",
+        "owner": "终南山（自然神格）",
+        "significance": "怒特祠祭祀对象，秦人山林神崇拜载体",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "青牛",
+      "type": "物品",
+      "attributes": {
+        "name": "青牛",
+        "type": "神异兽",
+        "description": "自梓树中走出，投雍水，力大可触倒骑士，畏披发者。",
+        "owner": "雍水（栖息地）",
+        "significance": "怒特神化身，髦头军制起源物证，水神信仰延伸",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "髦头",
+      "type": "物品",
+      "attributes": {
+        "name": "髦头",
+        "type": "军制装备",
+        "description": "武士披发覆面之制，源于骑士击青牛时发散被面致牛惧。",
+        "owner": "秦国军队",
+        "significance": "中国最早明确记载的军容威慑制度，融合巫术与军事",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "朱丝",
+      "type": "物品",
+      "attributes": {
+        "name": "朱丝",
+        "type": "祭祀法器",
+        "description": "红色丝线，用于绕树以制树神，取‘赤’克‘青’、‘丝’缚‘木’之巫术逻辑。",
+        "owner": "秦文公（指令使用）",
+        "significance": "早期秦巫术实践物质遗存，反映神人交感思维",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "怒特祠",
+      "type": "物品",
+      "attributes": {
+        "name": "怒特祠",
+        "type": "祠庙",
+        "description": "为祭祀大梓树神（怒特）所立之祠。",
+        "owner": "秦国宗庙系统",
+        "significance": "秦国自然神祠庙制度化开端，与鄜畤、陈宝祠并列三大神祠",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "颍考叔",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "考叔"
+        ],
+        "title": "颍谷封人",
+        "gender": "男",
+        "description": "颍谷地方官，正直无私，以孝友著称；智谏郑庄公掘地见泉以全母子之伦，化解黄泉之誓困局；后受赐大夫爵位，与公孙阏共掌兵权。",
+        "family": {
+          "father": null,
+          "mother": "老母",
+          "spouse": null,
+          "children": null,
+          "siblings": null
+        },
+        "faction": "郑国忠直臣僚",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "武姜",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姜氏",
+          "姜夫人"
+        ],
+        "title": "郑武公夫人、郑庄公与共叔段之母",
+        "gender": "女",
+        "description": "申国公主，郑武公正妻；偏爱少子共叔段，屡为请封，怂恿其谋反；事败后被庄公安置于颍邑；后经颍考叔调停，于牛脾山地室与庄公‘黄泉相见’，母子和解。",
+        "family": {
+          "father": "申侯",
+          "husband": "郑武公",
+          "sons": [
+            "郑庄公（寤生）",
+            "共叔段"
+          ],
+          "daughters": null
+        },
+        "faction": "郑国宗室（姜姓外戚）",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "共叔段",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "太叔段",
+          "共叔",
+          "叔段"
+        ],
+        "title": "共城之君（共伯）",
+        "gender": "男",
+        "description": "郑武公次子，武姜所生；受封京邑，号‘京城大叔’；恃宠扩张势力，修筑城墙、积聚甲兵，图谋袭郑；被庄公设计诱其叛乱，兵败出奔共国，故称共叔段；后死于共。",
+        "family": {
+          "father": "郑武公",
+          "mother": "武姜",
+          "brother": "郑庄公",
+          "son": "公孙滑"
+        },
+        "faction": "郑国分裂势力/叛臣",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "公孙滑",
+      "type": "人物",
+      "attributes": {
+        "alias": null,
+        "title": "共叔段之子",
+        "gender": "男",
+        "description": "共叔段之子；父败后逃奔卫国，诉庄公‘杀弟囚母’，激卫桓公伐郑，成为郑卫交恶导火索之一。",
+        "family": {
+          "father": "共叔段",
+          "uncle": "郑庄公"
+        },
+        "faction": "共氏余裔/流亡势力",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "卫桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "桓公"
+        ],
+        "title": "卫国君主",
+        "gender": "男",
+        "description": "卫国第十三代国君，姬姓，名完；听信公孙滑之诉，以‘郑伯无道’为由发兵伐郑，开启郑卫战争序幕。",
+        "family": null,
+        "faction": "卫国公室",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "公孙阏",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "子都"
+        ],
+        "title": "郑国大夫、将领",
+        "gender": "男",
+        "description": "郑国著名美男子与猛将，与颍考叔同掌兵权；后因争车妒贤射杀考叔（此事见于《左传·隐公十一年》，本回未述但属关键关联），是郑国军政核心人物。",
+        "family": null,
+        "faction": "郑国军方重臣",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "宰夫",
+      "type": "人物",
+      "attributes": {
+        "alias": null,
+        "title": "掌管膳食的官员",
+        "gender": "男",
+        "description": "郑国宫廷膳官，负责进献蒸羊等祭食或宴飨之物；在颍考叔献鸮、庄公赐肉场景中执行礼仪职能。",
+        "family": null,
+        "faction": "郑国宫廷职官",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "胡曾",
+      "type": "人物",
+      "attributes": {
+        "alias": null,
+        "title": "唐代诗人",
+        "gender": "男",
+        "description": "晚唐咏史诗家，著有《咏史诗》百首；文中引诗赞颍考叔‘怀肉计’促成母子团聚，凸显其孝谏智慧。",
+        "family": null,
+        "faction": "后世文人（非东周 contemporaneous）",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "郑国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "郑庄公",
+        "capital": "新郑（文中未明言，但据史实及上下文推定；本回提及‘曲洧牛脾山’属郑地，颍谷亦郑邑）",
+        "description": "春秋时期姬姓诸侯国，始封君郑桓公，地处中原要冲，为周王室卿士；庄公时期国势强盛，有‘小霸’之称。",
+        "status": "独立诸侯国",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "卫桓公",
+        "capital": "朝歌（史实，本回未提但可推定）",
+        "description": "周初分封姬姓诸侯国，康叔之后；与郑国毗邻，因地缘与公孙滑事件卷入郑国内政冲突。",
+        "status": "独立诸侯国",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "申国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "申侯（武姜之父）",
+        "capital": "申（今河南南阳）",
+        "description": "姜姓诸侯国，西周至春秋早期重要外戚封国；武姜出身申国，构成郑国与申国的政治联姻纽带。",
+        "status": "独立诸侯国",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "共国",
+      "type": "国家",
+      "attributes": {
+        "ruler": null,
+        "capital": "共（今河南辉县）",
+        "description": "西周小国，后为卫国附庸；共叔段兵败后出奔于此，故称‘共叔段’；其子公孙滑亦以‘共’为氏源。",
+        "status": "附庸/已亡小国（此时或为卫之属地）",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "颍谷",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑/封地",
+        "location": "郑国西北部，颍水流域",
+        "description": "郑国边邑，颍考叔任职之所；庄公初置武姜于此，取‘不及黄泉，无相见也’之意，象征断绝母子关系。",
+        "significance": "‘颍’成为‘黄泉誓约’地理符号，后经考叔调停转为孝道实践空间",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "曲洧牛脾山",
+      "type": "地点",
+      "attributes": {
+        "type": "山地/工程地点",
+        "location": "郑国境内，曲洧流域（洧水支流，近新郑）",
+        "description": "颍考叔奉命率五百壮士掘地十余丈、引泉建地室之处；地室即‘黄泉相见’场所，实为人工凿建地下居室，依泉而构。",
+        "significance": "礼法与人情的创造性调和空间，标志‘黄泉’从诅咒意象转化为孝道实现载体",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "黄泉",
+      "type": "地点",
+      "attributes": {
+        "type": "象征性地理/冥界概念",
+        "location": "虚指，传统指地下泉水深处，引申为死后世界",
+        "description": "庄公发誓‘不及黄泉，无相见也’，本为决绝之语；考叔借‘掘地见泉’使‘黄泉’具象化、世俗化，实现伦理救赎。",
+        "significance": "核心文化符号，体现春秋时期礼法弹性与孝道实践智慧",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "大隧",
+      "type": "地点",
+      "attributes": {
+        "type": "地室/隧道",
+        "location": "曲洧牛脾山地室（即黄泉地室）",
+        "description": "诗中‘大隧犹疑隔世人’所指，即庄公与武姜相会的地穴通道与居室；‘隧’强调其人工开凿、幽深隐秘特征。",
+        "significance": "母子重逢的仪式性空间，兼具物理屏障与伦理桥梁双重属性",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "鸮鸟",
+      "type": "物品",
+      "attributes": {
+        "type": "动物/祥瑞/反喻之物",
+        "description": "即猫头鹰；颍考叔假托献野味携入，借其‘昼不见泰山，夜察秋毫’‘长而啄母’特性讽喻不孝，触发庄公自省。",
+        "owner": "颍考叔（捕获者）",
+        "significance": "关键叙事道具，以‘不孝之鸟’反衬人子当孝，完成道德类比启蒙",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "蒸羊",
+      "type": "物品",
+      "attributes": {
+        "type": "食物/礼食",
+        "description": "周代高级宴飨或祭祀常用肉食；庄公赐颍考叔‘一肩’（羊腿），体现尊礼；考叔携归奉母，使饮食升华为孝道载体。",
+        "owner": "郑庄公（赐予者）→ 颍考叔（受赐者）→ 武姜（终极受益者）",
+        "significance": "物质馈赠—情感传递—伦理示范的三重媒介",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "纸",
+      "type": "物品",
+      "attributes": {
+        "type": "书写/包裹材料",
+        "description": "考叔用以包裹羊肉之物；注意：春秋时期尚无真正植物纤维纸（蔡伦前为缣帛或简牍），此处‘纸’当为后世演义笔法，实指‘帛’或‘细布’，但按文本字面提取为‘纸’。",
+        "owner": "颍考叔",
+        "significance": "孝行具象化载体，微物承载至情",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "长梯",
+      "type": "物品",
+      "attributes": {
+        "type": "工具/建筑构件",
+        "description": "架设于地室入口，供庄公与武姜上下出入；象征沟通阴阳（地上/地下）、隔阂（母子）与和解的物理路径。",
+        "owner": "郑国工役（奉庄公命建造）",
+        "significance": "空间连接器，将‘黄泉’从不可逆的死亡隐喻转化为可通行的伦理通道",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "地室",
+      "type": "地点",
+      "attributes": {
+        "type": "人工建筑/居所",
+        "location": "曲洧牛脾山下，掘地十余丈处",
+        "description": "颍考叔主持修建的地下居室，引泉水环绕，设长梯通达；作为庄公与武姜‘黄泉相见’的正式场所。",
+        "significance": "礼法创新空间，以工程实践重构宗法伦理",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "掘地见泉迎母事件",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁隐公元年（公元前722年）后不久，共叔段之乱平定后",
+        "location": "曲洧牛脾山",
+        "participants": [
+          "郑庄公",
+          "颍考叔",
+          "武姜",
+          "五百壮士",
+          "郑国工匠"
+        ],
+        "cause": "郑庄公发黄泉之誓囚母于颍，陷于孝道与誓言两难；颍考叔以孝谏触发反思",
+        "process": "颍考叔献鸮讽喻→ 赐肉引出思母之叹→ 揭示黄泉困境→ 提出‘掘地见泉’之计→ 庄公命掘地十余丈得泉→ 架木为室、设长梯→ 迎武姜入居→ 庄公下梯拜母→ 母子泣抱→ 升梯同归",
+        "result": "庄公与武姜母子和解；庄公孝名远播；颍考叔受封大夫；确立‘黄泉’可通之礼法新解",
+        "significance": "中国孝道文化标志性事件，展现春秋士人以智慧调和礼法刚性与人情温度的能力；奠定‘孝治’政治伦理范式",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "共叔段之乱",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁隐公元年至二年（前722–前721年）",
+        "location": "郑国京邑（今河南荥阳东南）及周边",
+        "participants": [
+          "共叔段",
+          "武姜",
+          "郑庄公",
+          "郑国军队"
+        ],
+        "cause": "武姜偏爱少子，屡请立共叔段为太子未果；庄公即位后，纵容其扩封京邑、修城聚兵，欲‘多行不义必自毙’",
+        "process": "武姜为共叔段请封京邑→ 共叔段扩城逾制、收贰鄙→ 祭仲谏庄公→ 庄公隐忍待机→ 共叔段与武姜密谋袭郑→ 庄公先发制人伐京→ 共叔段败走共国",
+        "result": "共叔段流亡死于共；武姜被迁居颍邑；郑国公室权威巩固；埋下郑卫冲突伏笔",
+        "significance": "春秋首场大规模宗室内乱，体现‘郑伯克段于鄢’（《左传》经典叙事）的政治权谋逻辑",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "公孙滑奔卫求援",
+      "type": "事件",
+      "attributes": {
+        "time": "共叔段败亡后即刻（前721年）",
+        "location": "卫国边境至朝歌途中",
+        "participants": [
+          "公孙滑",
+          "卫桓公",
+          "卫国军队"
+        ],
+        "cause": "父死国破，寻求外部支持以复仇复国",
+        "process": "公孙滑携残部出奔卫国→ 向卫桓公控诉庄公‘杀弟囚母’→ 卫桓公以此为道义借口兴师",
+        "result": "卫国出兵伐郑，开启郑卫长期敌对；成为春秋初期诸侯干涉他国内政典型案例",
+        "significance": "宗族悲剧外溢为国际冲突，标志春秋‘礼乐征伐自诸侯出’格局深化",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "rank": "卿大夫等级（郑国上卿之下，列卿之属）",
+        "duties": "参与国政、统军作战、辅佐君主、治理采邑",
+        "holder": "颍考叔",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "name": "封人",
+      "type": "官职",
+      "attributes": {
+        "rank": "地方中下级官吏（边邑守官）",
+        "duties": "镇守边邑、管理封地、稽查往来、征收赋税",
+        "holder": "颍考叔",
+        "first_chapter": 4,
+        "chapter": 4
+      },
+      "chapter": 4
+    }
+  ],
+  "relations": [
+    {
+      "head": "秦文公",
+      "relation": "父子",
+      "tail": "秦襄公",
+      "attributes": {
+        "time": "前777–前766年",
+        "description": "襄公薨后文公继位",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "秦襄公",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "前778–前777年",
+        "description": "襄公告辞回国前为平王臣属",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "秦襄公",
+      "relation": "辅佐",
+      "tail": "周平王",
+      "attributes": {
+        "time": "前770年",
+        "description": "勤王护送东迁",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "周平王",
+      "relation": "君臣",
+      "tail": "秦襄公",
+      "attributes": {
+        "time": "前770年",
+        "description": "封襄公为秦伯，赐岐丰",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "秦襄公",
+      "relation": "导致",
+      "tail": "秦灭犬戎",
+      "attributes": {
+        "time": "前770–前766年",
+        "description": "襄公受命后主动征讨",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "秦灭犬戎",
+      "relation": "导致",
+      "tail": "秦国",
+      "attributes": {
+        "time": "前766年后",
+        "description": "获得岐丰，辟地千里，成大国",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "秦文公",
+      "relation": "发生于",
+      "tail": "郦邑之野",
+      "attributes": {
+        "time": "平王十五年",
+        "description": "梦白帝之地",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "秦文公",
+      "relation": "参与",
+      "tail": "文公梦白帝",
+      "attributes": {
+        "time": "平王十五年",
+        "description": "梦者主体",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "文公梦白帝",
+      "relation": "导致",
+      "tail": "立鄜畤",
+      "attributes": {
+        "time": "梦后即建",
+        "description": "依太史敦占卜结果而建",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "鄜畤",
+      "relation": "属于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "前756年始",
+        "description": "秦国国家级祭祀建筑",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "猎人",
+      "relation": "参与",
+      "tail": "立陈宝祠",
+      "attributes": {
+        "time": "文公时",
+        "description": "献猬并报石鸡事",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "陈宝",
+      "relation": "发生于",
+      "tail": "陈仓山",
+      "attributes": {
+        "time": "文公时",
+        "description": "雌者化为石鸡于北阪",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "秦文公",
+      "relation": "参与",
+      "tail": "立陈宝祠",
+      "attributes": {
+        "time": "猎人报后",
+        "description": "下令立祠",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "终南山",
+      "relation": "发生于",
+      "tail": "伐梓得青牛",
+      "attributes": {
+        "time": "文公时",
+        "description": "事件核心地点",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "大梓树",
+      "relation": "属于",
+      "tail": "终南山",
+      "attributes": {
+        "time": "文公欲伐前",
+        "description": "生长于山中",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "青牛",
+      "relation": "发生于",
+      "tail": "雍水",
+      "attributes": {
+        "time": "树断后",
+        "description": "投水并栖息",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "秦文公",
+      "relation": "参与",
+      "tail": "伐梓得青牛",
+      "attributes": {
+        "time": "全过程",
+        "description": "决策、听鬼语、下令伐、制髦头、立祠",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "髦头",
+      "relation": "导致",
+      "tail": "秦国军队",
+      "attributes": {
+        "time": "伐梓后",
+        "description": "成为秦军制式装备",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "鲁惠公",
+      "relation": "敌对",
+      "tail": "周平王",
+      "attributes": {
+        "time": "平王中后期",
+        "description": "因郊禘礼被拒而僭越，实质对抗",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "鲁僭用郊禘",
+      "relation": "引发",
+      "tail": "王室日益卑弱",
+      "attributes": {
+        "time": "东周前期",
+        "description": "史官明言因果",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "秦文公",
+      "relation": "居住于",
+      "tail": "雍",
+      "attributes": {
+        "time": "即位后",
+        "description": "秦国都城",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "秦襄公",
+      "relation": "居住于",
+      "tail": "雍",
+      "attributes": {
+        "time": "定都后",
+        "description": "始都雍",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "周平王",
+      "relation": "居住于",
+      "tail": "洛阳",
+      "attributes": {
+        "time": "前770年起",
+        "description": "东迁后定居",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "秦文公",
+      "relation": "出生于",
+      "tail": "雍",
+      "attributes": {
+        "time": "前790年代",
+        "description": "[推]生于父都，符合周代宗法",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "皋陶",
+      "relation": "父子",
+      "tail": "伯翳",
+      "attributes": {
+        "time": "唐尧至虞舜时期",
+        "description": "原文明确‘皋陶子伯翳’",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "伯翳",
+      "relation": "父子",
+      "tail": "若木",
+      "attributes": {
+        "time": "虞舜时期",
+        "description": "原文‘伯翳生二子，若木、大廉’",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "伯翳",
+      "relation": "父子",
+      "tail": "大廉",
+      "attributes": {
+        "time": "虞舜时期",
+        "description": "同上",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "蜚廉",
+      "relation": "父子",
+      "tail": "恶来",
+      "attributes": {
+        "time": "商末",
+        "description": "原文‘蜚廉…其子恶来’",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "蜚廉",
+      "relation": "父子",
+      "tail": "季胜",
+      "attributes": {
+        "time": "商末",
+        "description": "原文‘蜚廉少子曰季胜’",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "季胜",
+      "relation": "祖孙",
+      "tail": "造父",
+      "attributes": {
+        "time": "西周初",
+        "description": "[推]季胜→女防→旁皋→太几→大骆→非子→…造父为季胜曾孙，原文明述",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "造父",
+      "relation": "任职于",
+      "tail": "周穆王",
+      "attributes": {
+        "time": "西周中期",
+        "description": "原文‘得幸于周穆王’",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "非子",
+      "relation": "任职于",
+      "tail": "周孝王",
+      "attributes": {
+        "time": "西周晚期",
+        "description": "原文‘周孝王用之’",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "非子",
+      "relation": "辅佐",
+      "tail": "周孝王",
+      "attributes": {
+        "time": "西周晚期",
+        "description": "养马蕃息，助王室蓄力",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "颍考叔",
+      "relation": "任职于",
+      "tail": "颍谷",
+      "attributes": {
+        "time": "郑庄公在位前期",
+        "description": "颍考叔为颍谷地方行政长官",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "颍考叔",
+      "attributes": {
+        "time": "掘地见泉事件前后",
+        "description": "颍考叔以封人身份进谏，后擢升大夫",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "郑庄公",
+      "relation": "父子",
+      "tail": "共叔段",
+      "attributes": {
+        "time": "郑武公在位时",
+        "description": "同父异母兄弟，庄公为长子，共叔段为少子",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "郑庄公",
+      "relation": "父子",
+      "tail": "武姜",
+      "attributes": {
+        "time": "终生",
+        "description": "武姜为庄公生母，但因寤生难产而恶之",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "共叔段",
+      "relation": "父子",
+      "tail": "武姜",
+      "attributes": {
+        "time": "终生",
+        "description": "武姜偏爱共叔段，为其请封京邑",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "共叔段",
+      "relation": "父子",
+      "tail": "公孙滑",
+      "attributes": {
+        "time": "共叔段在世时",
+        "description": "公孙滑为共叔段之子，乱后奔卫",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "武姜",
+      "relation": "母子",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "终生",
+        "description": "虽有嫌隙，终得和解",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "武姜",
+      "relation": "母子",
+      "tail": "共叔段",
+      "attributes": {
+        "time": "终生",
+        "description": "溺爱少子，助其谋反",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "颍考叔",
+      "relation": "辅佐",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "掘地见泉事件",
+        "description": "以智谏助庄公化解伦理危机",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "颍考叔",
+      "relation": "参与",
+      "tail": "掘地见泉迎母事件",
+      "attributes": {
+        "time": "事件全过程",
+        "description": "提出方案、督建地室、劝迎武姜、安排相见",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "郑庄公",
+      "relation": "参与",
+      "tail": "掘地见泉迎母事件",
+      "attributes": {
+        "time": "事件全过程",
+        "description": "采纳建议、下令施工、亲赴地室、跪拜认错",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "武姜",
+      "relation": "参与",
+      "tail": "掘地见泉迎母事件",
+      "attributes": {
+        "time": "事件后期",
+        "description": "被迎入地室，与庄公相认和解",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "共叔段",
+      "relation": "导致",
+      "tail": "共叔段之乱",
+      "attributes": {
+        "time": "隐公元年",
+        "description": "其扩张行为直接引发叛乱",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "共叔段之乱",
+      "relation": "引发",
+      "tail": "郑庄公安置武姜于颍",
+      "attributes": {
+        "time": "乱后立即",
+        "description": "庄公怒母助逆，遂发誓囚母",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "郑庄公安置武姜于颍",
+      "relation": "导致",
+      "tail": "掘地见泉迎母事件",
+      "attributes": {
+        "time": "安置后不久",
+        "description": "誓约困境催生考叔谏言",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "公孙滑",
+      "relation": "参与",
+      "tail": "公孙滑奔卫求援",
+      "attributes": {
+        "time": "共叔段败亡后",
+        "description": "亲自赴卫控诉，促成卫国出兵",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "公孙滑奔卫求援",
+      "relation": "引发",
+      "tail": "卫桓公伐郑",
+      "attributes": {
+        "time": "隐公二年",
+        "description": "卫桓公以道义之名发动战争",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "颍考叔",
+      "relation": "发生于",
+      "tail": "颍谷",
+      "attributes": {
+        "time": "任封人期间",
+        "description": "其孝友声誉源于此地治理",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "掘地见泉迎母事件",
+      "relation": "发生于",
+      "tail": "曲洧牛脾山",
+      "attributes": {
+        "time": "隐公元年末或二年初",
+        "description": "具体工程实施地",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "郑庄公",
+      "relation": "出生于",
+      "tail": "郑国新郑",
+      "attributes": {
+        "time": "周平王二十八年（前743年）",
+        "description": "郑武公与武姜之子，生于郑都",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "武姜",
+      "relation": "出生于",
+      "tail": "申国",
+      "attributes": {
+        "time": "不详，早于嫁郑",
+        "description": "申侯之女，申国公主",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "共叔段",
+      "relation": "出生于",
+      "tail": "郑国新郑",
+      "attributes": {
+        "time": "郑武公在位中期",
+        "description": "与庄公同为郑武公之子",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "颍考叔",
+      "relation": "居住于",
+      "tail": "颍谷",
+      "attributes": {
+        "time": "任封人期间",
+        "description": "其封地兼居所",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "武姜",
+      "relation": "居住于",
+      "tail": "颍谷",
+      "attributes": {
+        "time": "共叔段之乱后至掘地见泉前",
+        "description": "被庄公安置于此",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "武姜",
+      "relation": "居住于",
+      "tail": "地室",
+      "attributes": {
+        "time": "掘地见泉事件期间",
+        "description": "暂居地室等待庄公相见",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "鸮鸟",
+      "relation": "象征",
+      "tail": "不孝",
+      "attributes": {
+        "time": "颍考叔献鸟时",
+        "description": "借鸮鸟啄母习性讽喻人伦失序",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "蒸羊",
+      "relation": "象征",
+      "tail": "孝道",
+      "attributes": {
+        "time": "赐肉与携归时",
+        "description": "物质厚味让渡于亲母，彰显孝心超越君恩",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "地室",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "建成之时",
+        "description": "郑国境内人工建筑，主权属郑",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "曲洧牛脾山",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "始终",
+        "description": "郑国领土内的山地",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "颍谷",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "始终",
+        "description": "郑国边邑",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "颍考叔",
+      "relation": "担任",
+      "tail": "封人",
+      "attributes": {
+        "time": "郑庄公前期",
+        "description": "其初始官职",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "颍考叔",
+      "relation": "担任",
+      "tail": "大夫",
+      "attributes": {
+        "time": "掘地见泉事件后",
+        "description": "庄公赐爵，晋升为大夫",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "郑庄公",
+      "relation": "担任",
+      "tail": "郑国君主",
+      "attributes": {
+        "time": "隐公元年至三十年（前743–前701年）",
+        "description": "郑国第三代国君",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "卫桓公",
+      "relation": "担任",
+      "tail": "卫国君主",
+      "attributes": {
+        "time": "隐公三年（前720年）前",
+        "description": "卫国第十三代君主",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "共叔段",
+      "relation": "担任",
+      "tail": "共城之君",
+      "attributes": {
+        "time": "乱前受封后",
+        "description": "封于共，称共叔",
+        "chapter": 4
+      },
+      "chapter": 4
+    },
+    {
+      "head": "公孙阏",
+      "relation": "同掌兵权",
+      "tail": "颍考叔",
+      "attributes": {
+        "time": "颍考叔受封大夫后",
+        "description": "二人并列为郑国军事统帅",
+        "chapter": 4
+      },
+      "chapter": 4
+    }
+  ]
+}

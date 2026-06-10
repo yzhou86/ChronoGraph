@@ -1,0 +1,1130 @@
+{
+  "chapter": 14,
+  "chapter_name": "第十四回",
+  "entities": [
+    {
+      "name": "齐襄公（诸儿）",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "诸儿"
+        ],
+        "title": [
+          "齐侯",
+          "主公"
+        ],
+        "gender": "男",
+        "description": "齐僖公之子，齐国第十四任国君。性喜用兵、游猎，荒淫失德，疏远宗室，失信于臣，终致被弑。",
+        "family": {
+          "father": "齐僖公",
+          "sister": "文姜",
+          "cousin": "公孙无知",
+          "half-brother": "公子彭生（已故）"
+        },
+        "faction": "齐国公室",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "连称",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "将军"
+        ],
+        "gender": "男",
+        "description": "齐国大夫，受齐襄公命戍守葵邱。因‘及瓜而代’之约被违，心生怨恨，联合管至父、公孙无知发动政变。",
+        "family": {
+          "sister": "连氏（连妃）"
+        },
+        "faction": "叛军集团",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "管至父",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "副将",
+          "亚卿（政变后）"
+        ],
+        "gender": "男",
+        "description": "齐国大夫，连称之副手，戍葵邱。提出‘内应外合’之策，主导伏兵贝邱弑君，政变后任亚卿。",
+        "family": {
+          "nephew": "管夷吾（管仲）[推]"
+        },
+        "faction": "叛军集团",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "公孙无知",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "公子",
+          "齐君（政变后短暂即位）"
+        ],
+        "gender": "男",
+        "description": "齐僖公之侄，公子夷仲年之子。幼受僖公宠爱，礼数同世子；襄公即位后遭疏黜，心怀怨望，为政变核心拥立对象。",
+        "family": {
+          "father": "公子夷仲年",
+          "uncle": "齐僖公",
+          "cousin": "齐襄公（诸儿）"
+        },
+        "faction": "公孙氏宗族 / 政变拥立集团",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "文姜",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "鲁夫人（嫁鲁桓公）"
+        ],
+        "gender": "女",
+        "description": "齐僖公之女，齐襄公同父异母妹。与襄公私通，史称‘兄妹宣淫’，是襄公失德重要表征。",
+        "family": {
+          "father": "齐僖公",
+          "brother": "齐襄公（诸儿）",
+          "husband": "鲁桓公（已故）"
+        },
+        "faction": "齐国公室（边缘化）",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "公子彭生",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "力士"
+        ],
+        "gender": "男",
+        "description": "齐襄公心腹力士，奉命弑杀鲁桓公于车中。后被襄公灭口，临刑发誓‘死为妖孽’，化豕复仇。",
+        "family": {},
+        "faction": "齐襄公亲信集团（已覆灭）",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "孟阳",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "幸臣"
+        ],
+        "gender": "男",
+        "description": "齐襄公宠臣，随驾游猎。危急时自愿代君卧床赴死，被连称误杀，忠烈可悯。",
+        "family": {},
+        "faction": "齐襄公亲信集团",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "徒人费",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "力士"
+        ],
+        "gender": "男",
+        "description": "齐襄公贴身力士，随驾游猎。被襄公鞭挞后倒戈，诈降为内应，战死门中，断二指、劈半颅。",
+        "family": {},
+        "faction": "齐襄公亲信集团（临阵倒戈）",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "石之纷如",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "力士"
+        ],
+        "gender": "男",
+        "description": "齐襄公力士，守卫中门。与连称力战十余合，绊阶被杀。",
+        "family": {},
+        "faction": "齐襄公亲信集团",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "雍廪",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "大夫"
+        ],
+        "gender": "男",
+        "description": "齐国大夫，曾与公孙无知争道被襄公斥责。政变后卑顺谢罪，获赦留任。",
+        "family": {},
+        "faction": "齐国旧臣集团",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "高国",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "高傒",
+          "国氏"
+        ],
+        "title": [
+          "大夫"
+        ],
+        "gender": "男",
+        "description": "齐国世卿高氏、国氏代表（‘高国’并称）。政变后称病不朝，持观望态度，无知不敢黜之。",
+        "family": {},
+        "faction": "齐国旧臣集团（保守派）",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "管夷吾",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "管仲"
+        ],
+        "title": [
+          "士人"
+        ],
+        "gender": "男",
+        "description": "管至父族侄，时未出仕。被无知听从至父建议召为贤才，但未应召（下回伏笔）。",
+        "family": {
+          "uncle": "管至父"
+        },
+        "faction": "待出仕士人集团",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "连氏",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "连妃",
+          "连夫人（政变后）"
+        ],
+        "title": [
+          "宫人",
+          "夫人（政变后）"
+        ],
+        "gender": "女",
+        "description": "连称之妹，入宫为襄公妃嫔，失宠衔怨，成为政变关键内应，传递襄公行踪。",
+        "family": {
+          "brother": "连称"
+        },
+        "faction": "叛军集团（内应）",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "name": "齐国",
+        "ruler": "齐襄公（诸儿）→ 公孙无知（政变后）",
+        "capital": "临淄",
+        "description": "西周初年分封的姜姓诸侯国，春秋初期强国。此时君权衰微，宗室内斗激烈。",
+        "status": "诸侯国",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "name": "周王室",
+        "ruler": "周庄王",
+        "capital": "洛邑",
+        "description": "天下共主，但权威式微。齐襄公曾惧其讨伐（败子突、放黔牟后）。",
+        "status": "中央王朝",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "name": "鲁国",
+        "ruler": "鲁庄公（继鲁桓公）",
+        "capital": "曲阜",
+        "description": "姬姓诸侯国。鲁桓公被齐襄公遣彭生弑杀于车中，构成重大外交仇恨。",
+        "status": "诸侯国",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "葵邱",
+      "type": "地点",
+      "attributes": {
+        "name": "葵邱",
+        "type": "军事要塞",
+        "location": "齐国东南边境",
+        "description": "齐国边防重镇，连称、管至父率军长期戍守之地。",
+        "significance": "政变导火索发生地（‘及瓜而代’约定地）",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "姑棼",
+      "type": "地点",
+      "attributes": {
+        "name": "姑棼",
+        "type": "离宫所在地",
+        "location": "齐国境内",
+        "description": "齐襄公游猎驻跸之所，建有离宫。政变当夜襄公宿于此。",
+        "significance": "政变前夜襄公最后居所，徒人费被捕地点",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "贝邱",
+      "type": "地点",
+      "attributes": {
+        "name": "贝邱",
+        "type": "山林猎场",
+        "location": "姑棼之野",
+        "description": "禽兽聚集之地，襄公预定田狩场所。连称、管至父伏兵于此弑君。",
+        "significance": "齐襄公被弑地点，‘大豕现形’神异事件发生地",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "临淄",
+      "type": "地点",
+      "attributes": {
+        "name": "临淄",
+        "type": "都城",
+        "location": "齐国腹地",
+        "description": "齐国政治中心。政变后连称、管至父‘长驱齐国’直抵此地，公孙无知开城接应。",
+        "significance": "齐国都城，政权更迭核心舞台",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "谷城",
+      "type": "地点",
+      "attributes": {
+        "name": "谷城",
+        "type": "城邑",
+        "location": "齐国境内",
+        "description": "齐襄公与文姜幽会之地，暴露其‘日事淫媟’之行。",
+        "significance": "襄公失德行为实证地",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "齐襄公被弑事件",
+      "type": "事件",
+      "attributes": {
+        "name": "齐襄公被弑事件",
+        "time": "周庄王十一年冬十月（政变密谋）→ 十一月初旬（实施）",
+        "location": [
+          "姑棼离宫",
+          "贝邱"
+        ],
+        "participants": [
+          "齐襄公",
+          "连称",
+          "管至父",
+          "公孙无知",
+          "连氏",
+          "徒人费",
+          "孟阳",
+          "石之纷如",
+          "雍廪",
+          "高国"
+        ],
+        "cause": "1. 襄公失信于‘及瓜而代’之约；2. 疏远公孙无知并削其爵禄；3. 兄妹淫乱失德；4. 暴露边鄙、军心怨愤；5. 彭生冤魂索命（神异动因）",
+        "process": "连称管至父戍葵邱→ 约期届满未代→ 怨怒联络无知→ 连氏内应传递行踪→ 襄公赴姑棼、贝邱游猎→ 徒人费被缚倒戈→ 连管伏兵贝邱→ 襄公坠车伤足→ 夜袭姑棼离宫→ 孟阳代死、徒人费石之纷如战死→ 连称搜户得襄公→ 斩为数段埋户下",
+        "result": "齐襄公被杀；公孙无知即位；连称任正卿、管至父任亚卿；连氏立为夫人；高国雍廪等旧臣表面屈服；齐国陷入短暂动荡",
+        "significance": "标志齐国公室权威崩塌，开启‘无知之乱’，为后续齐桓公（公子小白）即位、管仲改革埋下伏笔；小说中‘冤鬼化豕’强化因果报应主题",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "及瓜而代约定",
+      "type": "事件",
+      "attributes": {
+        "name": "及瓜而代约定",
+        "time": "齐襄公命戍葵邱时（约周庄王十年夏）",
+        "location": "齐国都城临淄（或宫中）",
+        "participants": [
+          "齐襄公",
+          "连称",
+          "管至父"
+        ],
+        "cause": "二将请示戍期，襄公食瓜随口许诺",
+        "process": "襄公言‘今此瓜熟之时，明岁瓜再熟，当遣人代汝’",
+        "result": "成为连称管至父起兵合法性依据与心理引爆点",
+        "significance": "体现襄公轻诺寡信，是政变直接导火索",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "鲁桓公被弑事件",
+      "type": "事件",
+      "attributes": {
+        "name": "鲁桓公被弑事件",
+        "time": "周庄王四年（公元前693年，小说时间线前置）",
+        "location": "齐国",
+        "participants": [
+          "齐襄公",
+          "公子彭生",
+          "鲁桓公"
+        ],
+        "cause": "鲁桓公携夫人文姜访齐，发现其与襄公私通，襄公恐丑闻外泄",
+        "process": "襄公使彭生于车中弑鲁桓公",
+        "result": "鲁桓公死；齐国向鲁国赔罪杀彭生；彭生临刑诅咒‘死为妖孽’",
+        "significance": "构成襄公道德破产核心罪证，亦为贝邱‘大豕现形’提供神学解释基础",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "正卿",
+      "type": "官职",
+      "attributes": {
+        "name": "正卿",
+        "rank": "上卿（最高执政官）",
+        "duties": "总领国政，统帅三军，辅佐国君",
+        "holder": "连称（政变后）",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "亚卿",
+      "type": "官职",
+      "attributes": {
+        "name": "亚卿",
+        "rank": "次卿（副执政）",
+        "duties": "协理国政，分掌军政事务",
+        "holder": "管至父（政变后）",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "将军",
+      "type": "官职",
+      "attributes": {
+        "name": "将军",
+        "rank": "高级武职（非固定常设，临时统兵）",
+        "duties": "统领戍边军队，镇守要地",
+        "holder": "连称（戍葵邱时）",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "副将",
+      "type": "官职",
+      "attributes": {
+        "name": "副将",
+        "rank": "将军副手",
+        "duties": "协助将军统兵戍守",
+        "holder": "管至父（戍葵邱时）",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "力士",
+      "type": "官职",
+      "attributes": {
+        "name": "力士",
+        "rank": "近卫武职（低阶）",
+        "duties": "贴身护卫君主，执行特殊任务（如弑杀）",
+        "holder": [
+          "徒人费",
+          "石之纷如",
+          "孟阳",
+          "公子彭生"
+        ],
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "丝文屦",
+      "type": "物品",
+      "attributes": {
+        "name": "丝文屦",
+        "type": " footwear（丝履）",
+        "description": "齐襄公所穿华美丝织鞋履，左足所着，在贝邱坠车时脱落一只，被‘大豕’衔去，后竟现于姑棼离宫户槛之下。",
+        "owner": "齐襄公（诸儿）",
+        "significance": "关键物证——证明襄公藏匿位置；神异载体，象征彭生冤魂索命不可逃",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "name": "大豕",
+      "type": "物品",
+      "attributes": {
+        "name": "大豕",
+        "type": "超自然显化物（妖孽）",
+        "description": "贝邱火中奔出之无角似牛、无斑似虎巨豕，直立啼哭，形貌酷似公子彭生，被孟阳认出，致襄公坠车。",
+        "owner": "彭生冤魂（神格化）",
+        "significance": "小说核心神异意象，具因果报应、天道昭彰的伦理教化功能",
+        "first_chapter": 14,
+        "chapter": 14
+      },
+      "chapter": 14
+    }
+  ],
+  "relations": [
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "父子",
+      "tail": "齐僖公",
+      "attributes": {
+        "time": "出生时",
+        "description": "齐僖公之子",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "兄妹",
+      "tail": "文姜",
+      "attributes": {
+        "time": "幼年至成年",
+        "description": "同父异母兄妹，后私通",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "叔侄",
+      "tail": "公孙无知",
+      "attributes": {
+        "time": "幼年至即位前",
+        "description": "无知父夷仲年为襄公叔父",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "公孙无知",
+      "relation": "父子",
+      "tail": "公子夷仲年",
+      "attributes": {
+        "time": "出生时",
+        "description": "夷仲年之子",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "连称",
+      "relation": "兄弟",
+      "tail": "连氏",
+      "attributes": {
+        "time": "幼年至成年",
+        "description": "连称之妹",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "连氏",
+      "relation": "夫妻",
+      "tail": "齐襄公（诸儿）",
+      "attributes": {
+        "time": "入宫后至政变前",
+        "description": "为襄公妃嫔，后失宠",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "君臣",
+      "tail": "连称",
+      "attributes": {
+        "time": "即位至政变前",
+        "description": "命其戍葵邱",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "君臣",
+      "tail": "管至父",
+      "attributes": {
+        "time": "即位至政变前",
+        "description": "命其为连称副将戍葵邱",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "君臣",
+      "tail": "公子彭生",
+      "attributes": {
+        "time": "即位至鲁桓公死",
+        "description": "遣其弑鲁桓公",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "君臣",
+      "tail": "孟阳",
+      "attributes": {
+        "time": "即位至政变夜",
+        "description": "幸臣，随驾游猎",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "君臣",
+      "tail": "徒人费",
+      "attributes": {
+        "time": "即位至政变夜",
+        "description": "力士，贴身护卫",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "君臣",
+      "tail": "石之纷如",
+      "attributes": {
+        "time": "即位至政变夜",
+        "description": "力士，守卫中门",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "君臣",
+      "tail": "雍廪",
+      "attributes": {
+        "time": "即位至政变前",
+        "description": "大夫，曾与无知争道",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "君臣",
+      "tail": "高国",
+      "attributes": {
+        "time": "即位至政变前",
+        "description": "世卿大夫，政变后称病不朝",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "连称",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "即位至政变前",
+        "description": "任将军",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "管至父",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "即位至政变前",
+        "description": "任副将",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "公孙无知",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "僖公在位时",
+        "description": "幼畜宫中，礼数同世子；襄公即位后被疏黜",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "连称",
+      "relation": "辅佐",
+      "tail": "公孙无知",
+      "attributes": {
+        "time": "政变期间",
+        "description": "拥立无知即位，自任正卿",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "管至父",
+      "relation": "辅佐",
+      "tail": "公孙无知",
+      "attributes": {
+        "time": "政变期间",
+        "description": "拥立无知即位，任亚卿",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "连氏",
+      "relation": "辅佐",
+      "tail": "公孙无知",
+      "attributes": {
+        "time": "政变期间",
+        "description": "宫中内应，传递襄公行踪",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "连称",
+      "relation": "冤杀",
+      "tail": "齐襄公（诸儿）",
+      "attributes": {
+        "time": "周庄王十一年十一月初旬",
+        "description": "于姑棼离宫户后将其砍为数段",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "管至父",
+      "relation": "冤杀",
+      "tail": "齐襄公（诸儿）",
+      "attributes": {
+        "time": "周庄王十一年十一月初旬",
+        "description": "协同连称弑君",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "徒人费",
+      "relation": "冤杀",
+      "tail": "齐襄公（诸儿）",
+      "attributes": {
+        "time": "政变前夜",
+        "description": "被襄公鞭挞，含恨倒戈引叛军入宫",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "流放",
+      "tail": "公孙无知",
+      "attributes": {
+        "time": "即位后不久",
+        "description": "削夺品秩，疏黜出宫",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "连称",
+      "relation": "朋友",
+      "tail": "管至父",
+      "attributes": {
+        "time": "戍葵邱期间",
+        "description": "共同戍边，共谋政变",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "连称",
+      "relation": "敌对",
+      "tail": "齐襄公（诸儿）",
+      "attributes": {
+        "time": "及瓜不代后",
+        "description": "因失信结怨，终至弑君",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "管至父",
+      "relation": "敌对",
+      "tail": "齐襄公（诸儿）",
+      "attributes": {
+        "time": "及瓜不代后",
+        "description": "与连称同仇敌忾",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "公孙无知",
+      "relation": "敌对",
+      "tail": "齐襄公（诸儿）",
+      "attributes": {
+        "time": "被疏黜后",
+        "description": "衔恨思乱",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "雍廪",
+      "relation": "敌对",
+      "tail": "公孙无知",
+      "attributes": {
+        "time": "争道事件后",
+        "description": "曾冲突，但政变后卑顺求赦",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "高国",
+      "relation": "敌对",
+      "tail": "公孙无知",
+      "attributes": {
+        "time": "政变后",
+        "description": "称病不朝，实质抵制",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "西周初至春秋",
+        "description": "周天子分封诸侯国",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "葵邱",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "始终",
+        "description": "齐国东南边防要塞",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "姑棼",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "始终",
+        "description": "齐国境内离宫所在地",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "贝邱",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "始终",
+        "description": "齐国姑棼之野猎场",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "临淄",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "始终",
+        "description": "齐国都城",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "谷城",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "始终",
+        "description": "齐国城邑",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "出生于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "出生时",
+        "description": "齐国都城",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "居住于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "即位至出游前",
+        "description": "齐国都城宫室",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "居住于",
+      "tail": "姑棼",
+      "attributes": {
+        "time": "政变前夜",
+        "description": "离宫住宿",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "发生于",
+      "tail": "贝邱",
+      "attributes": {
+        "time": "游猎当日",
+        "description": "坠车伤足事件发生地",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公（诸儿）",
+      "relation": "发生于",
+      "tail": "姑棼",
+      "attributes": {
+        "time": "政变当夜",
+        "description": "被弑于离宫",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公被弑事件",
+      "relation": "参与",
+      "tail": "齐襄公（诸儿）",
+      "attributes": {
+        "time": "政变当夜",
+        "description": "被害者",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公被弑事件",
+      "relation": "参与",
+      "tail": "连称",
+      "attributes": {
+        "time": "政变当夜",
+        "description": "主谋及执行者",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公被弑事件",
+      "relation": "参与",
+      "tail": "管至父",
+      "attributes": {
+        "time": "政变当夜",
+        "description": "主谋及执行者",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公被弑事件",
+      "relation": "参与",
+      "tail": "公孙无知",
+      "attributes": {
+        "time": "政变前后",
+        "description": "核心拥立对象，遥控指挥",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公被弑事件",
+      "relation": "参与",
+      "tail": "连氏",
+      "attributes": {
+        "time": "政变前",
+        "description": "关键内应",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公被弑事件",
+      "relation": "参与",
+      "tail": "徒人费",
+      "attributes": {
+        "time": "政变当夜",
+        "description": "内应，引叛军入宫",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公被弑事件",
+      "relation": "参与",
+      "tail": "孟阳",
+      "attributes": {
+        "time": "政变当夜",
+        "description": "代君赴死，被误杀",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "齐襄公被弑事件",
+      "relation": "参与",
+      "tail": "石之纷如",
+      "attributes": {
+        "time": "政变当夜",
+        "description": "守卫战死",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "及瓜而代约定",
+      "relation": "导致",
+      "tail": "齐襄公被弑事件",
+      "attributes": {
+        "time": "约定届满未践",
+        "description": "直接导火索，激化戍卒怨愤",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "鲁桓公被弑事件",
+      "relation": "引发",
+      "tail": "齐襄公被弑事件",
+      "attributes": {
+        "time": "此前数年",
+        "description": "道德破产根源，彭生冤魂索命构成神学动因",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "丝文屦",
+      "relation": "属于",
+      "tail": "齐襄公（诸儿）",
+      "attributes": {
+        "time": "游猎全程",
+        "description": "其足上所著",
+        "chapter": 14
+      },
+      "chapter": 14
+    },
+    {
+      "head": "大豕",
+      "relation": "导致",
+      "tail": "齐襄公（诸儿）",
+      "attributes": {
+        "time": "贝邱游猎时",
+        "description": "惊骇致坠车伤足，埋下祸根",
+        "chapter": 14
+      },
+      "chapter": 14
+    }
+  ]
+}

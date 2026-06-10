@@ -1,0 +1,892 @@
+{
+  "chapter": 12,
+  "chapter_name": "第十二回",
+  "entities": [
+    {
+      "name": "卫宣公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "晋"
+        ],
+        "title": [
+          "卫侯",
+          "卫君"
+        ],
+        "gender": "男",
+        "description": "卫国第十五任国君，为人淫纵不检；曾为公子时私通父妾夷姜，即位后纳子妇齐姜，废嫡立爱，构陷杀子。",
+        "family": {
+          "father": "卫庄公",
+          "consort": [
+            "夷姜",
+            "宣姜"
+          ],
+          "son": [
+            "急子",
+            "寿",
+            "朔"
+          ]
+        },
+        "faction": "卫国公室核心",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "晋",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "卫宣公"
+        ],
+        "title": [
+          "卫侯"
+        ],
+        "gender": "男",
+        "description": "卫宣公本名，文本首句明载‘卫宣公名晋’。",
+        "family": {
+          "father": "卫庄公",
+          "consort": [
+            "夷姜",
+            "宣姜"
+          ],
+          "son": [
+            "急子",
+            "寿",
+            "朔"
+          ]
+        },
+        "faction": "卫国公室核心",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "夷姜",
+      "type": "人物",
+      "attributes": {
+        "title": [
+          "卫庄公之妾",
+          "宣公宠妾"
+        ],
+        "gender": "女",
+        "description": "原为卫庄公妾，与公子晋（后为卫宣公）私通生急子；宣公即位后得幸如夫人，后被宣姜夺宠，遭责备而自缢。",
+        "family": {
+          "spouse": "卫庄公（名义）",
+          "consort": "卫宣公",
+          "son": [
+            "急子"
+          ]
+        },
+        "faction": "夷姜-急子母子集团",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "急子",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "伋",
+          "卫急子"
+        ],
+        "title": [
+          "卫国太子（未正式册立，但属之于右公子职）"
+        ],
+        "gender": "男",
+        "description": "卫宣公与夷姜所生长子，十六岁聘齐僖公长女；性温柔敬慎，孝友仁厚；被父设计遣使赴齐，途中遭伏杀。",
+        "family": {
+          "father": "卫宣公",
+          "mother": "夷姜",
+          "brother": [
+            "寿",
+            "朔"
+          ],
+          "stepmother": [
+            "宣姜"
+          ]
+        },
+        "faction": "夷姜-急子母子集团",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "宣姜",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "齐姜",
+          "姜氏"
+        ],
+        "title": [
+          "卫宣公夫人",
+          "卫侯夫人"
+        ],
+        "gender": "女",
+        "description": "齐僖公长女，原聘急子，被卫宣公于新台强纳；生寿、朔二子；与朔合谋谗害急子，致夷姜自杀、急子被杀。",
+        "family": {
+          "father": "齐僖公",
+          "husband": "卫宣公",
+          "son": [
+            "寿",
+            "朔"
+          ],
+          "stepson": [
+            "急子"
+          ]
+        },
+        "faction": "宣姜-公子朔集团",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "寿",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "公子寿",
+          "卫寿"
+        ],
+        "title": [
+          "卫国公子"
+        ],
+        "gender": "男",
+        "description": "卫宣公与宣姜长子，天性孝友，深爱兄长急子；识破父朔阴谋后代兄赴死，以全孝悌忠义。",
+        "family": {
+          "father": "卫宣公",
+          "mother": "宣姜",
+          "brother": [
+            "急子",
+            "朔"
+          ],
+          "stepbrother": [
+            "急子"
+          ]
+        },
+        "faction": "宣姜-公子朔集团（表面），实为急子-寿兄弟同盟",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "朔",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "公子朔",
+          "卫惠公（后继位）"
+        ],
+        "title": [
+          "卫国公子"
+        ],
+        "gender": "男",
+        "description": "卫宣公与宣姜次子，年幼狡猾，恃宠蓄死士；挑拨宣姜谗害急子，主导设计莘野伏杀，终成卫惠公。",
+        "family": {
+          "father": "卫宣公",
+          "mother": "宣姜",
+          "brother": [
+            "寿"
+          ],
+          "stepbrother": [
+            "急子"
+          ]
+        },
+        "faction": "宣姜-公子朔集团",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "右公子职",
+      "type": "人物",
+      "attributes": {
+        "title": [
+          "右公子",
+          "卫国卿大夫"
+        ],
+        "gender": "男",
+        "description": "卫国宗室重臣，受卫宣公托付辅佐急子为嗣；文本中为急子政治监护人。",
+        "family": {
+          "affiliation": "卫国公室"
+        },
+        "faction": "夷姜-急子母子集团（政治盟友）",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "左公子泄",
+      "type": "人物",
+      "attributes": {
+        "title": [
+          "左公子",
+          "卫国卿大夫"
+        ],
+        "gender": "男",
+        "description": "卫国宗室重臣，受卫宣公密嘱扶立公子寿为君；奉命赴齐迎宣姜至新台。",
+        "family": {
+          "affiliation": "卫国公室"
+        },
+        "faction": "宣姜-公子朔集团（执行层）",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "齐僖公",
+      "type": "人物",
+      "attributes": {
+        "title": [
+          "齐侯",
+          "齐国国君"
+        ],
+        "gender": "男",
+        "description": "齐国第十三任国君，宣姜与文姜之父；与卫宣公有聘婚、会盟（伐纪）之交。",
+        "family": {
+          "daughter": [
+            "宣姜",
+            "文姜"
+          ]
+        },
+        "faction": "齐国公室",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "卫宣公",
+        "capital": "楚丘（文中未明言，但据《左传》及上下文推定；文本仅提‘新台在淇河上’，属卫地）",
+        "description": "周代诸侯国，姬姓，始封君康叔，都朝歌，春秋时迁都楚丘；本节中为卫宣公统治下的礼崩乐坏典型。",
+        "status": "诸侯国（周王室分封）",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "齐僖公",
+        "capital": "临淄",
+        "description": "姜姓诸侯国，春秋强国；齐僖公在位时国势强盛，与卫联姻、会盟。",
+        "status": "诸侯国（周王室分封）",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "淇河",
+      "type": "地点",
+      "attributes": {
+        "type": "河流",
+        "location": "卫国境内",
+        "description": "古黄河支流，流经卫国；卫宣公于此筑新台。",
+        "significance": "新台所在地，卫宣公淫乱事件地理坐标；《诗经·邶风》多涉淇水，象征卫地风土。",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "新台",
+      "type": "地点",
+      "attributes": {
+        "type": "建筑（宫台）",
+        "location": "淇河之上",
+        "description": "卫宣公为纳齐女所筑高台，朱栏华栋，重宫复室，极尽华丽；成为其乱伦丑闻的物质象征。",
+        "significance": "《诗经·邶风·新台》讽刺对象；礼制崩坏的空间具象化标志。",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "莘野",
+      "type": "地点",
+      "attributes": {
+        "type": "郊野/要道",
+        "location": "卫国通往齐国的必经之路（今山东莘县一带，属卫、齐交界）",
+        "description": "急子赴齐途中登陆处；卫宣公与公子朔设伏杀急子之地。",
+        "significance": "兄弟争死悲剧发生地；《诗经·邶风·二子乘舟》背景空间。",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "宋殇公（据史实推定，文本仅提‘遣开急子’用聘宋为名）",
+        "capital": "商丘",
+        "description": "子姓诸侯国；卫宣公假托‘聘宋’为由支开急子，为其纳媳争取时间。",
+        "status": "诸侯国（周王室分封）",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "伐纪之盟",
+      "type": "事件",
+      "attributes": {
+        "name": "齐卫伐纪",
+        "time": "卫宣公在位中期（约公元前710年前后）",
+        "location": "纪国（今山东寿光南）",
+        "participants": [
+          "齐僖公",
+          "卫宣公"
+        ],
+        "cause": "齐国欲吞并纪国，征兵于卫",
+        "process": "齐僖公约卫宣公共同出兵伐纪，卫国应征调兵",
+        "result": "为卫宣公假借‘订师期’遣急子赴齐提供政治借口",
+        "significance": "急子被害的直接导火索事件；暴露诸侯国间军事同盟的工具化利用。",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "筑台纳媳",
+      "type": "事件",
+      "attributes": {
+        "name": "卫宣公筑新台纳齐女",
+        "time": "卫宣公即位初期（急子十六岁时）",
+        "location": [
+          "新台",
+          "淇河"
+        ],
+        "participants": [
+          "卫宣公",
+          "宣姜",
+          "左公子泄",
+          "急子（间接）"
+        ],
+        "cause": "宣公贪齐女美色，难于启口纳子妇",
+        "process": "构匠筑新台→伪称聘宋支开急子→遣左公子泄赴齐迎姜氏→径送新台自纳",
+        "result": "宣姜成为卫宣公夫人；夷姜失宠；卫国纲常大坏；《新台》诗作讽",
+        "significance": "春秋礼崩乐坏标志性事件；开启卫国内乱序幕；奠定急子悲剧前提。",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "急子被弑",
+      "type": "事件",
+      "attributes": {
+        "name": "莘野伏杀急子",
+        "time": "急子诞日之后数日（文本明确‘急子诞日’为谗言起点）",
+        "location": "莘野",
+        "participants": [
+          "急子",
+          "寿",
+          "朔",
+          "宣姜",
+          "卫宣公",
+          "伏击死士"
+        ],
+        "cause": "公子朔与宣姜合谋，诬急子不轨，宣公决意除之以绝后患",
+        "process": "宣公授急子白旄使齐→朔遣死士伏莘野认旄截杀→寿代兄赴死→急子醒后追至反被误杀",
+        "result": "寿、急子双双被杀；朔继位（后为卫惠公）；卫国宗室内乱加剧",
+        "significance": "中国伦理史上最著名的‘兄弟争死’事件；催生《诗经·邶风·二子乘舟》；儒家孝悌典范与政治悲剧双重镜像。",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "白旄",
+      "type": "物品",
+      "attributes": {
+        "name": "白旄",
+        "type": "符信/仪仗",
+        "description": "白色牦牛尾装饰的使节旌旗，周代高级使臣凭证；卫宣公授急子持此赴齐，成为伏杀识别标志。",
+        "owner": "急子（名义）→ 寿（实际持用）",
+        "significance": "权力符号异化为死亡符咒；凸显政治阴谋中制度工具的残酷反转。",
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "右公子",
+      "type": "官职",
+      "attributes": {
+        "name": "右公子",
+        "rank": "上卿（宗室世袭高位）",
+        "duties": "辅佐储君、统领右军、参预国政",
+        "holder": [
+          "右公子职"
+        ],
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "name": "左公子",
+      "type": "官职",
+      "attributes": {
+        "name": "左公子",
+        "rank": "上卿（宗室世袭高位）",
+        "duties": "辅佐国君、统领左军、外交使节",
+        "holder": [
+          "左公子泄"
+        ],
+        "first_chapter": 12,
+        "chapter": 12
+      },
+      "chapter": 12
+    }
+  ],
+  "relations": [
+    {
+      "head": "卫宣公",
+      "relation": "父子",
+      "tail": "急子",
+      "attributes": {
+        "time": "急子出生时",
+        "description": "宣公为公子时与夷姜私通所生",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "卫宣公",
+      "relation": "父子",
+      "tail": "寿",
+      "attributes": {
+        "time": "宣公纳宣姜后三年内",
+        "description": "宣公与宣姜所生长子",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "卫宣公",
+      "relation": "父子",
+      "tail": "朔",
+      "attributes": {
+        "time": "宣公纳宣姜后三年内",
+        "description": "宣公与宣姜所生次子",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "夷姜",
+      "relation": "母子",
+      "tail": "急子",
+      "attributes": {
+        "time": "急子出生时",
+        "description": "夷姜为急子生母，寄养民间",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "宣姜",
+      "relation": "母子",
+      "tail": "寿",
+      "attributes": {
+        "time": "宣公纳宣姜后一年左右",
+        "description": "宣姜生寿",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "宣姜",
+      "relation": "母子",
+      "tail": "朔",
+      "attributes": {
+        "time": "宣公纳宣姜后二至三年",
+        "description": "宣姜生朔",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "急子",
+      "relation": "兄弟",
+      "tail": "寿",
+      "attributes": {
+        "time": "二人成长期",
+        "description": "同父异母，情同手足",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "急子",
+      "relation": "兄弟",
+      "tail": "朔",
+      "attributes": {
+        "time": "二人成长期",
+        "description": "同父异母，但朔憎嫌急子",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "寿",
+      "relation": "兄弟",
+      "tail": "朔",
+      "attributes": {
+        "time": "二人成长期",
+        "description": "同父同母，但贤愚迥异",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "卫宣公",
+      "relation": "夫妻",
+      "tail": "夷姜",
+      "attributes": {
+        "time": "宣公即位初期",
+        "description": "虽非正配，但‘如同夫妇’，许立急子为嗣",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "卫宣公",
+      "relation": "夫妻",
+      "tail": "宣姜",
+      "attributes": {
+        "time": "筑新台后",
+        "description": "强纳子妇，立为夫人",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "卫宣公",
+      "relation": "君臣",
+      "tail": "右公子职",
+      "attributes": {
+        "time": "即位以来",
+        "description": "属之于右公子职辅佐急子",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "卫宣公",
+      "relation": "君臣",
+      "tail": "左公子泄",
+      "attributes": {
+        "time": "即位以来",
+        "description": "遣其如齐迎姜氏；后托付扶立寿",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "右公子职",
+      "relation": "辅佐",
+      "tail": "急子",
+      "attributes": {
+        "time": "急子少年至十六岁",
+        "description": "受宣公嘱托，为急子政治监护人",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "左公子泄",
+      "relation": "辅佐",
+      "tail": "寿",
+      "attributes": {
+        "time": "寿成年后",
+        "description": "宣公私下嘱托扶立寿为君",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "卫宣公",
+      "relation": "冤杀",
+      "tail": "急子",
+      "attributes": {
+        "time": "莘野事件",
+        "description": "假手死士，构陷杀害嫡长子",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "卫宣公",
+      "relation": "冤杀",
+      "tail": "夷姜",
+      "attributes": {
+        "time": "谗言后",
+        "description": "遣内侍责备致其投缳",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "宣姜",
+      "relation": "同盟",
+      "tail": "朔",
+      "attributes": {
+        "time": "寿、朔幼年期起",
+        "description": "母子合谋谗害急子，共谋夺嫡",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "朔",
+      "relation": "敌对",
+      "tail": "急子",
+      "attributes": {
+        "time": "急子成年后",
+        "description": "视急子为继位最大障碍，屡加陷害",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "朔",
+      "relation": "敌对",
+      "tail": "寿",
+      "attributes": {
+        "time": "兄弟成长期",
+        "description": "虽同母，但朔视寿为‘赘疣’，心怀忌惮",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "急子",
+      "relation": "朋友",
+      "tail": "寿",
+      "attributes": {
+        "time": "二人成长期",
+        "description": "‘如同胞一般相爱’，寿每于父母前周旋其兄",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "卫国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "西周初封以来",
+        "description": "姬姓诸侯国，周武王弟康叔封地",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "新台",
+      "relation": "发生于",
+      "tail": "淇河",
+      "attributes": {
+        "time": "宣公即位初",
+        "description": "筑于淇河之上",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "筑台纳媳",
+      "relation": "发生于",
+      "tail": "新台",
+      "attributes": {
+        "time": "急子十六岁时",
+        "description": "宣公纳宣姜于此",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "急子被弑",
+      "relation": "发生于",
+      "tail": "莘野",
+      "attributes": {
+        "time": "急子诞日后数日",
+        "description": "伏击与兄弟争死之地",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "急子",
+      "relation": "出生于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "宣公为公子时",
+        "description": "生于卫国，寄养民间",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "寿",
+      "relation": "出生于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "宣公纳宣姜后",
+        "description": "生于卫国宫廷",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "朔",
+      "relation": "出生于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "宣公纳宣姜后",
+        "description": "生于卫国宫廷",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "宣姜",
+      "relation": "出生于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "齐僖公在位前期",
+        "description": "齐僖公长女",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "急子被弑",
+      "relation": "导致",
+      "tail": "寿被杀",
+      "attributes": {
+        "time": "同一日",
+        "description": "寿代兄赴死，先被伏兵所杀",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "急子被弑",
+      "relation": "导致",
+      "tail": "急子被杀",
+      "attributes": {
+        "time": "寿死后当夜",
+        "description": "急子追至反被误杀",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "筑台纳媳",
+      "relation": "引发",
+      "tail": "夷姜失宠",
+      "attributes": {
+        "time": "纳宣姜后",
+        "description": "宣公‘将夷姜又撇一边’",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "筑台纳媳",
+      "relation": "引发",
+      "tail": "急子被弑",
+      "attributes": {
+        "time": "数年后",
+        "description": "埋下母子夺嫡、兄弟相残祸根",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "伐纪之盟",
+      "relation": "引发",
+      "tail": "急子被弑",
+      "attributes": {
+        "time": "盟约下达后",
+        "description": "提供‘往订师期’合法外衣，使遣急子赴齐名正言顺",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "急子",
+      "relation": "参与",
+      "tail": "筑台纳媳",
+      "attributes": {
+        "time": "事件全程",
+        "description": "作为被剥夺婚权的当事人，其存在构成事件张力核心",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "寿",
+      "relation": "参与",
+      "tail": "急子被弑",
+      "attributes": {
+        "time": "事件当日",
+        "description": "主动代兄赴死，是事件关键行动者",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "朔",
+      "relation": "参与",
+      "tail": "急子被弑",
+      "attributes": {
+        "time": "事件策划与执行期",
+        "description": "主谋设计、调度死士、煽动母亲",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "宣姜",
+      "relation": "参与",
+      "tail": "急子被弑",
+      "attributes": {
+        "time": "事件策划期",
+        "description": "听信谗言，向宣公进谗，促成杀机",
+        "chapter": 12
+      },
+      "chapter": 12
+    },
+    {
+      "head": "白旄",
+      "relation": "参与",
+      "tail": "急子被弑",
+      "attributes": {
+        "time": "事件执行期",
+        "description": "作为识别符，直接导致寿、急子被误杀",
+        "chapter": 12
+      },
+      "chapter": 12
+    }
+  ]
+}

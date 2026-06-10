@@ -1,0 +1,1262 @@
+{
+  "chapter": 23,
+  "chapter_name": "第二十三回",
+  "entities": [
+    {
+      "name": "蔡穆公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "蔡侯"
+        ],
+        "title": "蔡国君主",
+        "gender": "male",
+        "description": "蔡国国君，曾纳齐桓公夫人蔡姬，后因蔡姬被遣返而心怀不满；识得竖貂旧恩，惧齐兵而弃国奔楚。",
+        "family": {},
+        "faction": "蔡国",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "竖貂",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "齐国宦官/近侍",
+        "gender": "male",
+        "description": "齐宫宦者，曾侍奉蔡姬，受其恩惠；后随齐桓公伐蔡，收蔡侯金帛而泄军机，自诩有功。",
+        "family": {},
+        "faction": "齐国（桓公近臣派系）",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "齐桓公小白",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "齐侯",
+          "小白"
+        ],
+        "title": "齐国君主、诸侯霸主",
+        "gender": "male",
+        "description": "春秋五霸之首，率八国联军伐蔡侵楚，主导召陵之盟前军事外交行动。",
+        "family": {},
+        "faction": "齐国（霸主阵营）",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "管仲",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "夷吾"
+        ],
+        "title": "齐国相国",
+        "gender": "male",
+        "description": "齐桓公首席谋臣，主持伐楚大计，以周礼大义责问屈完，主张‘以讨出、以服归’战略。",
+        "family": {},
+        "faction": "齐国（管仲执政集团）",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "屈完",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "楚国大夫、行人",
+        "gender": "male",
+        "description": "楚国公族，两次奉楚成王命出使齐军，以辞令周旋，承认包茅缺贡之过，拒担昭王之责，主张战盟自裁。",
+        "family": {},
+        "faction": "楚国（成王朝廷）",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "楚成王",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "成王"
+        ],
+        "title": "楚国君主",
+        "gender": "male",
+        "description": "闻竖貂泄密后警觉备战，拜斗子文为将，授权屈完相机决断战或盟。",
+        "family": {},
+        "faction": "楚国",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "斗子文",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "斗谷於菟"
+        ],
+        "title": "楚国大将",
+        "gender": "male",
+        "description": "楚成王所拜大将，整军屯于汉南，拟待诸侯渡汉即行邀击；建议再遣屈完探齐军虚实。",
+        "family": {},
+        "faction": "楚国（军事派系）",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "许穆公新臣",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "许穆公"
+        ],
+        "title": "许国君主",
+        "gender": "male",
+        "description": "抱病率师赴蔡助齐，力疾先至，受齐桓公嘉奖序于曹伯之上；当夜卒于蔡地。",
+        "family": {},
+        "faction": "许国",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "宋桓公御说",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "宋桓公"
+        ],
+        "title": "宋国君主",
+        "gender": "male",
+        "description": "七路诸侯之一，率宋军参与伐蔡侵楚之役。",
+        "family": {},
+        "faction": "宋国",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "鲁僖公申",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "鲁僖公"
+        ],
+        "title": "鲁国君主",
+        "gender": "male",
+        "description": "七路诸侯之一，率鲁军参战。",
+        "family": {},
+        "faction": "鲁国",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "陈宣公杵臼",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "陈宣公"
+        ],
+        "title": "陈国君主",
+        "gender": "male",
+        "description": "七路诸侯之一，率陈军参战。",
+        "family": {},
+        "faction": "陈国",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "卫文公毁",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "卫文公"
+        ],
+        "title": "卫国君主",
+        "gender": "male",
+        "description": "七路诸侯之一，率卫军参战。",
+        "family": {},
+        "faction": "卫国",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "郑文公捷",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "郑文公"
+        ],
+        "title": "郑国君主",
+        "gender": "male",
+        "description": "七路诸侯之一，率郑军参战；此前楚曾遣斗章伐郑，后被楚成王撤回。",
+        "family": {},
+        "faction": "郑国",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "曹昭公班",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "曹昭公"
+        ],
+        "title": "曹国君主",
+        "gender": "male",
+        "description": "七路诸侯之一，率曹军参战；许穆公因先至而序于其上。",
+        "family": {},
+        "faction": "曹国",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "蔡姬",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "齐桓公夫人（原蔡女）",
+        "gender": "female",
+        "description": "蔡穆公之妹（依史实推定，原文未明述亲属，但‘蔡姬’称谓及‘蔡人’语境支持此身份；本体库中暂不建family关系，因原文未言‘妹’，仅存于description说明）",
+        "family": {},
+        "faction": "蔡国（出嫁前）",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "斗章",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "楚国将领",
+        "gender": "male",
+        "description": "受楚成王命伐郑，后被成王撤回以应齐楚危机。",
+        "family": {},
+        "faction": "楚国（军事将领）",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "蔡国",
+      "type": "国家",
+      "attributes": {
+        "name": "蔡",
+        "ruler": "蔡穆公",
+        "capital": "上蔡",
+        "description": "周代诸侯国，姬姓，地处中原南部，夹于齐楚之间，国力较弱，倚楚而轻备，终致失国奔楚。",
+        "status": "存续中（但已失都，君主流亡）",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "name": "齐",
+        "ruler": "齐桓公小白",
+        "capital": "临淄",
+        "description": "春秋首霸之国，姜姓，以管仲为相，纠合诸侯，尊王攘夷，主导伐蔡侵楚军事行动。",
+        "status": "强盛（霸主国）",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "楚国",
+      "type": "国家",
+      "attributes": {
+        "name": "楚",
+        "ruler": "楚成王",
+        "capital": "郢",
+        "description": "南方大国，芈姓，疆域辽阔，自认‘风马牛不相及’，然遭齐以包茅、昭王事诘问，紧急备战。",
+        "status": "强盛（对抗霸权）",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "name": "宋",
+        "ruler": "宋桓公御说",
+        "capital": "商丘",
+        "description": "七路诸侯之一，参与齐桓公领导的联军行动。",
+        "status": "附庸于齐霸体系",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "name": "鲁",
+        "ruler": "鲁僖公申",
+        "capital": "曲阜",
+        "description": "七路诸侯之一，周礼重镇，参与伐蔡侵楚。",
+        "status": "附庸于齐霸体系",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "陈国",
+      "type": "国家",
+      "attributes": {
+        "name": "陈",
+        "ruler": "陈宣公杵臼",
+        "capital": "宛丘",
+        "description": "七路诸侯之一。",
+        "status": "附庸于齐霸体系",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "name": "卫",
+        "ruler": "卫文公毁",
+        "capital": "楚丘",
+        "description": "七路诸侯之一。",
+        "status": "附庸于齐霸体系",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "郑国",
+      "type": "国家",
+      "attributes": {
+        "name": "郑",
+        "ruler": "郑文公捷",
+        "capital": "新郑",
+        "description": "七路诸侯之一；此前遭楚将斗章伐，后楚撤兵以应齐压。",
+        "status": "摇摆于齐楚之间",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "曹国",
+      "type": "国家",
+      "attributes": {
+        "name": "曹",
+        "ruler": "曹昭公班",
+        "capital": "陶丘",
+        "description": "七路诸侯之一。",
+        "status": "附庸于齐霸体系",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "许国",
+      "type": "国家",
+      "attributes": {
+        "name": "许",
+        "ruler": "许穆公新臣",
+        "capital": "许",
+        "description": "七路诸侯之一，许穆公病卒于蔡地，齐为之发丧。",
+        "status": "弱小附庸",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "上蔡",
+      "type": "地点",
+      "attributes": {
+        "name": "上蔡",
+        "type": "都城",
+        "location": "蔡国境内",
+        "description": "蔡国都城，齐联军首攻目标，蔡侯弃城奔楚之地。",
+        "significance": "伐蔡战役核心地理节点，标志齐霸军事威慑起点",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "蔡城",
+      "type": "地点",
+      "attributes": {
+        "name": "蔡城",
+        "type": "城邑",
+        "location": "蔡国",
+        "description": "泛指蔡国都城或主要城池，竖貂耀武扬威、攻城、蔡侯夜奔之所。",
+        "significance": "蔡国政治中心，失守象征主权崩溃",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "陉山",
+      "type": "地点",
+      "attributes": {
+        "name": "陉山",
+        "type": "山地",
+        "location": "楚国北部边境",
+        "description": "齐联军深入楚境后屯驻之地，距汉水不远。",
+        "significance": "齐军战略前沿，管仲‘遥张其势’的关键布防点",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "汉水",
+      "type": "地点",
+      "attributes": {
+        "name": "汉水",
+        "type": "河流",
+        "location": "楚国北部",
+        "description": "楚国重要地理屏障，楚将斗子文屯兵汉南以待诸侯渡河。",
+        "significance": "楚国防御核心界线，军事对峙焦点",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "楚界",
+      "type": "地点",
+      "attributes": {
+        "name": "楚界",
+        "type": "边境",
+        "location": "楚国北部",
+        "description": "齐联军南进所达之楚国边界，屈完在此迎候齐师。",
+        "significance": "外交接触第一线，齐楚博弈空间起点",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "齐楚召陵之盟前哨交涉",
+      "type": "事件",
+      "attributes": {
+        "name": "齐楚召陵之盟前哨交涉",
+        "time": "春秋中期（前656年春，伐蔡之后、召陵会盟之前）",
+        "location": [
+          "楚界",
+          "陉山"
+        ],
+        "participants": [
+          "齐桓公小白",
+          "管仲",
+          "屈完",
+          "楚成王",
+          "斗子文"
+        ],
+        "cause": "齐以蔡侯纵容蔡姬、且楚缺贡包茅、昭王南征不返为由，兴兵伐蔡后直逼楚境。",
+        "process": "屈完两度使齐：首次质问齐军越境，管仲以周礼责楚；二次奉命探虚实，管仲屯兵陉山施压，楚方待其复命以决战和。",
+        "result": "楚承认包茅缺贡之过，拒绝承担昭王责任；双方未交战，进入战略相持，为后续召陵之盟铺垫。",
+        "significance": "中国历史上首次以‘礼义’为武器的跨国外交博弈典范，确立‘不战而屈人之兵’的霸权实践范式",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "蔡侯奔楚",
+      "type": "事件",
+      "attributes": {
+        "name": "蔡侯奔楚",
+        "time": "当夜（齐兵至蔡城当日深夜）",
+        "location": [
+          "蔡城",
+          "上蔡",
+          "楚国"
+        ],
+        "participants": [
+          "蔡穆公",
+          "蔡国宫眷",
+          "百姓"
+        ],
+        "cause": "竖貂收受金帛后泄露齐楚联军全盘计划，称‘将蔡城蹂为平地’。",
+        "process": "蔡侯闻讯惊惧，当夜携宫眷开门出逃，百姓溃散。",
+        "result": "蔡国实际丧失统治，君主流亡楚国，成为楚附庸。",
+        "significance": "小国在霸权夹缝中生存失败的典型案例，凸显情报战与心理战在春秋政治中的关键作用",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "许穆公病卒蔡地",
+      "type": "事件",
+      "attributes": {
+        "name": "许穆公病卒蔡地",
+        "time": "是夜（齐侯留蔡三日发丧之‘是夜’）",
+        "location": [
+          "上蔡"
+        ],
+        "participants": [
+          "许穆公新臣",
+          "齐桓公小白"
+        ],
+        "cause": "许穆公抱病力疾率师赴蔡，长途劳顿，病情加剧。",
+        "process": "许穆公先至蔡地，受齐桓公嘉奖；当夜病逝，齐桓公为之停驻三日发丧，命许国以侯礼葬之。",
+        "result": "许国君主死于盟军前线，强化齐霸道义号召力。",
+        "significance": "彰显齐桓公‘尊贤敬老’的霸主形象，亦暴露小国君主维系同盟的政治代价",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "type": "事件",
+      "attributes": {
+        "name": "齐桓公纠合七路诸侯伐蔡侵楚",
+        "time": "数日后（蔡侯奔楚后）",
+        "location": [
+          "上蔡",
+          "楚界",
+          "陉山"
+        ],
+        "participants": [
+          "齐桓公小白",
+          "宋桓公御说",
+          "鲁僖公申",
+          "陈宣公杵臼",
+          "卫文公毁",
+          "郑文公捷",
+          "曹昭公班",
+          "许穆公新臣",
+          "管仲",
+          "竖貂"
+        ],
+        "cause": "惩戒蔡国、问罪楚国（包茅、昭王二事）",
+        "process": "齐桓公率八国（含齐自身）联军至上蔡，七路诸侯陆续汇合；许穆公先至病卒；联军南进至楚界，屈完交涉；屯兵陉山施压。",
+        "result": "蔡亡、楚备战、许卒、齐军未渡汉而达成战略威慑。",
+        "significance": "春秋最大规模多国联合军事行动之一，奠定召陵之盟基础",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "行人",
+      "type": "官职",
+      "attributes": {
+        "name": "行人",
+        "rank": "中高级外交官",
+        "duties": "掌诸侯邦交、聘问、辞令，代表国君出使他国进行外交谈判。",
+        "holder": [
+          "屈完"
+        ],
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "大将",
+      "type": "官职",
+      "attributes": {
+        "name": "大将",
+        "rank": "最高军事统帅",
+        "duties": "统领全国或方面军，临阵指挥，制定防御/进攻战略。",
+        "holder": [
+          "斗子文"
+        ],
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "相国",
+      "type": "官职",
+      "attributes": {
+        "name": "相国",
+        "rank": "最高文官（百官之首）",
+        "duties": "辅佐国君总揽政务、制定国策、主持外交与军事统筹。",
+        "holder": [
+          "管仲"
+        ],
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "宦官/近侍",
+      "type": "官职",
+      "attributes": {
+        "name": "宦官",
+        "rank": "内廷侍从（无固定品级，依君主宠信而权重）",
+        "duties": "侍奉君主起居、传达旨意、参与机密，常充任特使或监军。",
+        "holder": [
+          "竖貂"
+        ],
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "金帛一车",
+      "type": "物品",
+      "attributes": {
+        "name": "金帛一车",
+        "type": "财物",
+        "description": "蔡侯为求缓兵，夜间密送竖貂的黄金与丝织品，数量为一车。",
+        "owner": "蔡穆公",
+        "significance": "春秋时期‘赂使’外交手段的实物体现，成为齐楚战略博弈的关键信息触发器",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "包茅",
+      "type": "物品",
+      "attributes": {
+        "name": "包茅",
+        "type": "祭祀用品（菁茅）",
+        "description": "楚国特产，用以缩酒（滤酒），为周王室祭祀必需贡品。",
+        "owner": "楚国（应贡未贡）",
+        "significance": "齐国讨伐楚国的合法性依据之一，象征‘尊王’政治旗号与经济控制权",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "name": "胶舟",
+      "type": "物品",
+      "attributes": {
+        "name": "胶舟",
+        "type": "船舶",
+        "description": "周昭王南征渡汉水所乘之船，因胶合处解体而沉没，导致昭王溺亡。",
+        "owner": "周王室（昭王所乘）",
+        "significance": "楚国推卸昭王之责的历史物证，成为外交辞令中‘问诸水滨’的经典典故来源",
+        "first_chapter": 23,
+        "chapter": 23
+      },
+      "chapter": 23
+    }
+  ],
+  "relations": [
+    {
+      "head": "蔡穆公",
+      "relation": "任职于",
+      "tail": "蔡国",
+      "attributes": {
+        "time": "在位期间",
+        "description": "担任蔡国君主",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "齐桓公小白",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "在位期间",
+        "description": "担任齐国君主",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "楚成王",
+      "relation": "任职于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "在位期间",
+        "description": "担任楚国君主",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "屈完",
+      "relation": "任职于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "楚成王时期",
+        "description": "任楚国大夫、行人",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "管仲",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "齐桓公时期",
+        "description": "任齐国相国",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "斗子文",
+      "relation": "任职于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "楚成王时期",
+        "description": "任楚国大将",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "竖貂",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "齐桓公时期",
+        "description": "任齐宫宦官/近侍",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "许穆公新臣",
+      "relation": "任职于",
+      "tail": "许国",
+      "attributes": {
+        "time": "在位期间",
+        "description": "担任许国君主",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "宋桓公御说",
+      "relation": "任职于",
+      "tail": "宋国",
+      "attributes": {
+        "time": "在位期间",
+        "description": "担任宋国君主",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "鲁僖公申",
+      "relation": "任职于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "在位期间",
+        "description": "担任鲁国君主",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "陈宣公杵臼",
+      "relation": "任职于",
+      "tail": "陈国",
+      "attributes": {
+        "time": "在位期间",
+        "description": "担任陈国君主",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "卫文公毁",
+      "relation": "任职于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "在位期间",
+        "description": "担任卫国君主",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "郑文公捷",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "在位期间",
+        "description": "担任郑国君主",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "曹昭公班",
+      "relation": "任职于",
+      "tail": "曹国",
+      "attributes": {
+        "time": "在位期间",
+        "description": "担任曹国君主",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "蔡国",
+      "relation": "属于",
+      "tail": "周代诸侯国体系",
+      "attributes": {
+        "time": "西周初封至春秋末",
+        "description": "姬姓封国",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "齐国",
+      "relation": "属于",
+      "tail": "周代诸侯国体系",
+      "attributes": {
+        "time": "西周初封至战国",
+        "description": "姜姓封国",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "楚国",
+      "relation": "属于",
+      "tail": "周代诸侯国体系",
+      "attributes": {
+        "time": "西周初封至战国",
+        "description": "芈姓封国，初称子爵，后自立为王",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "上蔡",
+      "relation": "属于",
+      "tail": "蔡国",
+      "attributes": {
+        "time": "蔡国存续期",
+        "description": "蔡国都城",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "陉山",
+      "relation": "属于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "春秋时期",
+        "description": "楚国北部边境山地",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "汉水",
+      "relation": "属于",
+      "tail": "楚国地理范畴",
+      "attributes": {
+        "time": "春秋时期",
+        "description": "楚国核心水系屏障",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "蔡城",
+      "relation": "属于",
+      "tail": "蔡国",
+      "attributes": {
+        "time": "蔡国存续期",
+        "description": "蔡国核心城邑",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "蔡穆公",
+      "relation": "发生于",
+      "tail": "蔡城",
+      "attributes": {
+        "time": "当夜",
+        "description": "弃城奔楚事件发生地",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "relation": "发生于",
+      "tail": "上蔡",
+      "attributes": {
+        "time": "数日后",
+        "description": "联军集结地",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "relation": "发生于",
+      "tail": "楚界",
+      "attributes": {
+        "time": "随后",
+        "description": "屈完首次迎候地",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "relation": "发生于",
+      "tail": "陉山",
+      "attributes": {
+        "time": "后续",
+        "description": "联军屯驻施压地",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "许穆公病卒蔡地",
+      "relation": "发生于",
+      "tail": "上蔡",
+      "attributes": {
+        "time": "是夜",
+        "description": "病逝地点",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "齐桓公小白",
+      "relation": "参与",
+      "tail": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "attributes": {
+        "time": "全程",
+        "description": "联军统帅",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "管仲",
+      "relation": "参与",
+      "tail": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "attributes": {
+        "time": "全程",
+        "description": "战略策划与外交主导",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "屈完",
+      "relation": "参与",
+      "tail": "齐楚召陵之盟前哨交涉",
+      "attributes": {
+        "time": "两次出使",
+        "description": "楚方首席外交代表",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "楚成王",
+      "relation": "参与",
+      "tail": "齐楚召陵之盟前哨交涉",
+      "attributes": {
+        "time": "决策层",
+        "description": "授权屈完、斗子文应对",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "斗子文",
+      "relation": "参与",
+      "tail": "齐楚召陵之盟前哨交涉",
+      "attributes": {
+        "time": "前期部署",
+        "description": "提出再遣屈完建议",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "竖貂",
+      "relation": "参与",
+      "tail": "蔡侯奔楚",
+      "attributes": {
+        "time": "事前",
+        "description": "收受金帛并泄密，直接诱因",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "蔡穆公",
+      "relation": "参与",
+      "tail": "蔡侯奔楚",
+      "attributes": {
+        "time": "当夜",
+        "description": "事件主体",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "许穆公新臣",
+      "relation": "参与",
+      "tail": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "attributes": {
+        "time": "初期",
+        "description": "率师先至，病卒",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "宋桓公御说",
+      "relation": "参与",
+      "tail": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "attributes": {
+        "time": "数日后",
+        "description": "七路诸侯之一",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "鲁僖公申",
+      "relation": "参与",
+      "tail": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "attributes": {
+        "time": "数日后",
+        "description": "七路诸侯之一",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "陈宣公杵臼",
+      "relation": "参与",
+      "tail": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "attributes": {
+        "time": "数日后",
+        "description": "七路诸侯之一",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "卫文公毁",
+      "relation": "参与",
+      "tail": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "attributes": {
+        "time": "数日后",
+        "description": "七路诸侯之一",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "郑文公捷",
+      "relation": "参与",
+      "tail": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "attributes": {
+        "time": "数日后",
+        "description": "七路诸侯之一",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "曹昭公班",
+      "relation": "参与",
+      "tail": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "attributes": {
+        "time": "数日后",
+        "description": "七路诸侯之一",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "竖貂",
+      "relation": "辅佐",
+      "tail": "齐桓公小白",
+      "attributes": {
+        "time": "伐蔡期间",
+        "description": "作为近侍随军，执行攻城、报捷等事务",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "管仲",
+      "relation": "辅佐",
+      "tail": "齐桓公小白",
+      "attributes": {
+        "time": "全程",
+        "description": "首席谋臣，战略与外交总设计师",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "斗子文",
+      "relation": "辅佐",
+      "tail": "楚成王",
+      "attributes": {
+        "time": "楚国备战期",
+        "description": "军事总指挥",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "屈完",
+      "relation": "辅佐",
+      "tail": "楚成王",
+      "attributes": {
+        "time": "外交阶段",
+        "description": "全权外交代表",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "蔡穆公",
+      "relation": "冤杀",
+      "tail": "无",
+      "attributes": {
+        "time": "",
+        "description": "原文未记载冤杀事件",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "蔡穆公",
+      "relation": "流放",
+      "tail": "无",
+      "attributes": {
+        "time": "",
+        "description": "蔡穆公为避祸主动奔楚，非被流放",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "竖貂",
+      "relation": "收受",
+      "tail": "金帛一车",
+      "attributes": {
+        "time": "夜深",
+        "description": "蔡侯密送，竖貂私受",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "竖貂",
+      "relation": "导致",
+      "tail": "蔡侯奔楚",
+      "attributes": {
+        "time": "收受后立即",
+        "description": "泄漏军机，致蔡侯惊惧出奔",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "relation": "引发",
+      "tail": "齐楚召陵之盟前哨交涉",
+      "attributes": {
+        "time": "联军抵楚界后",
+        "description": "军事压力直接触发楚方外交回应",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "齐桓公纠合七路诸侯伐蔡侵楚",
+      "relation": "引发",
+      "tail": "许穆公病卒蔡地",
+      "attributes": {
+        "time": "许穆公力疾赴盟所致",
+        "description": "高强度政治军事动员的个体代价",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "管仲",
+      "relation": "导致",
+      "tail": "齐军屯驻陉山",
+      "attributes": {
+        "time": "联军抵汉水前",
+        "description": "提出‘遥张其势’战略并获桓公采纳",
+        "chapter": 23
+      },
+      "chapter": 23
+    },
+    {
+      "head": "楚成王",
+      "relation": "导致",
+      "tail": "斗子文整军汉南",
+      "attributes": {
+        "time": "闻竖貂泄密后",
+        "description": "下令简阅兵车、撤回斗章、拜斗子文为将",
+        "chapter": 23
+      },
+      "chapter": 23
+    }
+  ]
+}

@@ -1,0 +1,1208 @@
+{
+  "chapter": 15,
+  "chapter_name": "第十五回",
+  "entities": [
+    {
+      "name": "鲍叔牙",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "鲍叔"
+        ],
+        "title": "齐国相国、大司马（统军主将）",
+        "gender": "男",
+        "description": "齐桓公股肱之臣，深谋远虑，力主伐鲁、索子纠，识才重贤（力保管仲不死），乾时之战总指挥。",
+        "family": {
+          "父": "不详",
+          "子": "不详",
+          "兄弟": "不详",
+          "配偶": "不详"
+        },
+        "faction": "齐桓公派",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "齐桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "小白"
+        ],
+        "title": "齐国君主",
+        "gender": "男",
+        "description": "齐僖公之子，齐襄公之弟，公子纠之兄。于齐国内乱中抢先入齐即位，乾时之战获胜后确立霸业根基。",
+        "family": {
+          "father": "齐僖公",
+          "brother": [
+            "公子纠",
+            "公子无知"
+          ],
+          "rival": [
+            "公子纠"
+          ]
+        },
+        "faction": "齐桓公派",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "鲁庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬同"
+        ],
+        "title": "鲁国君主",
+        "gender": "男",
+        "description": "鲁桓公之子，支持公子纠争夺齐国君位，率鲁军介入齐国内政，乾时惨败，丧失汶阳之田。",
+        "family": {
+          "father": "鲁桓公",
+          "brother": [
+            "庆父",
+            "叔牙",
+            "季友"
+          ]
+        },
+        "faction": "鲁国公室",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "管夷吾",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "管仲"
+        ],
+        "title": "公子纠之傅（师傅）、军事谋士",
+        "gender": "男",
+        "description": "辅佐公子纠，主张速攻齐都，乾时战败后力主撤军，后被齐强索，因鲍叔牙力保得免死，终成齐相。",
+        "family": {
+          "father": "管庄",
+          "teacher": "不详"
+        },
+        "faction": "公子纠派",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "召忽",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "公子纠之傅（师傅）、护卫将领",
+        "gender": "男",
+        "description": "与管夷吾共辅公子纠，守后营，护送公子纠突围，后殉主自尽（据全书后续）。",
+        "family": {
+          "father": "不详"
+        },
+        "faction": "公子纠派",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "公子纠",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "齐国公子（庶长子）",
+        "gender": "男",
+        "description": "齐僖公之子，齐桓公（小白）之兄，流亡鲁国，鲁庄公欲助其夺位，乾时战败后被鲁国迫令自杀。",
+        "family": {
+          "father": "齐僖公",
+          "brother": [
+            "齐桓公",
+            "公子无知"
+          ],
+          "rival": [
+            "齐桓公"
+          ]
+        },
+        "faction": "公子纠派",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "仲孙湫",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "鲁国大夫、使节；齐军左军副将",
+        "gender": "男",
+        "description": "先奉齐桓公命出使鲁国宣告小白即位；后任齐左军副将参战乾时，献俘戎辂。",
+        "family": {
+          "father": "不详"
+        },
+        "faction": "齐桓公派",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "王子成父",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "齐国右军主将",
+        "gender": "男",
+        "description": "齐国世族将领，乾时之战率右军伏击鲁军后路，与曹沫交战。",
+        "family": {
+          "father": "齐僖公（推测为宗室）"
+        },
+        "faction": "齐桓公派",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "宁越",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "齐国右军副将；乾时伏兵主将",
+        "gender": "男",
+        "description": "奉鲍叔牙命率部埋伏乾时，擒获鲁将梁子，误认黄旗为鲁侯而围攻。",
+        "family": {
+          "father": "不详"
+        },
+        "faction": "齐桓公派",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "东郭牙",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "齐国左军主将",
+        "gender": "男",
+        "description": "提出乾时驻兵设伏之策，率左军抄鲁军后路，与曹沫死战。",
+        "family": {
+          "father": "不详"
+        },
+        "faction": "齐桓公派",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "雍廪",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "齐国先锋将军",
+        "gender": "男",
+        "description": "乾时之战先锋，佯败诱敌，引鲁军深入包围圈。",
+        "family": {
+          "father": "不详"
+        },
+        "faction": "齐桓公派",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "曹沫",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "曹刿（此处非同一人，据《东周列国志》设定为不同角色；本段曹沫为鲁将）"
+        ],
+        "title": "鲁国大将",
+        "gender": "男",
+        "description": "鲁庄公麾下猛将，追击雍廪陷入重围，身中两箭死战脱身；后断后拒王子成父、东郭牙，左臂再中一刀仍杀敌无数，护主突围。",
+        "family": {
+          "father": "不详"
+        },
+        "faction": "鲁国公室",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "秦子",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "鲁国将领",
+        "gender": "男",
+        "description": "鲁庄公车右（戎车护卫），持鲁侯黄旗诱敌，后接战王子成父，战死于阵。",
+        "family": {
+          "father": "不详"
+        },
+        "faction": "鲁国公室",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "梁子",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "鲁国将领",
+        "gender": "男",
+        "description": "鲁将，取秦子所弃黄旗立于己车以惑齐军，被宁越擒获，斩于军前。",
+        "family": {
+          "father": "不详"
+        },
+        "faction": "鲁国公室",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "施伯",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "鲁国大夫",
+        "gender": "男",
+        "description": "鲁庄公重要谋臣，齐索子纠文书至后被紧急召见商议对策。",
+        "family": {
+          "father": "不详"
+        },
+        "faction": "鲁国公室",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "隰朋",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "齐国大夫、使节",
+        "gender": "男",
+        "description": "鲍叔牙心腹，奉命赴鲁递交索子纠文书，受托暗保管仲性命。",
+        "family": {
+          "father": "不详"
+        },
+        "faction": "齐桓公派",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "name": "齐",
+        "ruler": "齐桓公（小白）",
+        "capital": "临淄",
+        "description": "西周初封姜姓诸侯国，春秋强国，乾时之战胜利方，借胜势逼鲁交出公子纠。",
+        "status": "霸主崛起中",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "name": "鲁",
+        "ruler": "鲁庄公",
+        "capital": "曲阜",
+        "description": "周公旦封国，姬姓，礼乐之邦，乾时战败后丧失汶阳之田，被迫屈服于齐。",
+        "status": "战败国",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "乾时",
+      "type": "地点",
+      "attributes": {
+        "name": "乾时",
+        "type": "古战场/地名",
+        "location": "齐国境内，近临淄西南",
+        "description": "水草丰美，宜驻兵设伏。齐、鲁乾时之战主战场。",
+        "significance": "齐桓公霸业奠基之战发生地；标志齐国平定内乱、威慑邻国的转折点",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "汶水",
+      "type": "地点",
+      "attributes": {
+        "name": "汶水",
+        "type": "河流",
+        "location": "鲁国北部边界",
+        "description": "鲁国北境重要河流，乾时战后齐军追击至此。",
+        "significance": "齐鲁疆界标志；齐军侵夺‘汶阳之田’之地理基准",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "汶阳之田",
+      "type": "地点",
+      "attributes": {
+        "name": "汶阳之田",
+        "type": "地域/封地",
+        "location": "汶水以北，原属鲁国",
+        "description": "肥沃农耕区，战略缓冲地带。",
+        "significance": "乾时战后被齐国武力侵占，成为齐国控制鲁国的支点",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "临淄",
+      "type": "地点",
+      "attributes": {
+        "name": "临淄",
+        "type": "都城",
+        "location": "齐国核心",
+        "description": "齐国都城，政治军事中心。",
+        "significance": "齐桓公即位地、朝会地、乾时凯旋目的地",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "曲阜",
+      "type": "地点",
+      "attributes": {
+        "name": "曲阜",
+        "type": "都城",
+        "location": "鲁国核心",
+        "description": "鲁国都城，周礼保存最完整之城。",
+        "significance": "鲁庄公决策中心；公子纠流亡寄居地",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "乾时之战",
+      "type": "事件",
+      "attributes": {
+        "name": "乾时之战",
+        "time": "前685年",
+        "location": "乾时",
+        "participants": [
+          "齐桓公",
+          "鲍叔牙",
+          "鲁庄公",
+          "管夷吾",
+          "曹沫",
+          "王子成父",
+          "宁越",
+          "东郭牙",
+          "雍廪",
+          "仲孙湫",
+          "秦子",
+          "梁子"
+        ],
+        "cause": "齐国内乱后，公子纠（在鲁）与公子小白（在莒）争位；鲁庄公欲助公子纠夺齐君位。",
+        "process": "齐军设伏乾时，雍廪诱敌，三面合围；鲁军分前后营，秦子持旗诱敌，梁子伪立旗，鲁侯易服遁逃；齐军斩梁子、俘戎辂。",
+        "result": "鲁军十损其七，秦子战死，曹沫重伤，鲁庄公狼狈逃回；齐国大胜，威震诸侯。",
+        "significance": "齐桓公确立君位合法性之关键战役；开启齐国称霸序幕；暴露鲁国军政短板",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "齐索子纠",
+      "type": "事件",
+      "attributes": {
+        "name": "齐索子纠",
+        "time": "前685年（乾时战后数日）",
+        "location": [
+          "汶阳",
+          "鲁国都城曲阜"
+        ],
+        "participants": [
+          "齐桓公",
+          "鲍叔牙",
+          "隰朋",
+          "鲁庄公",
+          "施伯",
+          "公子纠",
+          "管夷吾",
+          "召忽"
+        ],
+        "cause": "公子纠为齐桓公政敌，流亡鲁国且有管、召辅佐，构成心腹之患。",
+        "process": "鲍叔牙陈兵汶阳，遣隰朋致书鲁侯，以‘家无二主’为由，要求鲁国代杀公子纠，并交出管仲、召忽。",
+        "result": "鲁国慑于兵威，被迫同意；公子纠被赐死，召忽自杀，管仲因鲍叔牙密嘱得生。",
+        "significance": "齐国以外交高压完成内部肃清；管仲免死为日后‘九合诸侯’埋下伏笔",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "右军",
+      "type": "官职",
+      "attributes": {
+        "name": "右军",
+        "rank": "上军级（三军之一）",
+        "duties": "主力作战部队，负责右翼进攻与包抄",
+        "holder": [
+          "王子成父"
+        ],
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "左军",
+      "type": "官职",
+      "attributes": {
+        "name": "左军",
+        "rank": "上军级（三军之一）",
+        "duties": "主力作战部队，负责左翼进攻与包抄",
+        "holder": [
+          "东郭牙"
+        ],
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "中军",
+      "type": "官职",
+      "attributes": {
+        "name": "中军",
+        "rank": "最高军级（三军之首）",
+        "duties": "国君亲率，居中调度，总揽全局，为决战核心",
+        "holder": [
+          "齐桓公",
+          "鲍叔牙"
+        ],
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "先锋",
+      "type": "官职",
+      "attributes": {
+        "name": "先锋",
+        "rank": "高级军职",
+        "duties": "前驱侦察、挑战诱敌、扰乱敌阵",
+        "holder": [
+          "雍廪"
+        ],
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "副将",
+      "type": "官职",
+      "attributes": {
+        "name": "副将",
+        "rank": "中级军职",
+        "duties": "辅佐主将，分领一部，执行伏击、接应等战术任务",
+        "holder": [
+          "宁越",
+          "仲孙湫"
+        ],
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "绣字黄旗",
+      "type": "物品",
+      "attributes": {
+        "name": "绣字黄旗",
+        "type": "军旗/仪仗",
+        "description": "鲁侯专用标识旗帜，上绣‘鲁’或‘庄公’字样，黄色象征君权。",
+        "owner": "鲁庄公",
+        "significance": "战场身份核心信物；梁子伪立此旗致被误认，体现其战略欺骗价值",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "戎辂",
+      "type": "物品",
+      "attributes": {
+        "name": "戎辂",
+        "type": "战车",
+        "description": "鲁国君主所乘重型指挥战车，饰以青铜、彩绘，象征军权。",
+        "owner": "鲁庄公",
+        "significance": "被仲孙湫缴获献功，是乾时之战齐军胜利的实物证据",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "画戟",
+      "type": "物品",
+      "attributes": {
+        "name": "画戟",
+        "type": "兵器",
+        "description": "曹沫所持长柄格斗兵器，杆身彩绘，兼具实战与仪仗功能。",
+        "owner": "曹沫",
+        "significance": "曹沫勇武象征；文中‘挺著画戟赶来’凸显其悍将形象",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "name": "轺车",
+      "type": "物品",
+      "attributes": {
+        "name": "轺车",
+        "type": "轻便马车",
+        "description": "单马驾轻车，用于快速机动、微服出行，非战车。",
+        "owner": "鲁庄公",
+        "significance": "鲁庄公溃逃时换乘此车，标志其君主尊严崩塌与生存本能优先",
+        "first_chapter": 15,
+        "chapter": 15
+      },
+      "chapter": 15
+    }
+  ],
+  "relations": [
+    {
+      "head": "鲍叔牙",
+      "relation": "辅佐",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "前685年",
+        "description": "乾时之战总策划与指挥者",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲍叔牙",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "前685年",
+        "description": "任相国兼统军主将",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "鲍叔牙",
+      "attributes": {
+        "time": "前685年",
+        "description": "倚为股肱",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "王子成父",
+      "attributes": {
+        "time": "前685年",
+        "description": "任命为右军主将",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "东郭牙",
+      "attributes": {
+        "time": "前685年",
+        "description": "任命为左军主将",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "雍廪",
+      "attributes": {
+        "time": "前685年",
+        "description": "任命为先锋",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲍叔牙",
+      "relation": "任职于",
+      "tail": "中军",
+      "attributes": {
+        "time": "前685年",
+        "description": "奉桓公亲将中军",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "王子成父",
+      "relation": "任职于",
+      "tail": "右军",
+      "attributes": {
+        "time": "前685年",
+        "description": "将右军",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "宁越",
+      "relation": "任职于",
+      "tail": "右军",
+      "attributes": {
+        "time": "前685年",
+        "description": "副之",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "东郭牙",
+      "relation": "任职于",
+      "tail": "左军",
+      "attributes": {
+        "time": "前685年",
+        "description": "将左军",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "仲孙湫",
+      "relation": "任职于",
+      "tail": "左军",
+      "attributes": {
+        "time": "前685年",
+        "description": "副之",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "雍廪",
+      "relation": "任职于",
+      "tail": "先锋",
+      "attributes": {
+        "time": "前685年",
+        "description": "为先锋",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "辅佐",
+      "tail": "曹沫",
+      "attributes": {
+        "time": "前685年",
+        "description": "倚为大将，命其逐敌、断后",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "辅佐",
+      "tail": "秦子",
+      "attributes": {
+        "time": "前685年",
+        "description": "车右，持旗护主",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "辅佐",
+      "tail": "梁子",
+      "attributes": {
+        "time": "前685年",
+        "description": "将领，伪立旗以惑敌",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "公子纠",
+      "relation": "辅佐",
+      "tail": "管夷吾",
+      "attributes": {
+        "time": "前685年",
+        "description": "进谏速攻，败后接应",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "公子纠",
+      "relation": "辅佐",
+      "tail": "召忽",
+      "attributes": {
+        "time": "前685年",
+        "description": "守后营，护送突围",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "管夷吾",
+      "relation": "辅佐",
+      "tail": "公子纠",
+      "attributes": {
+        "time": "前685年",
+        "description": "傅、谋主",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "召忽",
+      "relation": "辅佐",
+      "tail": "公子纠",
+      "attributes": {
+        "time": "前685年",
+        "description": "傅、护卫",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "敌对",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "前685年",
+        "description": "争夺齐国君位",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "敌对",
+      "tail": "鲍叔牙",
+      "attributes": {
+        "time": "前685年",
+        "description": "战场直接对手",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "曹沫",
+      "relation": "敌对",
+      "tail": "雍廪",
+      "attributes": {
+        "time": "前685年",
+        "description": "追击与反杀",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "曹沫",
+      "relation": "敌对",
+      "tail": "王子成父",
+      "attributes": {
+        "time": "前685年",
+        "description": "断后死战",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "曹沫",
+      "relation": "敌对",
+      "tail": "东郭牙",
+      "attributes": {
+        "time": "前685年",
+        "description": "断后死战",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "秦子",
+      "relation": "敌对",
+      "tail": "王子成父",
+      "attributes": {
+        "time": "前685年",
+        "description": "接战阵亡",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "梁子",
+      "relation": "敌对",
+      "tail": "宁越",
+      "attributes": {
+        "time": "前685年",
+        "description": "被擒斩",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "齐桓公",
+      "relation": "兄弟",
+      "tail": "公子纠",
+      "attributes": {
+        "time": "不详",
+        "description": "同父兄弟",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "齐桓公",
+      "relation": "兄弟",
+      "tail": "公子无知",
+      "attributes": {
+        "time": "不详",
+        "description": "同父兄弟；曾弑齐襄公",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "朋友",
+      "tail": "公子纠",
+      "attributes": {
+        "time": "前685年",
+        "description": "收留并助其争位，属政治同盟",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲍叔牙",
+      "relation": "朋友",
+      "tail": "管夷吾",
+      "attributes": {
+        "time": "不详",
+        "description": "少时挚友，‘管鲍之交’典出此处；力保其不死",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "齐国",
+      "relation": "同盟",
+      "tail": "莒国",
+      "attributes": {
+        "time": "前685年",
+        "description": "小白奔莒，得莒国庇护；虽未明言结盟，但属事实政治同盟",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲁国",
+      "relation": "同盟",
+      "tail": "公子纠",
+      "attributes": {
+        "time": "前685年",
+        "description": "收留、武装、出兵支持",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "乾时",
+      "relation": "发生于",
+      "tail": "乾时之战",
+      "attributes": {
+        "time": "前685年",
+        "description": "",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "汶水",
+      "relation": "发生于",
+      "tail": "齐索子纠",
+      "attributes": {
+        "time": "前685年",
+        "description": "齐军追至此，划界侵田",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "汶阳之田",
+      "relation": "属于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "前685年战前",
+        "description": "原属鲁",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "汶阳之田",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "前685年战后",
+        "description": "被齐国武力侵占",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "临淄",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "不详",
+        "description": "都城",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "曲阜",
+      "relation": "属于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "不详",
+        "description": "都城",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "出生于",
+      "tail": "曲阜",
+      "attributes": {
+        "time": "不详",
+        "description": "鲁国君主，生于都城",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "齐桓公",
+      "relation": "出生于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "不详",
+        "description": "齐国公子，生于都城",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "公子纠",
+      "relation": "居住于",
+      "tail": "曲阜",
+      "attributes": {
+        "time": "前685年",
+        "description": "流亡鲁国，居于都城",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "管夷吾",
+      "relation": "居住于",
+      "tail": "曲阜",
+      "attributes": {
+        "time": "前685年",
+        "description": "随公子纠流亡鲁国",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "召忽",
+      "relation": "居住于",
+      "tail": "曲阜",
+      "attributes": {
+        "time": "前685年",
+        "description": "随公子纠流亡鲁国",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲍叔牙",
+      "relation": "居住于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "前685年",
+        "description": "齐国重臣，居于都城",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "乾时之战",
+      "relation": "导致",
+      "tail": "齐索子纠",
+      "attributes": {
+        "time": "前685年",
+        "description": "乾时大胜使齐具备政治军事资本索要政敌",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "乾时之战",
+      "relation": "引发",
+      "tail": "鲁国割让汶阳之田",
+      "attributes": {
+        "time": "前685年",
+        "description": "战败直接后果",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "齐索子纠",
+      "relation": "导致",
+      "tail": "公子纠之死",
+      "attributes": {
+        "time": "前685年",
+        "description": "鲁国迫于压力赐死",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "齐索子纠",
+      "relation": "导致",
+      "tail": "召忽之死",
+      "attributes": {
+        "time": "前685年",
+        "description": "召忽殉主自尽",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "齐索子纠",
+      "relation": "导致",
+      "tail": "管夷吾被押送齐国",
+      "attributes": {
+        "time": "前685年",
+        "description": "虽未杀，但被缚送临淄",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲍叔牙",
+      "relation": "冤杀",
+      "tail": "无",
+      "attributes": {
+        "time": "不适用",
+        "description": "鲍叔牙未冤杀任何人；相反力阻冤杀管仲",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "流放",
+      "tail": "无",
+      "attributes": {
+        "time": "不适用",
+        "description": "文本中鲁庄公未流放他人；公子纠系被赐死，非流放",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "绣字黄旗",
+      "relation": "owner",
+      "tail": "鲁庄公",
+      "attributes": {
+        "time": "前685年",
+        "description": "鲁侯专属仪仗",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "戎辂",
+      "relation": "owner",
+      "tail": "鲁庄公",
+      "attributes": {
+        "time": "前685年",
+        "description": "鲁侯战车",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "画戟",
+      "relation": "owner",
+      "tail": "曹沫",
+      "attributes": {
+        "time": "前685年",
+        "description": "曹沫所持兵器",
+        "chapter": 15
+      },
+      "chapter": 15
+    },
+    {
+      "head": "轺车",
+      "relation": "owner",
+      "tail": "鲁庄公",
+      "attributes": {
+        "time": "前685年",
+        "description": "溃逃时所乘",
+        "chapter": 15
+      },
+      "chapter": 15
+    }
+  ]
+}

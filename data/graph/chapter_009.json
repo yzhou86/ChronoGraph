@@ -1,0 +1,1139 @@
+{
+  "chapter": 9,
+  "chapter_name": "第九回",
+  "entities": [
+    {
+      "name": "姬林",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "周桓王",
+          "桓王"
+        ],
+        "title": "周天子",
+        "gender": "男",
+        "description": "东周第五代天子，周平王之孙，承袭王位后欲重振王权，因郑国专横而兴师问罪，于繻葛之战大败，肩中箭伤。",
+        "family": {},
+        "faction": "周王室",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "姬寤生",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "郑庄公",
+          "郑君",
+          "寤生"
+        ],
+        "title": "郑国国君",
+        "gender": "男",
+        "description": "郑国第三代君主，春秋初期强势诸侯，以‘多行不义必自毙’著称，精于权谋与军事，繻葛之战以少胜多，确立郑国小霸地位。",
+        "family": {
+          "father": "郑武公",
+          "mother": "武姜"
+        },
+        "faction": "郑国",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "祝聃",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "郑国大夫、将领",
+        "gender": "男",
+        "description": "郑庄公麾下猛将，繻葛之战中率前锋直击周王中军，射中周桓王左肩，勇猛果决。",
+        "family": {},
+        "faction": "郑国",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "祭足",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "祭仲",
+          "仲"
+        ],
+        "title": "郑国上卿、执政大臣",
+        "gender": "男",
+        "description": "郑庄公首席谋臣与重臣，深谙政治韬略，战后力主遣使谢罪以保全名分，成功缓和周郑关系。",
+        "family": {},
+        "faction": "郑国",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "曼伯",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "公子忽",
+          "世子忽"
+        ],
+        "title": "郑国大夫、将领",
+        "gender": "男",
+        "description": "郑庄公之子（世子），繻葛之战统左军破陈兵，战功卓著。",
+        "family": {
+          "father": "姬寤生"
+        },
+        "faction": "郑国",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "原繁",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "郑国大夫、将领",
+        "gender": "男",
+        "description": "郑庄公部将，繻葛之战中协同祝聃、曼伯合攻周中军，参与围歼。",
+        "family": {},
+        "faction": "郑国",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "瑕叔盈",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "郑国大夫、将领",
+        "gender": "男",
+        "description": "郑庄公部将，繻葛之战中奉命挥动大旆（帅旗），号令全军总攻，为战役转折点。",
+        "family": {},
+        "faction": "郑国",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "周公黑肩",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "黑肩"
+        ],
+        "title": "周王室卿士、左军统帅",
+        "gender": "男",
+        "description": "周桓王叔父，繻葛之战任周左军主将，因陈国临阵溃逃致左军崩溃，负主要战败责任。",
+        "family": {
+          "brother": "周平王"
+        },
+        "faction": "周王室",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "虢公林父",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "林父"
+        ],
+        "title": "虢国国君、周右军统帅",
+        "gender": "男",
+        "description": "西虢国君，周桓王倚重之将，繻葛之战统右军，临危救驾，整军而退，唯一未溃之部。",
+        "family": {},
+        "faction": "虢国",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "陈侯",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "陈国国君"
+        ],
+        "title": "陈国国君",
+        "gender": "男",
+        "description": "繻葛之战中随周伐郑，但军无斗志，率先溃散，引发周左军连锁崩溃，导致周军大败。",
+        "family": {},
+        "faction": "陈国",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "蔡侯",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "蔡国国君"
+        ],
+        "title": "蔡国国君",
+        "gender": "男",
+        "description": "繻葛之战中随周伐郑，战后趁陈国内乱（公子佗篡位）出兵袭陈。",
+        "family": {},
+        "faction": "蔡国",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "卫侯",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "卫国国君"
+        ],
+        "title": "卫国国君",
+        "gender": "男",
+        "description": "繻葛之战中随周伐郑，与蔡国同列右军，遭祭足冲击后溃逃。",
+        "family": {},
+        "faction": "卫国",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "周",
+      "type": "国家",
+      "attributes": {
+        "name": "周",
+        "ruler": "姬林",
+        "capital": "洛邑",
+        "description": "东周王朝，名义上的天下共主，此时王权衰微，诸侯离心。",
+        "status": "衰微",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "郑",
+      "type": "国家",
+      "attributes": {
+        "name": "郑",
+        "ruler": "姬寤生",
+        "capital": "新郑",
+        "description": "春秋初年新兴强国，地处中原要冲，郑庄公时期达鼎盛，有‘小霸’之称。",
+        "status": "强盛",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "陈",
+      "type": "国家",
+      "attributes": {
+        "name": "陈",
+        "ruler": "陈侯",
+        "capital": "宛丘",
+        "description": "周代诸侯国，位于今河南淮阳，繻葛之战中附庸周室，但军纪涣散，临阵脱逃。",
+        "status": "动摇",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "蔡",
+      "type": "国家",
+      "attributes": {
+        "name": "蔡",
+        "ruler": "蔡侯",
+        "capital": "上蔡",
+        "description": "周代诸侯国，繻葛之战中从周伐郑，战后转而攻陈。",
+        "status": "依附周室",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "卫",
+      "type": "国家",
+      "attributes": {
+        "name": "卫",
+        "ruler": "卫侯",
+        "capital": "楚丘",
+        "description": "周代诸侯国，繻葛之战中从周伐郑，右军主力之一。",
+        "status": "依附周室",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "虢",
+      "type": "国家",
+      "attributes": {
+        "name": "虢",
+        "ruler": "虢公林父",
+        "capital": "上阳",
+        "description": "西虢国，周王室重要屏藩，虢公林父为周右军统帅，战力最强。",
+        "status": "忠于王室",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "繻葛",
+      "type": "地点",
+      "attributes": {
+        "name": "繻葛",
+        "type": "古战场",
+        "location": "今河南省长葛市北",
+        "description": "周桓王与郑庄公决战之地，郑军在此以鱼丽之阵大破周联军。",
+        "significance": "标志周王室军事权威彻底崩塌，诸侯争霸时代开启",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "洛邑",
+      "type": "地点",
+      "attributes": {
+        "name": "洛邑",
+        "type": "都城",
+        "location": "今河南省洛阳市",
+        "description": "东周王都，周天子居所与政治中心。",
+        "significance": "天下共主象征性首都",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "新郑",
+      "type": "地点",
+      "attributes": {
+        "name": "新郑",
+        "type": "都城",
+        "location": "今河南省新郑市",
+        "description": "郑国都城，郑庄公时期政治军事中心。",
+        "significance": "郑国霸业根基所在",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "繻葛之战",
+      "type": "事件",
+      "attributes": {
+        "name": "繻葛之战",
+        "time": "周桓王五年（公元前707年）秋",
+        "location": "繻葛",
+        "participants": [
+          "姬林",
+          "姬寤生",
+          "祝聃",
+          "祭足",
+          "曼伯",
+          "原繁",
+          "瑕叔盈",
+          "周公黑肩",
+          "虢公林父",
+          "陈侯",
+          "蔡侯",
+          "卫侯"
+        ],
+        "cause": "周桓王不满郑庄公专权，废其卿士之职，郑取周温地之麦、成周之禾，王怒而兴师问罪。",
+        "process": "周联军分左（周公黑肩）、中（桓王）、右（虢公林父）三军；郑军以鱼丽之阵，先破左军（陈溃）、再扰右军（蔡卫逃），最后合围中军；祝聃射中桓王左肩，郑军大胜。",
+        "result": "周军惨败，桓王负伤，王室威信扫地；郑国确立中原霸权。",
+        "significance": "中国历史上首次诸侯击败天子的战役，礼乐征伐自天子出的时代终结，开启春秋争霸序幕",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "郑国遣使谢罪",
+      "type": "事件",
+      "attributes": {
+        "name": "郑国遣使谢罪",
+        "time": "繻葛之战当夜",
+        "location": "周王营寨（繻葛附近）",
+        "participants": [
+          "姬寤生",
+          "祭足",
+          "姬林",
+          "虢公林父"
+        ],
+        "cause": "郑庄公虑弑君之名，为保全政治合法性与道义优势。",
+        "process": "庄公命祭足携牛羊粟刍百余车赴周营，叩首谢罪，称‘军中不戒，有犯王躬’，并献劳军之物。",
+        "result": "桓王默然惭愧，虢公代为赦宥；周郑表面和解，实际裂痕不可弥合。",
+        "significance": "开创‘尊王攘夷’式外交先例，以虚礼维系名分，实则强化诸侯自主权",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "陈国篡乱",
+      "type": "事件",
+      "attributes": {
+        "name": "陈国篡乱",
+        "time": "繻葛之战后不久",
+        "location": "陈国（宛丘）",
+        "participants": [
+          "公子佗",
+          "陈侯"
+        ],
+        "cause": "陈桓公病重，其弟公子佗勾结权臣夺位。",
+        "process": "公子佗弑君自立，引发国内人心不服。",
+        "result": "蔡侯借机出兵袭陈。",
+        "significance": "反映诸侯国内部权力斗争加剧，为大国干涉提供借口",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "卿士",
+      "type": "官职",
+      "attributes": {
+        "name": "卿士",
+        "rank": "最高执政官（相当于宰相）",
+        "duties": "辅佐天子处理朝政、统领诸侯、主持盟会",
+        "holder": [
+          "姬寤生"
+        ],
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "上卿",
+      "type": "官职",
+      "attributes": {
+        "name": "上卿",
+        "rank": "郑国最高行政军事长官",
+        "duties": "总理国政、统帅军队、外交决策",
+        "holder": [
+          "祭足"
+        ],
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "大夫",
+        "rank": "高级贵族官员",
+        "duties": "领兵作战、治理封邑、参议国政",
+        "holder": [
+          "祝聃",
+          "曼伯",
+          "原繁",
+          "瑕叔盈"
+        ],
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "牛十二头",
+      "type": "物品",
+      "attributes": {
+        "name": "牛十二头",
+        "type": "祭品/贡物",
+        "description": "郑国向周王进献的谢罪礼品，象征隆重与诚意。",
+        "owner": "郑国",
+        "significance": "体现周代‘礼’制下以物化礼的政治修辞",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "羊百只",
+      "type": "物品",
+      "attributes": {
+        "name": "羊百只",
+        "type": "祭品/贡物",
+        "description": "郑国向周王进献的谢罪礼品，数量庞大，彰显谦卑。",
+        "owner": "郑国",
+        "significance": "强化‘待罪’姿态，消解军事胜利带来的政治风险",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "粟刍之物共百余车",
+      "type": "物品",
+      "attributes": {
+        "name": "粟刍之物共百余车",
+        "type": "军需物资",
+        "description": "包括粮食与草料的车队，用于犒劳周军，兼具实用与象征意义。",
+        "owner": "郑国",
+        "significance": "以物质补偿替代政治让步，维持郑国战略主动权",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "绣盖",
+      "type": "物品",
+      "attributes": {
+        "name": "绣盖",
+        "type": "仪仗器物",
+        "description": "周天子战车顶部的华美伞盖，以刺绣装饰，为身份核心标识。",
+        "owner": "姬林",
+        "significance": "祝聃据此识别周王位置，是‘射王肩’行动的关键视觉符号",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "name": "大旆",
+      "type": "物品",
+      "attributes": {
+        "name": "大旆",
+        "type": "军旗",
+        "description": "郑军主帅旗帜，高大醒目，挥动即为总攻号令。",
+        "owner": "姬寤生",
+        "significance": "繻葛之战战术指挥中枢，标志郑军由守转攻的转折点",
+        "first_chapter": 9,
+        "chapter": 9
+      },
+      "chapter": 9
+    }
+  ],
+  "relations": [
+    {
+      "head": "姬林",
+      "relation": "君臣",
+      "tail": "周公黑肩",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "周公黑肩为周桓王左军统帅",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬林",
+      "relation": "君臣",
+      "tail": "虢公林父",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "虢公林父为周桓王右军统帅",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬林",
+      "relation": "君臣",
+      "tail": "陈侯",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "陈侯率陈军从周伐郑",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬林",
+      "relation": "君臣",
+      "tail": "蔡侯",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "蔡侯率蔡军从周伐郑",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬林",
+      "relation": "君臣",
+      "tail": "卫侯",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "卫侯率卫军从周伐郑",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬寤生",
+      "relation": "君臣",
+      "tail": "祝聃",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "祝聃为郑庄公前锋将领",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬寤生",
+      "relation": "君臣",
+      "tail": "祭足",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "祭足为郑庄公上卿，主政外交",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬寤生",
+      "relation": "君臣",
+      "tail": "曼伯",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "曼伯为郑庄公之子兼将领",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬寤生",
+      "relation": "君臣",
+      "tail": "原繁",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "原繁为郑庄公部将",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬寤生",
+      "relation": "君臣",
+      "tail": "瑕叔盈",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "瑕叔盈为郑庄公部将，执掌帅旗",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬寤生",
+      "relation": "任职于",
+      "tail": "郑",
+      "attributes": {
+        "time": "公元前743–前701年",
+        "description": "郑庄公为郑国国君",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬林",
+      "relation": "任职于",
+      "tail": "周",
+      "attributes": {
+        "time": "公元前720–前697年",
+        "description": "周桓王为周天子",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "祭足",
+      "relation": "辅佐",
+      "tail": "姬寤生",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "祭足献策遣使谢罪，稳定政局",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "祝聃",
+      "relation": "辅佐",
+      "tail": "姬寤生",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "祝聃率军冲锋，射中周王",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "虢公林父",
+      "relation": "辅佐",
+      "tail": "姬林",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "虢公林父救驾并约束败军",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "祝聃",
+      "relation": "射伤",
+      "tail": "姬林",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "祝聃一箭射中周桓王左肩",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬林",
+      "relation": "冤杀",
+      "tail": "无",
+      "attributes": {
+        "time": "无",
+        "description": "本段未发生冤杀事件",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬林",
+      "relation": "流放",
+      "tail": "无",
+      "attributes": {
+        "time": "无",
+        "description": "本段未发生流放事件",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬寤生",
+      "relation": "敌对",
+      "tail": "姬林",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "繻葛之战双方为敌对阵营",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "祝聃",
+      "relation": "敌对",
+      "tail": "姬林",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "祝聃直接攻击周王中军",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "祭足",
+      "relation": "敌对",
+      "tail": "周公黑肩",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "祭足率军击溃周左军",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "曼伯",
+      "relation": "敌对",
+      "tail": "周公黑肩",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "曼伯破陈兵，间接导致周左军崩溃",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "陈侯",
+      "relation": "同盟",
+      "tail": "姬林",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "陈国加入周联军伐郑",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "蔡侯",
+      "relation": "同盟",
+      "tail": "姬林",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "蔡国加入周联军伐郑",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "卫侯",
+      "relation": "同盟",
+      "tail": "姬林",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "卫国加入周联军伐郑",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "虢公林父",
+      "relation": "同盟",
+      "tail": "姬林",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "虢国为周王室核心盟友",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬寤生",
+      "relation": "同盟",
+      "tail": "无",
+      "attributes": {
+        "time": "无",
+        "description": "本段未提郑国同盟者",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬寤生",
+      "relation": "出生于",
+      "tail": "新郑",
+      "attributes": {
+        "time": "约公元前757年",
+        "description": "郑庄公生于郑国都城",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "姬林",
+      "relation": "出生于",
+      "tail": "洛邑",
+      "attributes": {
+        "time": "约公元前750年",
+        "description": "周桓王生于王都",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "发生于",
+      "tail": "繻葛",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "战役主战场",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "郑国遣使谢罪",
+      "relation": "发生于",
+      "tail": "周王营寨",
+      "attributes": {
+        "time": "公元前707年当夜",
+        "description": "地点在繻葛附近周军营地",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "参与",
+      "tail": "姬林",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "周桓王亲率中军出征",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "参与",
+      "tail": "姬寤生",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "郑庄公亲自指挥全军",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "参与",
+      "tail": "祝聃",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "祝聃为前锋主将",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "参与",
+      "tail": "祭足",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "祭足统右军并参与合围",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "参与",
+      "tail": "曼伯",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "曼伯统左军破陈",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "参与",
+      "tail": "原繁",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "原繁协同祝聃攻中军",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "参与",
+      "tail": "瑕叔盈",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "瑕叔盈挥动大旆发起总攻",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "参与",
+      "tail": "周公黑肩",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "周公黑肩统左军溃败",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "参与",
+      "tail": "虢公林父",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "虢公林父统右军且救驾",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "参与",
+      "tail": "陈侯",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "陈侯军溃导致周左军瓦解",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "参与",
+      "tail": "蔡侯",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "蔡军溃逃于右翼",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "参与",
+      "tail": "卫侯",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "卫军溃逃于右翼",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "郑国遣使谢罪",
+      "relation": "参与",
+      "tail": "祭足",
+      "attributes": {
+        "time": "公元前707年当夜",
+        "description": "祭足为郑国特使",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "郑国遣使谢罪",
+      "relation": "参与",
+      "tail": "姬林",
+      "attributes": {
+        "time": "公元前707年当夜",
+        "description": "周桓王接受谢罪",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "郑国遣使谢罪",
+      "relation": "参与",
+      "tail": "虢公林父",
+      "attributes": {
+        "time": "公元前707年当夜",
+        "description": "虢公代周王赦宥",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "导致",
+      "tail": "郑国遣使谢罪",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "战后政治善后行动",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "引发",
+      "tail": "陈国篡乱",
+      "attributes": {
+        "time": "公元前707年后",
+        "description": "战后蔡侯见陈内乱而袭陈，因果链成立",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "周王室发动的讨伐战争",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "繻葛之战",
+      "relation": "属于",
+      "tail": "郑",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "郑国主导的自卫反击战",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "牛十二头",
+      "relation": "属于",
+      "tail": "郑国遣使谢罪",
+      "attributes": {
+        "time": "公元前707年当夜",
+        "description": "谢罪礼品组成部分",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "羊百只",
+      "relation": "属于",
+      "tail": "郑国遣使谢罪",
+      "attributes": {
+        "time": "公元前707年当夜",
+        "description": "谢罪礼品组成部分",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "粟刍之物共百余车",
+      "relation": "属于",
+      "tail": "郑国遣使谢罪",
+      "attributes": {
+        "time": "公元前707年当夜",
+        "description": "谢罪礼品组成部分",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "绣盖",
+      "relation": "属于",
+      "tail": "姬林",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "周王战车仪仗",
+        "chapter": 9
+      },
+      "chapter": 9
+    },
+    {
+      "head": "大旆",
+      "relation": "属于",
+      "tail": "姬寤生",
+      "attributes": {
+        "time": "公元前707年",
+        "description": "郑军帅旗",
+        "chapter": 9
+      },
+      "chapter": 9
+    }
+  ]
+}

@@ -1,0 +1,934 @@
+{
+  "chapter": 1,
+  "entities": [
+    {
+      "name": "杜伯",
+      "type": "人物",
+      "attributes": {
+        "name": "杜伯",
+        "title": "上大夫",
+        "description": "周宣王时期忠直大臣，因拒行妖妇冤案而被枉杀",
+        "faction": "周王室朝臣",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "左儒",
+      "type": "人物",
+      "attributes": {
+        "name": "左儒",
+        "title": "下大夫",
+        "description": "杜伯挚友，以死谏阻宣王杀杜伯，后自刎殉义",
+        "faction": "周王室朝臣",
+        "family": "与杜伯为举荐同朝之友（非血缘，属社会关系）",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "周宣王",
+      "type": "人物",
+      "attributes": {
+        "name": "周宣王",
+        "title": "周天子",
+        "gender": "男",
+        "description": "西周第十一代君主，晚年昏聩，滥杀忠良，致精神恍惚、猝然受惊病危",
+        "faction": "周王室",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "隰叔",
+      "type": "人物",
+      "attributes": {
+        "name": "隰叔",
+        "description": "杜伯之子，因父冤被害逃奔晋国，后为晋士师，士氏、范氏始祖",
+        "family": "杜伯之子",
+        "faction": "晋国卿族（后裔）",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "尹吉甫",
+      "type": "人物",
+      "attributes": {
+        "name": "尹吉甫",
+        "title": "尹（即太师/执政卿）",
+        "description": "周宣王重臣，辅佐中兴，此处随驾东郊狩猎，见宣王惊厥而‘脚麻’",
+        "faction": "周王室",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "召虎",
+      "type": "人物",
+      "attributes": {
+        "name": "召虎",
+        "title": "召公（召穆公）",
+        "description": "周宣王重臣，与尹吉甫并列为左右辅弼，见宣王惊厥而‘眼跳’",
+        "faction": "周王室",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "姜后",
+      "type": "人物",
+      "attributes": {
+        "name": "姜后",
+        "title": "王后",
+        "gender": "女",
+        "description": "周宣王王后，知王有疾后不再进谏",
+        "faction": "周王室",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "周",
+      "type": "国家",
+      "attributes": {
+        "name": "周",
+        "ruler": "周宣王",
+        "capital": "镐京（虽未明言，但西周都城为镐京，东郊即镐京东郊；《东周列国志》语境默认）",
+        "description": "西周王朝，此时已呈衰象",
+        "status": "衰微中",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "晋",
+      "type": "国家",
+      "attributes": {
+        "name": "晋",
+        "description": "诸侯国，隰叔所奔之国，后成为春秋强国",
+        "status": "强盛诸侯国",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "东郊",
+      "type": "地点",
+      "attributes": {
+        "name": "东郊",
+        "type": "地理区域",
+        "location": "镐京东部近郊",
+        "description": "周王室传统游猎之地，地势平原旷野",
+        "significance": "王权展示与军事演训场所；亦成宣王遭鬼魂索命、暴毙之关键空间",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "杜陵",
+      "type": "地点",
+      "attributes": {
+        "name": "杜陵",
+        "type": "陵邑/地名",
+        "location": "今陕西西安东南，周王畿内",
+        "description": "杜伯封地或葬地所在，后人立祠纪念",
+        "significance": "杜伯信仰中心，‘杜主’‘右将军庙’所在地，体现民间对忠臣的神化追思",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "宣王东郊狩猎事件",
+      "type": "事件",
+      "attributes": {
+        "name": "宣王东郊狩猎事件",
+        "time": "周宣王四十六年秋七月",
+        "location": "东郊",
+        "participants": [
+          "周宣王",
+          "尹吉甫",
+          "召虎",
+          "众军士"
+        ],
+        "cause": "宣王久病初愈，欲‘出郊游猎，以快心神’",
+        "process": "整备法驾→东郊围猎→严令护农→大获禽兽→日暮散围→途中见杜伯左儒鬼车索命→挥剑无效→被赤矢射中心窝昏厥",
+        "result": "宣王惊厥重伤，仓皇返宫，‘叫心痛不已’，预示其死亡；军士未及领赏而散",
+        "significance": "标志性转折事件：标志宣王统治彻底崩解、天命失序；强化‘冤报’因果观；推动隰叔奔晋，开启士氏、范氏历史",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "杜伯冤杀事件",
+      "type": "事件",
+      "attributes": {
+        "name": "杜伯冤杀事件",
+        "time": "宣王四十六年秋七月之前（具体月日不详，但在狩猎前）",
+        "location": "周王宫朝门",
+        "participants": [
+          "周宣王",
+          "杜伯",
+          "左儒",
+          "武士",
+          "百官"
+        ],
+        "cause": "杜伯拒绝执行搜捕‘妖妇’的荒诞命令，宣王怒其‘怠弃朕命’",
+        "process": "杜伯奏称‘并无影响’→宣王斥为‘不忠’→下令斩首→左儒力谏→宣王斥其‘重友轻君’→左儒陈‘友是君非则违君顺友’之义→宣王不听，斩杜伯",
+        "result": "杜伯被斩于朝门；左儒归家自刎；百官‘面如土色’；宣王后续悔，致精神恍惚",
+        "significance": "西周政治伦理崩溃的缩影；确立‘直谏—殉义—冤报’叙事母题；直接引发隰叔奔晋",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "左儒自刎事件",
+      "type": "事件",
+      "attributes": {
+        "name": "左儒自刎事件",
+        "time": "杜伯被杀当日（紧接朝门行刑后）",
+        "location": "左儒家中",
+        "participants": [
+          "左儒"
+        ],
+        "cause": "谏阻无效，杜伯已死，自感‘不忠’之责，且践行‘与杜伯俱死’之誓",
+        "process": "左儒回到家中，自刎而死",
+        "result": "以生命完成对道义的终极坚守；强化其‘刎颈交真’形象",
+        "significance": "中国古代士人‘死谏’典范；与杜伯之死构成双重悲剧，深化文本道德张力",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "隰叔奔晋事件",
+      "type": "事件",
+      "attributes": {
+        "name": "隰叔奔晋事件",
+        "time": "杜伯被杀后不久（宣王四十六年秋七月前）",
+        "location": [
+          "杜陵",
+          "晋"
+        ],
+        "participants": [
+          "隰叔"
+        ],
+        "cause": "父杜伯被冤杀，恐遭株连",
+        "process": "隰叔逃亡至晋国",
+        "result": "入晋仕为士师，子孙为士氏、范氏",
+        "significance": "周室人才外流标志；开启晋国士氏政治世家；连接周王室悲剧与晋国崛起",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "杜主祠建立事件",
+      "type": "事件",
+      "attributes": {
+        "name": "杜主祠建立事件",
+        "time": "后世（文本称‘此是后话’，当在春秋中后期或战国）",
+        "location": "杜陵",
+        "participants": [
+          "后人"
+        ],
+        "cause": "哀悼杜伯忠直被枉杀",
+        "process": "立祠于杜陵，号‘杜主’，又曰‘右将军庙’",
+        "result": "杜伯被神格化，成为地方保护神",
+        "significance": "民间记忆对官方历史的修正；体现‘忠魂不泯’的集体心理",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "上大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "上大夫",
+        "rank": "周代高级爵位，位列三公之下、下大夫之上（据《周礼》体系推定）",
+        "duties": "参与朝政决策、辅佐天子、监察百官",
+        "holder": "杜伯",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "下大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "下大夫",
+        "rank": "周代中级爵位，位次于上大夫",
+        "duties": "具体政务执行、谏议、典章事务",
+        "holder": "左儒",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "士师",
+      "type": "官职",
+      "attributes": {
+        "name": "士师",
+        "rank": "晋国司法官（相当于最高法官）",
+        "duties": "执掌刑狱、审理案件、维护法度",
+        "holder": "隰叔",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "尹",
+      "type": "官职",
+      "attributes": {
+        "name": "尹",
+        "rank": "最高执政官（太师级）",
+        "duties": "总领百官、辅佐天子、统摄军政",
+        "holder": "尹吉甫",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "召公",
+      "type": "官职",
+      "attributes": {
+        "name": "召公",
+        "rank": "世袭高级卿士（与尹并重）",
+        "duties": "分陕而治、监护王室、司法与教化",
+        "holder": "召虎",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "太阿宝剑",
+      "type": "物品",
+      "attributes": {
+        "name": "太阿宝剑",
+        "type": "兵器/礼器",
+        "description": "周天子佩剑，象征王权与武德，传说为欧冶子、干将所铸名剑之一",
+        "owner": "周宣王",
+        "significance": "王权最后的物理象征；挥剑驱鬼失败，标志王权在超自然正义前彻底失效",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "朱弓",
+      "type": "物品",
+      "attributes": {
+        "name": "朱弓",
+        "type": "武器/冥器",
+        "description": "赤红色弓，杜伯左儒鬼魂所持，具审判与复仇神性",
+        "owner": "杜伯、左儒（死后）",
+        "significance": "冤魂执行天罚的法器；色彩‘朱’象征血与正义",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "赤矢",
+      "type": "物品",
+      "attributes": {
+        "name": "赤矢",
+        "type": "武器/冥器",
+        "description": "赤红色箭矢，与朱弓配套，直取宣王心窝",
+        "owner": "杜伯、左儒（死后）",
+        "significance": "致命性符号；‘赤’呼应‘朱’，强化血债血偿意象；精准命中‘心窝’，喻指罪在失德本心",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "玉辂",
+      "type": "物品",
+      "attributes": {
+        "name": "玉辂",
+        "type": "车驾/礼器",
+        "description": "天子专用玉饰车乘，最高等级法驾",
+        "owner": "周宣王",
+        "significance": "王权仪轨的物质载体；鬼魂‘往来不离玉辇之前’，凸显神圣空间被冤魂侵入",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "name": "六驺",
+      "type": "物品",
+      "attributes": {
+        "name": "六驺",
+        "type": "马匹/仪仗",
+        "description": "六匹骏马，驾玉辂，合‘天子六驾’之制",
+        "owner": "周宣王",
+        "significance": "王权等级制度的具象化；与‘赤矢朱弓’形成凡俗礼制 vs 超验正义的强烈对比",
+        "chapter": 1,
+        "first_chapter": 1
+      },
+      "chapter": 1
+    }
+  ],
+  "relations": [
+    {
+      "head": "杜伯",
+      "relation": "任职于",
+      "tail": "周",
+      "attributes": {
+        "time": "宣王在位期间",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "左儒",
+      "relation": "任职于",
+      "tail": "周",
+      "attributes": {
+        "time": "宣王在位期间",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "尹吉甫",
+      "relation": "任职于",
+      "tail": "周",
+      "attributes": {
+        "time": "宣王在位期间",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "召虎",
+      "relation": "任职于",
+      "tail": "周",
+      "attributes": {
+        "time": "宣王在位期间",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "隰叔",
+      "relation": "任职于",
+      "tail": "晋",
+      "attributes": {
+        "time": "奔晋后",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "担任",
+      "tail": "上大夫",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "左儒",
+      "relation": "担任",
+      "tail": "下大夫",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "隰叔",
+      "relation": "担任",
+      "tail": "士师",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "尹吉甫",
+      "relation": "担任",
+      "tail": "尹",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "召虎",
+      "relation": "担任",
+      "tail": "召公",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "父子",
+      "tail": "隰叔",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "朋友",
+      "tail": "左儒",
+      "attributes": {
+        "description": "举荐同朝，生死相托",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "左儒",
+      "relation": "辅佐",
+      "tail": "周宣王",
+      "attributes": {
+        "time": "宣王在位期间",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "尹吉甫",
+      "relation": "辅佐",
+      "tail": "周宣王",
+      "attributes": {
+        "time": "宣王在位期间",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "召虎",
+      "relation": "辅佐",
+      "tail": "周宣王",
+      "attributes": {
+        "time": "宣王在位期间",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "君臣",
+      "tail": "杜伯",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "君臣",
+      "tail": "左儒",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "君臣",
+      "tail": "尹吉甫",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "君臣",
+      "tail": "召虎",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "冤杀",
+      "tail": "杜伯",
+      "attributes": {
+        "time": "宣王四十六年秋七月前",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "导致",
+      "tail": "左儒自刎事件",
+      "attributes": {
+        "description": "因谏阻无效，左儒践行‘俱死’之誓",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯冤杀事件",
+      "relation": "引发",
+      "tail": "隰叔奔晋事件",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯冤杀事件",
+      "relation": "引发",
+      "tail": "宣王东郊狩猎事件中鬼魂索命",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "发生于",
+      "tail": "周王宫朝门",
+      "attributes": {
+        "time": "被斩之时",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "左儒自刎事件",
+      "relation": "发生于",
+      "tail": "左儒家中",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "宣王东郊狩猎事件",
+      "relation": "发生于",
+      "tail": "东郊",
+      "attributes": {
+        "time": "宣王四十六年秋七月",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜主祠建立事件",
+      "relation": "发生于",
+      "tail": "杜陵",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "隰叔",
+      "relation": "出生于",
+      "tail": "杜陵",
+      "attributes": {
+        "description": "作为杜伯之子，封地/居地在杜陵，符合周代宗法惯例",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "居住于",
+      "tail": "杜陵",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "左儒",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "尹吉甫",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "召虎",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "隰叔",
+      "relation": "属于",
+      "tail": "晋",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "参与",
+      "tail": "杜伯冤杀事件",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "左儒",
+      "relation": "参与",
+      "tail": "杜伯冤杀事件",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "参与",
+      "tail": "杜伯冤杀事件",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "左儒",
+      "relation": "参与",
+      "tail": "左儒自刎事件",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "参与",
+      "tail": "宣王东郊狩猎事件",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "尹吉甫",
+      "relation": "参与",
+      "tail": "宣王东郊狩猎事件",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "召虎",
+      "relation": "参与",
+      "tail": "宣王东郊狩猎事件",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "参与",
+      "tail": "宣王东郊狩猎事件中鬼魂索命",
+      "attributes": {
+        "time": "宣王狩猎当日",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "左儒",
+      "relation": "参与",
+      "tail": "宣王东郊狩猎事件中鬼魂索命",
+      "attributes": {
+        "time": "宣王狩猎当日",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "敌对",
+      "tail": "杜伯",
+      "attributes": {
+        "description": "因政见与忠诚观根本冲突",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "敌对",
+      "tail": "左儒",
+      "attributes": {
+        "description": "因‘逆朕命’而视其为威胁",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "敌对",
+      "tail": "周宣王",
+      "attributes": {
+        "description": "道义立场对立",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "左儒",
+      "relation": "敌对",
+      "tail": "周宣王",
+      "attributes": {
+        "description": "道义立场对立",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "持有",
+      "tail": "朱弓",
+      "attributes": {
+        "time": "死后显灵时",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "左儒",
+      "relation": "持有",
+      "tail": "朱弓",
+      "attributes": {
+        "time": "死后显灵时",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "持有",
+      "tail": "赤矢",
+      "attributes": {
+        "time": "死后显灵时",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "左儒",
+      "relation": "持有",
+      "tail": "赤矢",
+      "attributes": {
+        "time": "死后显灵时",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "持有",
+      "tail": "太阿宝剑",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "持有",
+      "tail": "玉辂",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "周宣王",
+      "relation": "持有",
+      "tail": "六驺",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "被祭祀于",
+      "tail": "杜主祠",
+      "attributes": {
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "被称为",
+      "tail": "杜主",
+      "attributes": {
+        "description": "民间神号",
+        "chapter": 1
+      },
+      "chapter": 1
+    },
+    {
+      "head": "杜伯",
+      "relation": "被称为",
+      "tail": "右将军庙",
+      "attributes": {
+        "description": "庙宇别称",
+        "chapter": 1
+      },
+      "chapter": 1
+    }
+  ]
+}

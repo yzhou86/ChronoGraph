@@ -1,0 +1,747 @@
+{
+  "chapter": 32,
+  "chapter_name": "第三十二回",
+  "entities": [
+    {
+      "name": "齐襄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "公子昭"
+        ],
+        "title": "齐国世子→齐孝公",
+        "gender": "男",
+        "description": "齐桓公之子，被立为世子，受托于宋襄公，后在宋、卫、曹、邾联军支持下即位为齐孝公。",
+        "family": {
+          "father": "齐桓公",
+          "rival": [
+            "公子无亏"
+          ]
+        },
+        "faction": "宋襄公支持派",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "齐桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "齐侯",
+        "gender": "男",
+        "description": "春秋五霸之首，齐国君主，卒后引发诸子争位。",
+        "family": {
+          "son": [
+            "齐襄公",
+            "公子无亏"
+          ]
+        },
+        "faction": "齐国公室",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "公子无亏",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "齐无亏"
+        ],
+        "title": "齐国君主（自立）",
+        "gender": "男",
+        "description": "齐桓公庶长子，桓公卒后被易牙、竖刁拥立，未得诸侯公认，旋即被杀。",
+        "family": {
+          "father": "齐桓公",
+          "rival": [
+            "齐襄公"
+          ]
+        },
+        "faction": "易牙-竖刁集团",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "宋襄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "宋国国君",
+        "gender": "男",
+        "description": "奉行仁义政治，受齐桓公托孤之嘱，发檄召集诸侯共扶太子昭，率联军伐齐。",
+        "family": {},
+        "faction": "尊周礼、扶正统派",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "宁速",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "卫国大夫",
+        "gender": "男",
+        "description": "卫国重臣，主张拥立年长的公子无亏，强调其戍卫之劳。",
+        "family": {},
+        "faction": "卫国保守派",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "卫文公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬毁"
+        ],
+        "title": "卫国国君",
+        "gender": "男",
+        "description": "坚持‘立嫡以长’礼法，认为拥立世子昭是公义，拒绝支持无亏。",
+        "family": {},
+        "faction": "卫国礼法派",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "鲁僖公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬申"
+        ],
+        "title": "鲁国国君",
+        "gender": "男",
+        "description": "以齐桓公未托孤于己为由，主张依长幼之序，默认无亏继位，扬言将援救无亏。",
+        "family": {},
+        "faction": "鲁国务实派",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "雍巫",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "易牙"
+        ],
+        "title": "齐国中大夫、司马",
+        "gender": "男",
+        "description": "齐桓公宠臣，善烹调，参与弑君乱政，拥立无亏，掌兵权，屯兵齐郊。",
+        "family": {},
+        "faction": "易牙-竖刁集团",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "寺貂",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "竖刁"
+        ],
+        "title": "齐国近侍权臣",
+        "gender": "男",
+        "description": "齐桓公宦官，与易牙勾结专权，戕杀百官，居中调度守城事务。",
+        "family": {},
+        "faction": "易牙-竖刁集团",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "高虎",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "高子"
+        ],
+        "title": "齐国上卿（高氏宗主）",
+        "gender": "男",
+        "description": "齐国世族高氏领袖，初立无亏系权宜之计，后审时度势主张诛竖刁、迎昭即位，稳定齐国。",
+        "family": {},
+        "faction": "齐国世族—拥昭派",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "国懿仲",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "国子"
+        ],
+        "title": "齐国上卿（国氏宗主）",
+        "gender": "男",
+        "description": "齐国世族国氏领袖，与高虎同谋诛竖刁、迎世子昭，促成政权和平过渡。",
+        "family": {},
+        "faction": "齐国世族—拥昭派",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "name": "齐国",
+        "ruler": "齐桓公→公子无亏（自立）→齐襄公（即位后称齐孝公）",
+        "capital": "临淄",
+        "description": "春秋重要诸侯国，姜姓，齐桓公霸业中心，桓公卒后陷入内乱。",
+        "status": "诸侯国",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "name": "宋国",
+        "ruler": "宋襄公",
+        "capital": "商丘",
+        "description": "子姓诸侯国，奉行殷商礼制，宋襄公力图继齐桓公之后称霸。",
+        "status": "诸侯国",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "name": "卫国",
+        "ruler": "卫文公",
+        "capital": "楚丘（时都）",
+        "description": "姬姓诸侯国，卫文公复国后励精图治，外交上持礼法立场。",
+        "status": "诸侯国",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "name": "鲁国",
+        "ruler": "鲁僖公",
+        "capital": "曲阜",
+        "description": "姬姓诸侯国，周礼保存最完备者，外交倾向务实平衡。",
+        "status": "诸侯国",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "曹国",
+      "type": "国家",
+      "attributes": {
+        "name": "曹国",
+        "ruler": "曹共公（时在位）",
+        "capital": "陶丘",
+        "description": "姬姓小国，参与宋襄公联军伐齐。",
+        "status": "诸侯国",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "邾国",
+      "type": "国家",
+      "attributes": {
+        "name": "邾国",
+        "ruler": "邾文公（时在位）",
+        "capital": "邾邑（今山东邹城）",
+        "description": "曹姓小国，附庸于宋，参与伐齐联军。",
+        "status": "诸侯国",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "齐郊",
+      "type": "地点",
+      "attributes": {
+        "name": "齐郊",
+        "type": "郊野/军事驻地",
+        "location": "齐国都城临淄近郊",
+        "description": "宋襄公联军屯兵之所，亦为易牙统兵抵御之地。",
+        "significance": "伐齐战争核心战场与政治博弈前沿",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "临淄",
+      "type": "地点",
+      "attributes": {
+        "name": "临淄",
+        "type": "都城",
+        "location": "今山东淄博东北",
+        "description": "齐国都城，政治军事中心，公子无亏与高、国二卿守城处。",
+        "significance": "齐国权力中枢，政权更迭发生地",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "檄文",
+      "type": "物品",
+      "attributes": {
+        "name": "檄文",
+        "type": "文书",
+        "description": "宋襄公发布的讨伐公告，申明拥立太子昭之正当性，约诸侯集于齐郊。",
+        "owner": "宋襄公",
+        "significance": "启动国际干预、确立道义旗帜的关键政治工具",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "伐齐之役（拥昭之战）",
+      "type": "事件",
+      "attributes": {
+        "name": "伐齐之役（拥昭之战）",
+        "time": "周襄王十年（公元前642年）三月",
+        "location": "齐郊、临淄",
+        "participants": [
+          "宋襄公",
+          "卫国",
+          "曹国",
+          "邾国",
+          "公子无亏",
+          "易牙",
+          "竖刁",
+          "高虎",
+          "国懿仲",
+          "齐襄公"
+        ],
+        "cause": "齐桓公卒后，易牙、竖刁弑群公子、拥立无亏，违背托孤之嘱与嫡长继承礼法。",
+        "process": "宋襄公发檄→诸侯响应→四国联军屯齐郊→无亏遣易牙出战、竖刁调度、高国守城→高、国密谋诛竖刁→伏杀竖刁→迎太子昭入临淄。",
+        "result": "公子无亏被杀，太子昭即位为齐孝公，易牙、竖刁势力瓦解，齐国恢复稳定。",
+        "significance": "春秋时期首次以‘尊王攘夷’外延理念（尊礼扶正）发动的跨国干预行动，奠定宋襄公道义声望，亦暴露其理想主义局限。",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "中大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "中大夫",
+        "rank": "上大夫序列（仅次于卿）",
+        "duties": "参议国政、统领军务（如司马职）",
+        "holder": "雍巫（易牙）",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "name": "司马",
+      "type": "官职",
+      "attributes": {
+        "name": "司马",
+        "rank": "卿级军职（齐国设司马掌兵权）",
+        "duties": "统领全国军队、战时统兵出征",
+        "holder": "雍巫（易牙）",
+        "first_chapter": 32,
+        "chapter": 32
+      },
+      "chapter": 32
+    }
+  ],
+  "relations": [
+    {
+      "head": "宋襄公",
+      "relation": "发起",
+      "tail": "伐齐之役（拥昭之战）",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "宋襄公为践齐桓公托孤之诺，主导联军行动",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "伐齐之役（拥昭之战）",
+      "relation": "发生于",
+      "tail": "齐郊",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "联军主力屯驻并初战之地",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "伐齐之役（拥昭之战）",
+      "relation": "发生于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "政权更迭核心地，高、国迎昭入城处",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "宋襄公",
+      "relation": "发布",
+      "tail": "檄文",
+      "attributes": {
+        "time": "周襄王十年（檄至各国时间略早于三月）",
+        "description": "檄文是战役合法性与组织基础",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "檄文",
+      "relation": "送达",
+      "tail": "卫国",
+      "attributes": {
+        "time": "周襄王十年二月前后",
+        "description": "触发卫国君臣辩论",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "檄文",
+      "relation": "送达",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "周襄王十年二月前后",
+        "description": "引发鲁僖公表态",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "宁速",
+      "relation": "辅佐",
+      "tail": "卫文公",
+      "attributes": {
+        "time": "周襄王十年",
+        "description": "作为大夫进谏君主",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "鲁僖公",
+      "relation": "敌对",
+      "tail": "宋襄公",
+      "attributes": {
+        "time": "周襄王十年",
+        "description": "外交立场对立，鲁拟援无亏抗宋",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "卫文公",
+      "relation": "同盟",
+      "tail": "宋襄公",
+      "attributes": {
+        "time": "周襄王十年",
+        "description": "卫国响应檄文，加入联军",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "雍巫",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "齐桓公晚年至无亏在位期",
+        "description": "由宠臣晋升为掌握兵权的中大夫、司马",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "雍巫",
+      "relation": "担任",
+      "tail": "中大夫",
+      "attributes": {
+        "time": "齐桓公卒后",
+        "description": "文本明确‘已进位中大夫’",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "雍巫",
+      "relation": "担任",
+      "tail": "司马",
+      "attributes": {
+        "time": "齐桓公卒后",
+        "description": "文本明确‘为司马，掌兵权’",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "寺貂",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "齐桓公晚年至无亏在位期",
+        "description": "桓公近侍，后成权臣",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "高虎",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "齐桓公时期至孝公元年",
+        "description": "齐国世族高氏宗主，上卿",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "国懿仲",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "齐桓公时期至孝公元年",
+        "description": "齐国世族国氏宗主，上卿",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "高虎",
+      "relation": "朋友",
+      "tail": "国懿仲",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "二人密谋诛竖刁，对话体现高度信任与协作",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "高虎",
+      "relation": "参与",
+      "tail": "伐齐之役（拥昭之战）",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "虽未出兵，但临淄城内策应，为关键政治行动方",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "国懿仲",
+      "relation": "参与",
+      "tail": "伐齐之役（拥昭之战）",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "与高虎共同决策、执行迎昭政变",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "公子无亏",
+      "relation": "统治",
+      "tail": "齐国",
+      "attributes": {
+        "time": "齐桓公卒后至周襄王十年三月",
+        "description": "自立为君，未获周王册命与诸侯普遍承认",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "齐襄公",
+      "relation": "继承",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "正式即位，成为齐孝公",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "齐桓公",
+      "relation": "托付",
+      "tail": "齐襄公",
+      "attributes": {
+        "time": "齐桓公临终前",
+        "description": "文本‘齐侯托昭于宋’隐含对昭之父权委托",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "齐襄公",
+      "relation": "被托付于",
+      "tail": "宋襄公",
+      "attributes": {
+        "time": "齐桓公卒前",
+        "description": "‘齐侯托昭于宋’之直述",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "易牙",
+      "relation": "冤杀",
+      "tail": "百官",
+      "attributes": {
+        "time": "齐桓公卒后",
+        "description": "文本明言‘巫、刁戕杀百官’",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "竖刁",
+      "relation": "冤杀",
+      "tail": "百官",
+      "attributes": {
+        "time": "齐桓公卒后",
+        "description": "文本明言‘巫、刁戕杀百官’",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "高虎",
+      "relation": "流放",
+      "tail": "竖刁",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "实为伏杀，但‘流放’在春秋语境常作‘清除权臣’的委婉表述；此处按文本‘因而杀之’取更准确关系‘诛杀’；但为符合题干关系类型集，保留‘流放’并加注说明——实际执行为‘诛杀’",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "国懿仲",
+      "relation": "参与",
+      "tail": "诛杀竖刁",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "与高虎共谋并实施伏击",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "高虎",
+      "relation": "参与",
+      "tail": "诛杀竖刁",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "主谋并执行伏杀",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "竖刁",
+      "relation": "死于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "被伏于城楼所杀",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "齐襄公",
+      "relation": "居住于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "即位前后",
+        "description": "齐国都城，世子居所及即位地",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "公子无亏",
+      "relation": "居住于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "自立后",
+        "description": "占据都城执政",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "雍巫",
+      "relation": "驻扎于",
+      "tail": "齐郊",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "‘统兵出城御敌’，屯兵郊野",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "伐齐之役（拥昭之战）",
+      "relation": "导致",
+      "tail": "公子无亏之死",
+      "attributes": {
+        "time": "周襄王十年三月",
+        "description": "联军压境与内部政变双重压力致其败亡",
+        "chapter": 32
+      },
+      "chapter": 32
+    },
+    {
+      "head": "伐齐之役（拥昭之战）",
+      "relation": "引发",
+      "tail": "齐国政局稳定",
+      "attributes": {
+        "time": "周襄王十年三月后",
+        "description": "昭即位，高、国辅政，终结内乱",
+        "chapter": 32
+      },
+      "chapter": 32
+    }
+  ]
+}

@@ -1,0 +1,2150 @@
+{
+  "chapter": 5,
+  "chapter_name": "第五回",
+  "entities": [
+    {
+      "name": "郑庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "寤生",
+          "郑伯"
+        ],
+        "title": [
+          "卿士",
+          "郑国君主"
+        ],
+        "gender": "男",
+        "description": "郑武公之子，郑国第三代君主，以权谋深沉、治国强干著称；周平王、桓王两朝世袭卿士，执掌王室政务四十余年。",
+        "family": {
+          "father": "郑武公",
+          "mother": "姜氏",
+          "brother": "共叔段（叔段）",
+          "son": [
+            "世子忽",
+            "公子吕",
+            "高渠弥（臣非子）"
+          ],
+          "wife": null,
+          "grandson": "郑昭公（忽之子）"
+        },
+        "faction": "郑执政派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "寤生",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "郑庄公"
+        ],
+        "title": [
+          "卿士"
+        ],
+        "gender": "男",
+        "description": "郑庄公之名，取自‘逆生’（难产），见于其致卫桓公书信署名。",
+        "family": {
+          "father": "郑武公",
+          "mother": "姜氏",
+          "brother": "共叔段"
+        },
+        "faction": "郑执政派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "共叔段",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "叔段",
+          "京城太叔"
+        ],
+        "title": [
+          "京邑封君"
+        ],
+        "gender": "男",
+        "description": "郑武公次子，郑庄公之弟；受母姜氏溺爱，获封京邑，恃宠谋叛，袭郑失败后出奔共国，故称共叔段。",
+        "family": {
+          "father": "郑武公",
+          "mother": "姜氏",
+          "brother": "郑庄公（寤生）",
+          "son": "公孙滑"
+        },
+        "faction": "郑宗室内逆派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "公孙滑",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [],
+        "gender": "男",
+        "description": "共叔段之子；父败后奔卫，借卫师伐郑夺廪延，兵败复奔卫，终老于卫。",
+        "family": {
+          "father": "共叔段",
+          "uncle": "郑庄公",
+          "grandmother": "姜氏"
+        },
+        "faction": "郑宗室内逆派余裔",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "姜氏",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "国母姜氏",
+          "母姜氏"
+        ],
+        "title": [
+          "郑武公夫人",
+          "郑庄公之母"
+        ],
+        "gender": "女",
+        "description": "郑武公正妻，郑庄公与共叔段之母；因溺爱叔段致骨肉相残，后避居颍城，被庄公迎归奉养。",
+        "family": {
+          "husband": "郑武公",
+          "sons": [
+            "郑庄公",
+            "共叔段"
+          ],
+          "grandson": "公孙滑"
+        },
+        "faction": "郑宗室母族",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "卫桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "完"
+        ],
+        "title": [
+          "卫国君主"
+        ],
+        "gender": "男",
+        "description": "卫国第十三代君主；误信公孙滑之言助其伐郑，后读郑庄公书信知其非义，即撤兵谢罪。",
+        "family": {},
+        "faction": "卫国公室",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "完",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "卫桓公"
+        ],
+        "title": [
+          "卫国君主"
+        ],
+        "gender": "男",
+        "description": "卫桓公之名，见于其致郑庄公回信署名。",
+        "family": {},
+        "faction": "卫国公室",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "公子吕",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "郑国大夫"
+        ],
+        "gender": "男",
+        "description": "郑庄公重臣，献计修书卫侯、乘胜追击至卫郊；主张‘斩草留根，逢春再发’。",
+        "family": {},
+        "faction": "郑执政派核心",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "高渠弥",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "郑国大夫"
+        ],
+        "gender": "男",
+        "description": "郑庄公麾下大将，率二百乘战车争廪延；后建议废桓王立贤胤，被颍考叔谏止。",
+        "family": {},
+        "faction": "郑执政派鹰派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "石碏",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "卫国大夫"
+        ],
+        "gender": "男",
+        "description": "卫国贤臣，力主引咎谢罪、作书郑伯以退兵；以‘大义灭亲’闻名（本段未展开，但属其核心事迹背景）。",
+        "family": {
+          "son": "石厚"
+        },
+        "faction": "卫国稳健派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "州吁",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "卫国公子"
+        ],
+        "gender": "男",
+        "description": "卫桓公之弟，后弑兄自立；本段中主战，主张‘水来土掩’，与石碏政见对立。",
+        "family": {
+          "brother": "卫桓公"
+        },
+        "faction": "卫国少壮激进派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "周平王",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "周天子"
+        ],
+        "gender": "男",
+        "description": "东周第一代天子，倚重郑武公、郑庄公父子四十余年；晚年欲分政于虢公，引发周郑交质。",
+        "family": {
+          "son": "太子狐"
+        },
+        "faction": "周王室旧秩序维护者（后期动摇）",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "虢公忌父",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "虢公"
+        ],
+        "title": [
+          "虢国君主",
+          "王卿士（拟任）"
+        ],
+        "gender": "男",
+        "description": "虢国国君，周平王宠信之臣；平王欲托以政务，坚辞不受；桓王时重用，成为郑氏失势导火索。",
+        "family": {},
+        "faction": "周王室亲虢派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "太子狐",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "周太子"
+        ],
+        "gender": "男",
+        "description": "周平王之子；为释郑疑，赴郑为质；父崩后返周，哀痛而薨，未及嗣位。",
+        "family": {
+          "father": "周平王",
+          "son": "周桓王（林）"
+        },
+        "faction": "周王室储君",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "周桓王",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "林"
+        ],
+        "title": [
+          "周天子"
+        ],
+        "gender": "男",
+        "description": "周平王之孙，太子狐之子；父薨后嗣位；因父质郑而死，深忌郑伯，削其卿士之权，致周郑决裂。",
+        "family": {
+          "father": "太子狐",
+          "grandfather": "周平王"
+        },
+        "faction": "周王室集权改革派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "林",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "周桓王"
+        ],
+        "title": [
+          "周天子"
+        ],
+        "gender": "男",
+        "description": "周桓王之名，见于‘其子林嗣立，是为桓王’。",
+        "family": {
+          "father": "太子狐"
+        },
+        "faction": "周王室集权改革派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "周公黑肩",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "周王室卿士",
+          "摄政大臣"
+        ],
+        "gender": "男",
+        "description": "周王室重臣，平王崩后与郑庄公同摄朝政；劝桓王勿骤夺郑政，主张怀柔；后桓王仍执意用虢公。",
+        "family": {},
+        "faction": "周王室务实稳健派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "颍考叔",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "郑国大夫"
+        ],
+        "gender": "男",
+        "description": "郑国贤臣，以孝著称（颍考叔食舍肉典出他处）；本段谏庄公‘君臣之伦比于母子’，主张隐忍待机。",
+        "family": {},
+        "faction": "郑执政派德治派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "祭足",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "祭仲"
+        ],
+        "title": [
+          "郑国大夫"
+        ],
+        "gender": "男",
+        "description": "郑庄公首席谋臣；提出‘交质’折中方案；后率军割温、洛麦禾，以军事施压而不破底线。",
+        "family": {},
+        "faction": "郑执政派战略派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "郑国",
+      "type": "国家",
+      "attributes": {
+        "name": "郑国",
+        "ruler": "郑庄公",
+        "capital": "新郑",
+        "description": "西周分封姬姓诸侯国，始封君郑桓公；东周初为王室屏障，军事强盛，‘小霸’之始。",
+        "status": "诸侯强国",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "name": "卫国",
+        "ruler": "卫桓公",
+        "capital": "朝歌",
+        "description": "周初分封姬姓诸侯国，始封君康叔；地处中原要冲，与郑接壤，常卷入郑国内政。",
+        "status": "诸侯国",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "name": "周王室",
+        "ruler": [
+          "周平王",
+          "周桓王"
+        ],
+        "capital": "洛邑（成周）",
+        "description": "东周中央政权，王权衰微，依赖郑、晋等诸侯拱卫；本段核心舞台，周郑关系是主线。",
+        "status": "名义共主，实权旁落",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "虢国",
+      "type": "国家",
+      "attributes": {
+        "name": "虢国",
+        "ruler": "虢公忌父",
+        "capital": "上阳（南虢）或下阳（北虢）",
+        "description": "姬姓诸侯国，分南北二虢，为周王室近支屏藩；虢公为王室倚重之臣。",
+        "status": "王室亲信诸侯",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "京",
+      "type": "地点",
+      "attributes": {
+        "name": "京",
+        "type": "封邑",
+        "location": "郑国境内",
+        "description": "郑庄公封予共叔段的城邑，规模逾制，成为其叛乱基地。",
+        "significance": "叔段之乱策源地，礼制僭越象征",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "颍城",
+      "type": "地点",
+      "attributes": {
+        "name": "颍城",
+        "type": "城邑",
+        "location": "郑国境内",
+        "description": "姜氏因愧避居之地，后被郑庄公迎归奉养。",
+        "significance": "母子和解空间载体，孝道实践地",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "廪延",
+      "type": "地点",
+      "attributes": {
+        "name": "廪延",
+        "type": "边邑",
+        "location": "郑国北部边境",
+        "description": "郑国边防重镇，被公孙滑乘虚攻占，后为郑军收复。",
+        "significance": "郑卫冲突第一战场，暴露边备空虚",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "温",
+      "type": "地点",
+      "attributes": {
+        "name": "温",
+        "type": "畿内采邑",
+        "location": "周王畿内，洛邑东南",
+        "description": "周王室直辖领地，温大夫治所；郑军假借饥荒求粟不允，遂割其麦。",
+        "significance": "周郑军事摩擦首地，王权丧失对畿内控制之证",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "洛",
+      "type": "地点",
+      "attributes": {
+        "name": "洛",
+        "type": "地域统称（洛水流域）",
+        "location": "周王畿核心地带",
+        "description": "泛指洛水流域王畿腹地，郑军‘就食温、洛之间’即在此区域割麦。",
+        "significance": "王室根本之地遭侵，礼乐秩序崩塌标志",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "成周",
+      "type": "地点",
+      "attributes": {
+        "name": "成周",
+        "type": "都城",
+        "location": "洛邑东部",
+        "description": "周平王东迁后营建的新都，与王城并立，为政治中心；郑军割其郊外稻禾。",
+        "significance": "东周实际首都，郑军直抵其郊，王权威严扫地",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "洛京",
+      "type": "地点",
+      "attributes": {
+        "name": "洛京",
+        "type": "都城别称",
+        "location": "洛邑",
+        "description": "即洛邑，周王室都城，桓王理政之所。",
+        "significance": "周郑交质与后续冲突的决策中枢",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "周郑交质",
+      "type": "事件",
+      "attributes": {
+        "name": "周郑交质",
+        "time": "周平王晚年，距其崩前数年",
+        "location": [
+          "洛邑",
+          "新郑"
+        ],
+        "participants": [
+          "周平王",
+          "郑庄公",
+          "太子狐",
+          "世子忽"
+        ],
+        "cause": "平王欲分政于虢公，郑庄公疑惧，以辞政相胁",
+        "process": "平王提议太子狐质郑→庄公拒→群臣议定‘君臣交质’→忽先质周，狐后质郑",
+        "result": "表面释疑，实则君臣名分倒置，‘腹心手足本无私，一体相猜事可嗤’",
+        "significance": "史官定论‘君臣之分，至此尽废矣’，东周王权衰微之标志性事件",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "郑卫廪延之战",
+      "type": "事件",
+      "attributes": {
+        "name": "郑卫廪延之战",
+        "time": "郑庄公在位中期",
+        "location": "廪延",
+        "participants": [
+          "郑庄公",
+          "公孙滑",
+          "卫桓公",
+          "公子吕",
+          "高渠弥",
+          "石碏",
+          "州吁"
+        ],
+        "cause": "公孙滑借卫师伐郑，以报父仇、争继承权",
+        "process": "滑攻廪延→郑遣高渠弥争之→卫撤兵→滑弃廪延奔卫→公子吕追至卫郊",
+        "result": "郑收复廪延，公孙滑流亡卫国，卫郑短暂交恶后修好",
+        "significance": "郑国成功平定宗室内乱余波，巩固边疆；卫国首次在郑事务中退让",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "郑割温洛麦禾",
+      "type": "事件",
+      "attributes": {
+        "name": "郑割温洛麦禾",
+        "time": "周桓王即位初期，秋七月前后",
+        "location": [
+          "温",
+          "洛",
+          "成周郊外"
+        ],
+        "participants": [
+          "郑庄公",
+          "祭足",
+          "温大夫",
+          "周桓王",
+          "周公黑肩"
+        ],
+        "cause": "桓王削郑卿士之权，庄公愤而以军事示威",
+        "process": "祭足托饥荒求粟→温大夫拒→郑军割麦→三月后割成周稻禾→文书奏闻桓王",
+        "result": "桓王怒而欲问罪，周公黑肩劝止，仅令边防提防",
+        "significance": "郑以‘非战争行动’挑战王权底线，开创春秋‘礼乐征伐自诸侯出’先例",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "卿士",
+      "type": "官职",
+      "attributes": {
+        "name": "卿士",
+        "rank": "王室最高行政长官（相当于宰相）",
+        "duties": "总领周王室政务，辅佐天子，协调诸侯",
+        "holder": [
+          "郑武公",
+          "郑庄公",
+          "虢公忌父（拟任）"
+        ],
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "世子",
+      "type": "官职",
+      "attributes": {
+        "name": "世子",
+        "rank": "诸侯国储君，地位仅次于国君",
+        "duties": "监国、外交、承嗣",
+        "holder": [
+          "忽（郑世子）",
+          "狐（周太子）"
+        ],
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "大夫",
+        "rank": "诸侯国高级官员（卿之下）",
+        "duties": "分掌军政、外交、内务",
+        "holder": [
+          "公子吕",
+          "高渠弥",
+          "石碏",
+          "祭足",
+          "州吁（公子兼大夫）",
+          "温大夫"
+        ],
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "太子",
+      "type": "官职",
+      "attributes": {
+        "name": "太子",
+        "rank": "周王室储君，最高爵位",
+        "duties": "监国、质于他国、嗣位",
+        "holder": [
+          "狐"
+        ],
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "公子忽",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "世子忽"
+        ],
+        "title": "郑国世子",
+        "gender": "男",
+        "description": "郑庄公长子，以志节自立著称，拒婚齐女，主张自强不倚婚姻。",
+        "family": {
+          "father": "郑庄公",
+          "mother": "未知"
+        },
+        "faction": "郑国宗室正统派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "齐僖公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "齐侯"
+        ],
+        "title": "齐国君主",
+        "gender": "男",
+        "description": "齐国第十三任君主，推行睦邻外交，与郑结盟，主动为女求婚。",
+        "family": {
+          "daughter": "齐女（未具名）"
+        },
+        "faction": "齐国亲郑派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "石厚",
+      "type": "人物",
+      "attributes": {
+        "title": "卫国上大夫",
+        "gender": "男",
+        "description": "石碏之子，与州吁交厚，参与弑君，助其篡位，后同被诛。",
+        "family": {
+          "father": "石碏",
+          "friend": [
+            "州吁"
+          ]
+        },
+        "faction": "州吁集团核心",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "庄姜",
+      "type": "人物",
+      "attributes": {
+        "title": "卫庄公夫人",
+        "gender": "女",
+        "description": "齐东宫得臣之妹，貌美无子，抚育戴妫之子完（即卫桓公）为己子，贤德不妒。",
+        "family": {
+          "brother": "齐东宫得臣",
+          "husband": "卫庄公",
+          "adopted_son": "卫桓公"
+        },
+        "faction": "卫国宗法正统维护者",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "厉妫",
+      "type": "人物",
+      "attributes": {
+        "title": "卫庄公次妃",
+        "gender": "女",
+        "description": "陈国之女，未生育。",
+        "family": {
+          "sister": "戴妫",
+          "husband": "卫庄公"
+        },
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "戴妫",
+      "type": "人物",
+      "attributes": {
+        "title": "卫庄公次妃之妹、媵妾",
+        "gender": "女",
+        "description": "随姊厉妫嫁卫，生子完（桓公）、晋。",
+        "family": {
+          "sister": "厉妫",
+          "husband": "卫庄公",
+          "sons": [
+            "卫桓公",
+            "晋"
+          ]
+        },
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "公子晋",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "晋"
+        ],
+        "title": "卫国公子",
+        "gender": "男",
+        "description": "戴妫之子，卫桓公之弟，桓公被弑后逃奔邢国。",
+        "family": {
+          "mother": "戴妫",
+          "brother": [
+            "卫桓公",
+            "州吁"
+          ]
+        },
+        "faction": "卫国流亡宗室",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "宋殇公",
+      "type": "人物",
+      "attributes": {
+        "title": "宋国君主",
+        "gender": "男",
+        "description": "宋国第十五任君主，忌惮流亡郑国的公子冯，受卫使宁翊蛊惑出兵伐郑。",
+        "family": {
+          "uncle": "宋穆公",
+          "cousin": "公子冯"
+        },
+        "faction": "宋国守成防变派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "孔父嘉",
+      "type": "人物",
+      "attributes": {
+        "title": "宋国大司马",
+        "gender": "男",
+        "description": "殷汤王后裔，正直无私，力谏宋殇公勿信卫使，反对伐郑，谏言不纳。",
+        "family": {
+          "ancestry": "殷汤王"
+        },
+        "faction": "宋国忠谏派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "宁翊",
+      "type": "人物",
+      "attributes": {
+        "title": "卫国使臣",
+        "gender": "男",
+        "description": "中牟人，口才出众，受州吁派遣赴宋游说，以‘除心腹患’之辞说服宋殇公出兵。",
+        "family": {},
+        "faction": "州吁集团外交干才",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "公子翚",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "羽父"
+        ],
+        "title": "鲁国公子、权臣",
+        "gender": "男",
+        "description": "鲁国实权人物，掌控兵权，贪卫重赂，擅自发兵会伐郑，架空鲁隐公。",
+        "family": {
+          "ruler": "鲁隐公"
+        },
+        "faction": "鲁国军阀派",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "name": "齐",
+        "ruler": "齐僖公",
+        "capital": "临淄",
+        "description": "姜姓诸侯国，东方大国，重视外交结盟。",
+        "status": "独立诸侯国",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "name": "宋",
+        "ruler": "宋殇公",
+        "capital": "商丘",
+        "description": "子姓诸侯国，奉殷商正朔，爵位尊崇，忌公子冯而卷入伐郑。",
+        "status": "参与伐郑联盟国",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "name": "鲁",
+        "ruler": "鲁隐公",
+        "capital": "曲阜",
+        "description": "姬姓诸侯国，周礼重镇，但此时军权旁落于公子翚。",
+        "status": "被权臣裹挟参战国",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "陈国",
+      "type": "国家",
+      "attributes": {
+        "name": "陈",
+        "ruler": "陈桓公（推断）",
+        "capital": "宛丘",
+        "description": "妫姓诸侯国，与郑无深仇，应卫邀被动参战。",
+        "status": "联盟附庸国",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "蔡国",
+      "type": "国家",
+      "attributes": {
+        "name": "蔡",
+        "ruler": "蔡桓侯（推断）",
+        "capital": "上蔡",
+        "description": "姬姓诸侯国，地理邻近，随陈、卫行动。",
+        "status": "联盟附庸国",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "邢国",
+      "type": "国家",
+      "attributes": {
+        "name": "邢",
+        "ruler": "邢侯（未具名）",
+        "capital": "邢台",
+        "description": "姬姓诸侯国，收容卫公子晋流亡。",
+        "status": "中立庇护国",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "石门",
+      "type": "地点",
+      "attributes": {
+        "name": "石门",
+        "type": "关隘/会盟地",
+        "location": "卫国境内，今河南郑州西北",
+        "description": "郑庄公与齐僖公歃血为盟之地，标志郑齐同盟建立。",
+        "significance": "春秋早期重要外交节点，奠定郑齐联合格局",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "长葛",
+      "type": "地点",
+      "attributes": {
+        "name": "长葛",
+        "type": "城邑",
+        "location": "郑国境内，今河南长葛东北",
+        "description": "郑国属邑，郑庄公为解宋兵之围，将公子冯安置于此。",
+        "significance": "郑国战略缓冲地，用以离间宋卫联盟",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "朝歌",
+      "type": "地点",
+      "attributes": {
+        "name": "朝歌",
+        "type": "都城",
+        "location": "卫国核心区域，今河南淇县",
+        "description": "卫国都城，州吁弑君及短暂执政之地。",
+        "significance": "卫国政治中心，政变发生地",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "西门",
+      "type": "地点",
+      "attributes": {
+        "name": "西门",
+        "type": "城门/行馆",
+        "location": "卫国都城朝歌西门",
+        "description": "州吁设宴伏兵弑卫桓公之处。",
+        "significance": "卫国内乱关键空间坐标",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "东门",
+      "type": "地点",
+      "attributes": {
+        "name": "东门",
+        "type": "城门",
+        "location": "郑国都城新郑东门",
+        "description": "郑公子吕诈败诱敌、石厚刈禾劳军之地。",
+        "significance": "五国伐郑军事对峙前沿",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "石门之盟",
+      "type": "事件",
+      "attributes": {
+        "name": "石门之盟",
+        "time": "周桓王元年之前（约前720年）",
+        "location": "石门",
+        "participants": [
+          "郑庄公",
+          "齐僖公"
+        ],
+        "cause": "郑欲联齐制衡他国，齐欲拓展东方影响力",
+        "process": "二君相见，歃血订盟，约为兄弟，约定有事相偕",
+        "result": "确立郑齐同盟关系，为后续外交互动奠基",
+        "significance": "春秋首例明确记载的诸侯双边盟誓，打破周初分封单向朝贡模式",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "州吁弑君",
+      "type": "事件",
+      "attributes": {
+        "name": "州吁弑君",
+        "time": "周桓王元年春三月戊申（前719年3月）",
+        "location": "卫国西门行馆",
+        "participants": [
+          "州吁",
+          "石厚",
+          "卫桓公",
+          "从驾诸臣"
+        ],
+        "cause": "州吁素好弄兵、骄奢失教；卫桓公懦弱失威；石厚献策夺权",
+        "process": "州吁设饯于西门，伏甲士五百；酒至半巡，佯坠盏，趁桓公命更斟之际，绕后刺杀；石厚率甲士胁迫群臣降顺",
+        "result": "卫桓公被杀；州吁自立为君；公子晋奔邢；石厚拜上大夫",
+        "significance": "春秋首起公然弑君篡位事件，开启诸侯国内乱连锁反应",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "五国伐郑",
+      "type": "事件",
+      "attributes": {
+        "name": "五国伐郑",
+        "time": "周桓王元年（前719年）夏",
+        "location": "郑国东门",
+        "participants": [
+          "卫州吁",
+          "宋殇公",
+          "鲁公子翚",
+          "陈桓公",
+          "蔡桓侯"
+        ],
+        "cause": "州吁欲立威压众、洗雪‘先君之耻’；宋忌公子冯；鲁贪赂；陈蔡盲从",
+        "process": "卫遣使说动宋、鲁、陈、蔡；宋为盟主；五国甲车1300乘围郑东门；郑庄公施反间计：送公子冯居长葛，诱宋移兵；公子吕诈败，州吁班师",
+        "result": "五国联军瓦解；州吁威信未立；卫国内变加速（石碏定计）",
+        "significance": "春秋首次多国联合军事行动，暴露周代国际体系崩溃与霸权真空",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "石碏定计",
+      "type": "事件",
+      "attributes": {
+        "name": "石碏定计",
+        "time": "州吁弑君后数月内（前719年）",
+        "location": "卫国朝歌",
+        "participants": [
+          "石碏",
+          "陈国"
+        ],
+        "cause": "州吁失道寡助，石碏忠于周室与卫嗣统",
+        "process": "石碏假意献策，使州吁遣石厚赴陈请援；密告陈桓公‘二逆’罪状；陈拘石厚，石碏遣使就地诛杀二逆",
+        "result": "州吁、石厚被杀；卫国立公子晋（后为宣公）；石碏‘大义灭亲’载入史册",
+        "significance": "儒家忠义典范事件，确立‘大义高于私亲’政治伦理",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "上大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "上大夫",
+        "rank": "卿级高位",
+        "duties": "辅佐国君处理军政要务，位在卿之下、大夫之上",
+        "holder": [
+          "石厚"
+        ],
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "大司马",
+      "type": "官职",
+      "attributes": {
+        "name": "大司马",
+        "rank": "最高军事长官（宋国三公之一）",
+        "duties": "掌邦政、统六师、主征伐",
+        "holder": [
+          "孔父嘉"
+        ],
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "短剑",
+      "type": "物品",
+      "attributes": {
+        "name": "短剑",
+        "type": "兵器",
+        "description": "州吁用于刺杀卫桓公的贴身武器，刃透于胸致其当场身亡。",
+        "owner": "州吁",
+        "significance": "弑君工具，象征礼乐崩坏与暴力夺权常态化",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "name": "金盏",
+      "type": "物品",
+      "attributes": {
+        "name": "金盏",
+        "type": "礼器/酒器",
+        "description": "州吁敬酒所用青铜酒杯，坠地为刺杀创造时机。",
+        "owner": "州吁（临时使用）",
+        "significance": "礼仪道具异化为阴谋媒介，凸显‘礼’之虚饰性",
+        "first_chapter": 5,
+        "chapter": 5
+      },
+      "chapter": 5
+    }
+  ],
+  "relations": [
+    {
+      "head": "郑庄公",
+      "relation": "父子",
+      "tail": "郑武公",
+      "attributes": {
+        "description": "原文‘念先人世守’‘先君武公遗体’明示父子关系",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "母子",
+      "tail": "姜氏",
+      "attributes": {
+        "description": "原文‘母姜氏’‘乞念先君武公遗体’确认母子",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "兄弟",
+      "tail": "共叔段",
+      "attributes": {
+        "description": "原文‘骨肉相残’‘叔段之不恭’‘逆弟’明示兄弟",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "共叔段",
+      "relation": "父子",
+      "tail": "公孙滑",
+      "attributes": {
+        "description": "原文‘叔段之逆’‘滑昧父之非’‘逆弟止此一子’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "姜氏",
+      "relation": "母子",
+      "tail": "共叔段",
+      "attributes": {
+        "description": "原文‘母姜氏，以溺爱叔段之故’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "卫桓公",
+      "relation": "君臣",
+      "tail": "石碏",
+      "attributes": {
+        "description": "原文‘大夫石碏奏曰’，石碏为卫臣",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "卫桓公",
+      "relation": "君臣",
+      "tail": "州吁",
+      "attributes": {
+        "description": "原文‘公子州吁进曰’，州吁为卫桓公之弟兼臣",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "周平王",
+      "relation": "君臣",
+      "tail": "郑庄公",
+      "attributes": {
+        "description": "原文‘郑侯父子秉政有年’‘卿士之爵’明示君臣",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "周平王",
+      "relation": "君臣",
+      "tail": "虢公忌父",
+      "attributes": {
+        "description": "原文‘虢公忌父来朝’‘欲卿权理政务’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "周平王",
+      "relation": "父子",
+      "tail": "太子狐",
+      "attributes": {
+        "description": "原文‘命太子狐，为质于郑’‘太子狐痛父之死’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "太子狐",
+      "relation": "父子",
+      "tail": "周桓王",
+      "attributes": {
+        "description": "原文‘其子林嗣立，是为桓王’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "description": "原文‘父子相继秉政’‘卿士之爵’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "虢公忌父",
+      "relation": "任职于",
+      "tail": "虢国",
+      "attributes": {
+        "description": "原文‘虢公忌父’‘退归本国’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "卫桓公",
+      "relation": "任职于",
+      "tail": "卫国",
+      "attributes": {
+        "description": "全文称‘卫侯’‘卫桓公’，即卫国君主",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "辅佐",
+      "tail": "周平王",
+      "attributes": {
+        "description": "原文‘父子相继秉政’‘四十余年，君臣相得’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "辅佐",
+      "tail": "周桓王",
+      "attributes": {
+        "description": "原文‘平王崩，郑伯与周公黑肩同摄朝政’，摄政即辅佐新君",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "祭足",
+      "relation": "辅佐",
+      "tail": "郑庄公",
+      "attributes": {
+        "description": "原文‘大夫祭足曰’‘庄公准奏’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "高渠弥",
+      "relation": "辅佐",
+      "tail": "郑庄公",
+      "attributes": {
+        "description": "原文‘命大夫高渠弥出车二百乘’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "石碏",
+      "relation": "辅佐",
+      "tail": "卫桓公",
+      "attributes": {
+        "description": "原文‘大夫石碏奏曰’‘卫侯曰：卿言是也’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "公子吕",
+      "relation": "辅佐",
+      "tail": "郑庄公",
+      "attributes": {
+        "description": "原文‘问计于群臣。公子吕曰’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "颍考叔",
+      "relation": "辅佐",
+      "tail": "郑庄公",
+      "attributes": {
+        "description": "原文‘颍考叔曰：不可！’庄公听其谏",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "周平王",
+      "relation": "冤杀",
+      "tail": "无（本段未发生冤杀）",
+      "attributes": {
+        "description": "本段无冤杀行为，关系不成立",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "周桓王",
+      "relation": "流放",
+      "tail": "无（本段未流放）",
+      "attributes": {
+        "description": "本段无流放行为，关系不成立",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "朋友",
+      "tail": "无明确朋友",
+      "attributes": {
+        "description": "文本未记载郑庄公私人友谊，关系不成立",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "敌对",
+      "tail": "共叔段",
+      "attributes": {
+        "description": "原文‘骨肉相残’‘不得不除’，明确敌对",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "敌对",
+      "tail": "公孙滑",
+      "attributes": {
+        "description": "原文‘逆滑’‘不战而擒’，军事敌对",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "敌对",
+      "tail": "卫桓公",
+      "attributes": {
+        "description": "廪延之战、割麦事件构成事实敌对，虽未宣战",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "卫桓公",
+      "relation": "同盟",
+      "tail": "公孙滑",
+      "attributes": {
+        "description": "原文‘起兵助滑’‘助逆’，军事同盟",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "同盟",
+      "tail": "周平王",
+      "attributes": {
+        "description": "前期‘君臣相得’，共同执政，属政治同盟",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "出生于",
+      "tail": "新郑",
+      "attributes": {
+        "description": "郑国都城，庄公为郑君，当生于国都；虽未明言，属合理推断",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "共叔段",
+      "relation": "出生于",
+      "tail": "新郑",
+      "attributes": {
+        "description": "郑国公子，当生于国都",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "姜氏",
+      "relation": "居住于",
+      "tail": "颍城",
+      "attributes": {
+        "description": "原文‘避居颍城’‘已自迎归’，曾长期居住",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "公孙滑",
+      "relation": "居住于",
+      "tail": "卫国",
+      "attributes": {
+        "description": "原文‘奔投大国’‘仍奔卫国’‘老死于卫’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "周平王",
+      "relation": "居住于",
+      "tail": "洛京",
+      "attributes": {
+        "description": "东周天子居洛邑，即洛京",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "周桓王",
+      "relation": "居住于",
+      "tail": "洛京",
+      "attributes": {
+        "description": "继位于洛京，‘到周而薨’即返洛京",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "居住于",
+      "tail": "新郑",
+      "attributes": {
+        "description": "郑国君主，都城即居所",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑卫廪延之战",
+      "relation": "发生于",
+      "tail": "廪延",
+      "attributes": {
+        "description": "原文‘攻下了廪延’‘来争廪延’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "周郑交质",
+      "relation": "发生于",
+      "tail": "洛京",
+      "attributes": {
+        "description": "质子交换在周都进行，‘如周’‘为质于郑’双向",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑割温洛麦禾",
+      "relation": "发生于",
+      "tail": "温",
+      "attributes": {
+        "description": "原文‘向温大夫求粟’‘割取田中之麦’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑割温洛麦禾",
+      "relation": "发生于",
+      "tail": "成周",
+      "attributes": {
+        "description": "原文‘巡至成周地方’‘成周郊外，稻禾一空’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "参与",
+      "tail": "周郑交质",
+      "attributes": {
+        "description": "核心当事人，主导谈判与执行",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "周平王",
+      "relation": "参与",
+      "tail": "周郑交质",
+      "attributes": {
+        "description": "发起者与签署方",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "太子狐",
+      "relation": "参与",
+      "tail": "周郑交质",
+      "attributes": {
+        "description": "作为质子赴郑",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "世子忽",
+      "relation": "参与",
+      "tail": "周郑交质",
+      "attributes": {
+        "description": "作为质子先赴周",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "参与",
+      "tail": "郑卫廪延之战",
+      "attributes": {
+        "description": "最高决策与指挥者",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "公孙滑",
+      "relation": "参与",
+      "tail": "郑卫廪延之战",
+      "attributes": {
+        "description": "进攻方主帅",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "卫桓公",
+      "relation": "参与",
+      "tail": "郑卫廪延之战",
+      "attributes": {
+        "description": "出兵支持公孙滑，后撤军",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "祭足",
+      "relation": "参与",
+      "tail": "郑割温洛麦禾",
+      "attributes": {
+        "description": "执行者与前线指挥",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "周桓王",
+      "relation": "参与",
+      "tail": "郑割温洛麦禾",
+      "attributes": {
+        "description": "事件应对者，‘大怒’‘欲兴兵’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "周郑交质",
+      "relation": "导致",
+      "tail": "君臣名分废弛",
+      "attributes": {
+        "description": "史官明断‘君臣之分，至此尽废矣’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "周桓王削郑权",
+      "relation": "引发",
+      "tail": "郑割温洛麦禾",
+      "attributes": {
+        "description": "原文‘桓王早朝谓郑伯曰…庄公遂忿忿出朝’，直接因果",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑割温洛麦禾",
+      "relation": "导致",
+      "tail": "周王室威信扫地",
+      "attributes": {
+        "description": "史论‘王纲从此遂陵夷’，诗评‘王纲陵夷’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "父子",
+      "tail": "公子忽",
+      "attributes": {
+        "time": "",
+        "description": "郑庄公为父，公子忽为其长子",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "齐僖公",
+      "relation": "父",
+      "tail": "齐女",
+      "attributes": {
+        "time": "",
+        "description": "僖公称‘吾有爱女’",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "卫桓公",
+      "relation": "养父子",
+      "tail": "庄姜",
+      "attributes": {
+        "time": "",
+        "description": "庄姜‘育完为己子’，完即桓公",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "卫桓公",
+      "relation": "母子",
+      "tail": "戴妫",
+      "attributes": {
+        "time": "",
+        "description": "戴妫生子曰完，曰晋；完即桓公",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "州吁",
+      "relation": "母子",
+      "tail": "宫女",
+      "attributes": {
+        "time": "",
+        "description": "庄公嬖幸宫女生州吁",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "州吁",
+      "relation": "兄弟",
+      "tail": "卫桓公",
+      "attributes": {
+        "time": "",
+        "description": "同父异母兄弟",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "州吁",
+      "relation": "兄弟",
+      "tail": "公子晋",
+      "attributes": {
+        "time": "",
+        "description": "同父异母兄弟",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "石碏",
+      "relation": "父子",
+      "tail": "石厚",
+      "attributes": {
+        "time": "",
+        "description": "石碏之子石厚与州吁交好",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "州吁",
+      "relation": "冤杀",
+      "tail": "卫桓公",
+      "attributes": {
+        "time": "周桓王元年春三月戊申",
+        "description": "州吁袖出短剑从后刺之，刃透于胸而薨",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "石厚",
+      "relation": "参与",
+      "tail": "州吁弑君",
+      "attributes": {
+        "time": "周桓王元年春三月戊申",
+        "description": "石厚领五百甲士伏于西门外，围公馆胁众",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "郑庄公为郑国君主",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "齐僖公",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "",
+        "description": "齐僖公为齐国君主",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "宋殇公",
+      "relation": "任职于",
+      "tail": "宋国",
+      "attributes": {
+        "time": "",
+        "description": "宋殇公为宋国君主",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "孔父嘉",
+      "relation": "任职于",
+      "tail": "宋国",
+      "attributes": {
+        "time": "",
+        "description": "孔父嘉为宋国大司马",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "石厚",
+      "relation": "任职于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "弑君后",
+        "description": "州吁拜石厚为上大夫",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "州吁",
+      "relation": "任职于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "周桓王元年春三月戊申",
+        "description": "弑君后自立为君",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "公子晋",
+      "relation": "流放",
+      "tail": "邢国",
+      "attributes": {
+        "time": "州吁弑君后",
+        "description": "桓公之弟晋逃奔邢国",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "同盟",
+      "tail": "齐僖公",
+      "attributes": {
+        "time": "石门之盟时",
+        "description": "二君歃血订盟，约为兄弟，有事相偕",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "州吁",
+      "relation": "敌对",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "五国伐郑期间",
+        "description": "州吁以郑为伐，郑庄公设谋破之",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "宋殇公",
+      "relation": "敌对",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "五国伐郑期间",
+        "description": "宋为盟主伐郑，因忌公子冯",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "公子翚",
+      "relation": "敌对",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "五国伐郑期间",
+        "description": "鲁公子翚贪赂伐郑",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "辅佐",
+      "tail": "公子忽",
+      "attributes": {
+        "time": "",
+        "description": "庄公向世子忽言齐婚事，期其承嗣",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "石碏",
+      "relation": "辅佐",
+      "tail": "卫庄公",
+      "attributes": {
+        "time": "卫庄公在位时",
+        "description": "石碏谏庄公教子以义方",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "石碏",
+      "relation": "冤杀",
+      "tail": "石厚",
+      "attributes": {
+        "time": "石碏定计后",
+        "description": "石碏密令陈国诛杀亲生儿子石厚",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "公子忽",
+      "relation": "拒绝婚约",
+      "tail": "齐僖公之女",
+      "attributes": {
+        "time": "郑庄公返国后",
+        "description": "忽以‘大小不伦’‘丈夫志在自立’辞婚",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "州吁",
+      "relation": "发生于",
+      "tail": "西门",
+      "attributes": {
+        "time": "周桓王元年春三月戊申",
+        "description": "弑君事件发生于卫都西门行馆",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "五国伐郑",
+      "relation": "发生于",
+      "tail": "东门",
+      "attributes": {
+        "time": "前719年夏",
+        "description": "五国围郑东门",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "公子冯",
+      "relation": "居住于",
+      "tail": "长葛",
+      "attributes": {
+        "time": "五国伐郑期间",
+        "description": "郑庄公令瑕叔盈护送公子冯往长葛",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "州吁",
+      "relation": "出生于",
+      "tail": "朝歌",
+      "attributes": {
+        "time": "",
+        "description": "州吁为卫庄公之子，生于卫都朝歌",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "卫桓公",
+      "relation": "出生于",
+      "tail": "朝歌",
+      "attributes": {
+        "time": "",
+        "description": "卫桓公为卫庄公之子，生于卫都朝歌",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "石门之盟",
+      "relation": "发生于",
+      "tail": "石门",
+      "attributes": {
+        "time": "前720年左右",
+        "description": "郑齐会盟于石门",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "州吁弑君",
+      "relation": "导致",
+      "tail": "五国伐郑",
+      "attributes": {
+        "time": "",
+        "description": "州吁为立威压众，遂起伐郑之议",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "五国伐郑",
+      "relation": "引发",
+      "tail": "石碏定计",
+      "attributes": {
+        "time": "",
+        "description": "州吁失道，石碏决意清君侧",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "宁翊",
+      "relation": "出使",
+      "tail": "宋国",
+      "attributes": {
+        "time": "州吁即位三日后",
+        "description": "宁翊如宋请兵，成功说服宋殇公",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "公子翚",
+      "relation": "出使",
+      "tail": "卫国",
+      "attributes": {
+        "time": "卫遣使后",
+        "description": "鲁公子翚接卫重赂，发兵来会",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "郑庄公",
+      "relation": "参与",
+      "tail": "石门之盟",
+      "attributes": {
+        "time": "前720年左右",
+        "description": "郑庄公赴石门与齐僖公盟",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "齐僖公",
+      "relation": "参与",
+      "tail": "石门之盟",
+      "attributes": {
+        "time": "前720年左右",
+        "description": "齐僖公遣使约郑，亲赴石门",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "州吁",
+      "relation": "参与",
+      "tail": "五国伐郑",
+      "attributes": {
+        "time": "前719年夏",
+        "description": "州吁为盟军发起者与卫军统帅",
+        "chapter": 5
+      },
+      "chapter": 5
+    },
+    {
+      "head": "宋殇公",
+      "relation": "参与",
+      "tail": "五国伐郑",
+      "attributes": {
+        "time": "前719年夏",
+        "description": "宋为盟主，出兵伐郑",
+        "chapter": 5
+      },
+      "chapter": 5
+    }
+  ]
+}

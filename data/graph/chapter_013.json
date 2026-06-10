@@ -1,0 +1,2067 @@
+{
+  "chapter": 13,
+  "chapter_name": "第十三回",
+  "entities": [
+    {
+      "name": "鲁桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国国君",
+        "gender": "男",
+        "description": "鲁国第十五任君主，姬姓，名允，谥号桓公。奉周王命赴齐议婚，被齐襄公指使公子彭生弑杀于返程车中。",
+        "family": {
+          "配偶": "文姜",
+          "子": [
+            "鲁庄公（姬同）"
+          ],
+          "兄弟": [],
+          "父": "",
+          "母": ""
+        },
+        "faction": "鲁国公室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "文姜",
+      "type": "人物",
+      "attributes": {
+        "alias": "姜氏",
+        "title": "鲁国夫人",
+        "gender": "女",
+        "description": "齐僖公之女，鲁桓公夫人，齐襄公同父异母妹。与齐襄公私通，致鲁桓公疑而见弑；后留居齐、禚、祝邱等地，终老不归鲁宫。",
+        "family": {
+          "父": "齐僖公",
+          "兄": [
+            "齐襄公"
+          ],
+          "夫": "鲁桓公",
+          "子": [
+            "鲁庄公（姬同）"
+          ]
+        },
+        "faction": "",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "齐襄公",
+      "type": "人物",
+      "attributes": {
+        "alias": "诸儿",
+        "title": "齐国国君",
+        "gender": "男",
+        "description": "齐国第十四任君主，姜姓，名诸儿，齐僖公之子，文姜之兄。与文姜乱伦，惧鲁桓公泄密，遣公子彭生弑之于牛山返程车中。",
+        "family": {
+          "父": "齐僖公",
+          "妹": [
+            "文姜"
+          ],
+          "子": [],
+          "兄弟": []
+        },
+        "faction": "齐国公室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "鲁庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": "姬同",
+        "title": "鲁国国君",
+        "gender": "男",
+        "description": "鲁桓公与文姜之子，名同，继位时年幼，由申繻等辅政。在位期间处理父丧、母辱、齐婚三耻，以礼法权衡应对。",
+        "family": {
+          "父": "鲁桓公",
+          "母": "文姜",
+          "兄": [],
+          "弟": [
+            "公子庆父",
+            "公子牙",
+            "季友"
+          ]
+        },
+        "faction": "鲁国公室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "申繻",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国大夫",
+        "gender": "男",
+        "description": "鲁桓公、鲁庄公两朝重臣，谏阻桓公携文姜赴齐，后辅佐庄公理政，荐施伯为上士。",
+        "family": {},
+        "faction": "鲁国卿族",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "施伯",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国上士",
+        "gender": "男",
+        "description": "鲁国谋士，智识深远，献策‘三耻’化解之法，助庄公以礼法周旋于周、齐之间。",
+        "family": {},
+        "faction": "鲁国卿族",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "公子彭生",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国公子",
+        "gender": "男",
+        "description": "齐襄公之族侄（或宗室），受命于牛山宴后挟杀鲁桓公于车中；后被齐襄公嫁罪斩于市曹。",
+        "family": {},
+        "faction": "齐国公室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "石之纷如",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国力士",
+        "gender": "男",
+        "description": "齐襄公心腹，奉命尾随监视文姜出宫后与鲁桓公对话，密报角口情形。",
+        "family": {},
+        "faction": "齐国近侍",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "颛孙生",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国大夫",
+        "gender": "男",
+        "description": "鲁庄公时使臣，奉命至周请迎王姬，并赴齐迎回文姜。",
+        "family": {},
+        "faction": "鲁国卿族",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "周庄王",
+      "type": "人物",
+      "attributes": {
+        "alias": "姬佗",
+        "title": "周天子",
+        "gender": "男",
+        "description": "东周第七代天子，命鲁桓公主婚王姬与齐襄公，后赐命于鲁桓公（追命），并遣荣叔赴鲁锡命。",
+        "family": {
+          "弟": [
+            "王子克"
+          ]
+        },
+        "faction": "周王室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "王子克",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "周王子",
+        "gender": "男",
+        "description": "周庄王之弟，先王宠子，受周公黑肩托孤，图谋作乱夺位，事泄奔燕。",
+        "family": {
+          "兄": "周庄王"
+        },
+        "faction": "周王室支系",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "周公黑肩",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "周王室卿士",
+        "gender": "男",
+        "description": "周朝世袭公爵，受先王托孤辅佐王子克，被周庄王疑有异心，密谋作乱事泄被杀。",
+        "family": {},
+        "faction": "周王室卿族",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "荣叔",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "周王室大夫",
+        "gender": "男",
+        "description": "周庄王所遣使臣，赴鲁赐桓公追命，授黻冕圭璧。",
+        "family": {},
+        "faction": "周王室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "辛伯",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "周王室大夫",
+        "gender": "男",
+        "description": "告发周公黑肩与王子克谋逆之谋，助周庄王平乱。",
+        "family": {},
+        "faction": "周王室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "祭足",
+      "type": "人物",
+      "attributes": {
+        "alias": "祭仲",
+        "title": "郑国上卿",
+        "gender": "男",
+        "description": "郑国执政大臣，曾来齐国聘问，适逢高渠弥弑昭公立子亹，引发齐襄公震怒。",
+        "family": {},
+        "faction": "郑国卿族",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "高渠弥",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "郑国大夫",
+        "gender": "男",
+        "description": "弑郑昭公，拥立子亹为君，此举激怒齐襄公，欲兴兵讨伐。",
+        "family": {},
+        "faction": "郑国卿族",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "子亹",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "郑国国君（未正式即位）",
+        "gender": "男",
+        "description": "郑昭公之弟，被高渠弥弑兄后拥立，未得诸侯公认，旋即遭齐襄公诛杀。",
+        "family": {
+          "兄": "郑昭公"
+        },
+        "faction": "郑国公室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "连氏",
+      "type": "人物",
+      "attributes": {
+        "alias": "连妃",
+        "title": "齐国偏宫",
+        "gender": "女",
+        "description": "齐襄公偏妃，大夫连称之从妹，失宠，未与文姜同席。",
+        "family": {
+          "堂兄": "连称"
+        },
+        "faction": "齐国后宫",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "连称",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "连妃之堂兄。",
+        "family": {
+          "堂妹": "连氏"
+        },
+        "faction": "齐国卿族",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "公子庆父",
+      "type": "人物",
+      "attributes": {
+        "alias": "孟",
+        "title": "鲁国公子",
+        "gender": "男",
+        "description": "鲁桓公庶长子，鲁庄公庶兄，主张伐齐复仇，后为‘三桓’之孟孙氏始祖。",
+        "family": {
+          "父": "鲁桓公",
+          "弟": [
+            "鲁庄公",
+            "公子牙",
+            "季友"
+          ]
+        },
+        "faction": "鲁国公室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "公子牙",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国公子",
+        "gender": "男",
+        "description": "鲁桓公庶子，鲁庄公庶弟。",
+        "family": {
+          "父": "鲁桓公",
+          "兄": [
+            "公子庆父",
+            "鲁庄公"
+          ],
+          "弟": [
+            "季友"
+          ]
+        },
+        "faction": "鲁国公室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "季友",
+      "type": "人物",
+      "attributes": {
+        "alias": "公子友",
+        "title": "鲁国公子",
+        "gender": "男",
+        "description": "鲁桓公嫡子，鲁庄公同母弟，后为季孙氏始祖，鲁国重臣。",
+        "family": {
+          "父": "鲁桓公",
+          "兄": [
+            "鲁庄公",
+            "公子庆父",
+            "公子牙"
+          ]
+        },
+        "faction": "鲁国公室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "曹沫",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国将军",
+        "gender": "男",
+        "description": "鲁庄公时武将，参与重整朝纲。",
+        "family": {},
+        "faction": "鲁国军旅",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "齐僖公",
+      "type": "人物",
+      "attributes": {
+        "alias": "吕禄甫",
+        "title": "齐国国君",
+        "gender": "男",
+        "description": "齐襄公与文姜之父。",
+        "family": {
+          "子": [
+            "齐襄公"
+          ],
+          "女": [
+            "文姜"
+          ]
+        },
+        "faction": "齐国公室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "郑昭公",
+      "type": "人物",
+      "attributes": {
+        "alias": "姬忽",
+        "title": "郑国国君",
+        "gender": "男",
+        "description": "被高渠弥弑杀。",
+        "family": {
+          "弟": [
+            "子亹"
+          ]
+        },
+        "faction": "郑国公室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "鲁桓公、鲁庄公",
+        "capital": "曲阜",
+        "description": "周代姬姓诸侯国，以秉礼著称，都于曲阜。",
+        "status": "诸侯国",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "齐襄公",
+        "capital": "临淄",
+        "description": "姜姓诸侯国，春秋强国，都于临淄。",
+        "status": "诸侯国",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "郑国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "子亹（短暂）",
+        "capital": "新郑",
+        "description": "姬姓诸侯国，地处中原要冲。",
+        "status": "诸侯国",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "ruler": "周庄王",
+        "capital": "洛邑",
+        "description": "天下共主，东周中央政权。",
+        "status": "王室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "泺水",
+      "type": "地点",
+      "attributes": {
+        "type": "河流",
+        "location": "齐国边境",
+        "description": "齐、鲁交界处水名，齐襄公亲至此迎鲁桓公夫妇。",
+        "significance": "鲁齐会晤起点，事件导火索地理节点",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "临淄",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "齐国",
+        "description": "齐国都城。",
+        "significance": "鲁桓公夫妇入齐驻跸地，文姜与齐襄公私会场所",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "牛山",
+      "type": "地点",
+      "attributes": {
+        "type": "山",
+        "location": "齐国",
+        "description": "齐国山名。",
+        "significance": "鲁桓公被弑之地（返程途中）",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "禚地",
+      "type": "地点",
+      "attributes": {
+        "type": "邑",
+        "location": "齐鲁之间",
+        "description": "地处鲁、齐交界，非鲁非齐。",
+        "significance": "文姜拒归鲁国后暂居地，自称‘正吾家也’",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "祝邱",
+      "type": "地点",
+      "attributes": {
+        "type": "邑",
+        "location": "鲁国境内",
+        "description": "鲁国属地。",
+        "significance": "鲁庄公为文姜所筑别馆所在地",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "西宫",
+      "type": "地点",
+      "attributes": {
+        "type": "宫室",
+        "location": "齐国宫中",
+        "description": "文姜旧日守闺之所。",
+        "significance": "文姜留宿齐宫的借口地点",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "密室",
+      "type": "地点",
+      "attributes": {
+        "type": "建筑",
+        "location": "齐国宫中",
+        "description": "齐襄公预造，用以与文姜私会。",
+        "significance": "乱伦事件核心空间",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "鲁桓公被弑事件",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁桓公十八年（前694年）",
+        "location": "牛山返程车中（离齐国都门约二里）",
+        "participants": [
+          "鲁桓公",
+          "齐襄公",
+          "公子彭生"
+        ],
+        "cause": "鲁桓公发现文姜与齐襄公私通，愤懑欲归国问责",
+        "process": "齐襄公设牛山宴灌醉鲁桓公，命彭生抱其登车，途中拉胁致死",
+        "result": "鲁桓公暴薨；齐襄公嫁罪彭生并斩之；鲁迎丧，庄公立",
+        "significance": "严重破坏周代宗法伦理与诸侯邦交，酿成鲁齐长期嫌隙",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "文姜留齐事件",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁桓公十八年春",
+        "location": "齐国宫中→禚地→祝邱",
+        "participants": [
+          "文姜",
+          "齐襄公",
+          "鲁庄公"
+        ],
+        "cause": "乱伦事发、羞惭无颜归鲁",
+        "process": "文姜自齐返程至禚地拒归，鲁庄公筑馆于祝邱迎居",
+        "result": "文姜终老不返鲁宫，往来于禚、祝邱两地",
+        "significance": "挑战母子人伦与孝道政治，成为鲁国政治伦理困境象征",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "周公黑肩谋逆事件",
+      "type": "事件",
+      "attributes": {
+        "time": "周庄王四年（鲁庄公元年）前后",
+        "location": "洛邑",
+        "participants": [
+          "周公黑肩",
+          "王子克",
+          "周庄王",
+          "辛伯"
+        ],
+        "cause": "周庄王疑黑肩托孤怀贰，黑肩惧而反",
+        "process": "黑肩夜诣王子克家谋作乱，辛伯告发，庄王杀黑肩、逐子克",
+        "result": "王子克奔燕；周王室内部权力结构巩固",
+        "significance": "反映东周王权衰微下卿士与宗室博弈",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "鲁国三耻",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁庄公元年",
+        "location": "鲁国",
+        "participants": [
+          "鲁庄公",
+          "施伯",
+          "申繻"
+        ],
+        "cause": "桓公被弑恶名、文姜滞齐、衰绖主婚王姬",
+        "process": "施伯提出三策：请周赐桓公追命、礼迎文姜、郊迎王姬以丧辞",
+        "result": "三策皆行，缓和内外压力",
+        "significance": "鲁国以礼制智慧化解政治危机的典范",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "高渠弥弑君事件",
+      "type": "事件",
+      "attributes": {
+        "time": "郑昭公复位不久",
+        "location": "郑国",
+        "participants": [
+          "高渠弥",
+          "郑昭公",
+          "子亹"
+        ],
+        "cause": "郑昭公曾欲诛高渠弥，渠弥惧而先发",
+        "process": "高渠弥弑郑昭公，立子亹",
+        "result": "齐襄公震怒，拟兴兵讨伐；子亹旋亦被齐所杀",
+        "significance": "郑国内乱导火索，牵动齐郑关系",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "祭足聘齐事件",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁桓公十八年之前",
+        "location": "齐国",
+        "participants": [
+          "祭足",
+          "齐襄公"
+        ],
+        "cause": "郑国遣使修好",
+        "process": "祭足来聘，齐襄公欣然接待，拟报聘时闻郑乱而搁置",
+        "result": "齐襄公暂缓对郑行动，转而专注鲁桓公来访",
+        "significance": "外交事件因突发内乱转向，凸显国际局势联动性",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "公子彭生任职",
+      "type": "官职",
+      "attributes": {
+        "rank": "",
+        "duties": "执行君命，护卫、送行、临机处置",
+        "holder": "公子彭生",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "上士",
+      "type": "官职",
+      "attributes": {
+        "rank": "上等士爵",
+        "duties": "参议国政、出使、建言",
+        "holder": "施伯",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "rank": "卿大夫等级",
+        "duties": "辅政、谏诤、出使、统军",
+        "holder": [
+          "申繻",
+          "施伯",
+          "颛孙生",
+          "荣叔",
+          "辛伯",
+          "连称"
+        ],
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "公子",
+      "type": "官职",
+      "attributes": {
+        "rank": "宗室爵位",
+        "duties": "参政、领兵、外交",
+        "holder": [
+          "公子彭生",
+          "公子庆父",
+          "公子牙",
+          "季友"
+        ],
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "王姬",
+      "type": "物品",
+      "attributes": {
+        "type": "人物（周王之女）",
+        "description": "周庄王之女，许配齐襄公，由鲁庄公主婚。",
+        "owner": "周王室",
+        "significance": "周王室维系诸侯联盟的政治符号，婚事成为鲁国三耻焦点",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "黻冕圭璧",
+      "type": "物品",
+      "attributes": {
+        "type": "礼器",
+        "description": "周王赐予已故鲁桓公的追命礼器，含黻纹礼服、冠冕、玉圭、玉璧。",
+        "owner": "周王室→鲁国（追授桓公）",
+        "significance": "以周礼正名，洗刷桓公‘暴薨’污名，完成‘一耻’消解",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "郑子亹",
+      "type": "人物",
+      "attributes": {
+        "alias": "子亹",
+        "title": "郑国君主",
+        "gender": "男",
+        "description": "郑国新君，被齐襄公诱杀于首止盟会",
+        "family": "郑庄公之子，郑昭公之弟",
+        "faction": "",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "原繁",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "郑国下大夫",
+        "gender": "男",
+        "description": "郑国大夫，信服祭足之智，参与拥立公子仪",
+        "family": "",
+        "faction": "",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "叔詹",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "郑国中大夫",
+        "gender": "男",
+        "description": "郑国大夫，提议迎立故君于栎，后支持立公子仪",
+        "family": "",
+        "faction": "",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "郑庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "郑国君主",
+        "gender": "男",
+        "description": "郑国强盛时期君主，曾有功于齐",
+        "family": "郑武公之子",
+        "faction": "",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "公子仪",
+      "type": "人物",
+      "attributes": {
+        "alias": "郑子仪",
+        "title": "郑国君主",
+        "gender": "男",
+        "description": "郑庄公之子，郑昭公、子亹之弟，继位为郑君",
+        "family": "郑庄公之子",
+        "faction": "",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "卫公子黔牟",
+      "type": "人物",
+      "attributes": {
+        "alias": "黔牟",
+        "title": "卫国流亡公子",
+        "gender": "男",
+        "description": "周王之婿，被卫国驱逐",
+        "family": "周王之婿",
+        "faction": "",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "王子成父",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国将领",
+        "gender": "男",
+        "description": "齐襄公所遣，率死士参与首止之会",
+        "family": "",
+        "faction": "",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "管至父",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国将领",
+        "gender": "男",
+        "description": "齐襄公所遣，率死士参与首止之会",
+        "family": "",
+        "faction": "",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "孟阳",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国嬖臣",
+        "gender": "男",
+        "description": "齐襄公宠臣，捧血盂行歃血礼时奉命发难",
+        "family": "",
+        "faction": "",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "",
+        "capital": "楚丘",
+        "description": "周朝诸侯国，姬姓",
+        "status": "诸侯国",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "周",
+      "type": "国家",
+      "attributes": {
+        "ruler": "周王",
+        "capital": "洛邑",
+        "description": "天下共主，宗周所在",
+        "status": "王室",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "陈国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "",
+        "capital": "宛丘",
+        "description": "妫姓诸侯国",
+        "status": "诸侯国",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "楚国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "",
+        "capital": "郢",
+        "description": "芈姓诸侯国，南方强国",
+        "status": "强国",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "首止",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "卫国境内",
+        "description": "卫国地名，齐郑会盟之地",
+        "significance": "齐襄公诱杀郑子亹之地",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "栎",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "郑国境内",
+        "description": "郑国别都，郑故君出亡所居",
+        "significance": "郑昭公流亡及后世郑厉公据守之地",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "东郭",
+      "type": "地点",
+      "attributes": {
+        "type": "城郊",
+        "location": "郑国都城外",
+        "description": "郑国都城东郊",
+        "significance": "郑子亹藁葬之处",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "南门",
+      "type": "地点",
+      "attributes": {
+        "type": "城门",
+        "location": "齐国都城",
+        "description": "齐国都城南门",
+        "significance": "高渠弥被车裂并悬首示众之处",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "首止之会",
+      "type": "事件",
+      "attributes": {
+        "time": "",
+        "location": "首止",
+        "participants": [
+          "齐襄公",
+          "郑子亹",
+          "高渠弥",
+          "王子成父",
+          "管至父",
+          "石之纷如",
+          "孟阳"
+        ],
+        "cause": "齐襄公欲以讨郑弑君之罪立威诸侯",
+        "process": "齐襄公假意邀约会盟，于歃血时发难，执问郑昭公之死，指认高渠弥弑君，遂杀子亹、车裂高渠弥",
+        "result": "郑子亹被杀，高渠弥被车裂，郑国政局更迭，立公子仪为君",
+        "significance": "齐襄公借‘义举’震慑诸侯，暴露其专横霸道；郑国由此进入祭足主政时期",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "郑昭公之死",
+      "type": "事件",
+      "attributes": {
+        "time": "",
+        "location": "郑国",
+        "participants": [
+          "高渠弥",
+          "郑昭公"
+        ],
+        "cause": "嫡庶争立，高渠弥与郑昭公有隙",
+        "process": "高渠弥弑杀郑昭公",
+        "result": "郑昭公死亡，高渠弥立子亹为君",
+        "significance": "引发齐国干涉，导致首止之会及后续政变",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "车裂",
+      "type": "官职",
+      "attributes": {
+        "rank": "极刑",
+        "duties": "处决重罪逆臣",
+        "holder": "齐襄公下令执行",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "上大夫",
+      "type": "官职",
+      "attributes": {
+        "rank": "最高卿职",
+        "duties": "总理国政",
+        "holder": "祭足",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "中大夫",
+      "type": "官职",
+      "attributes": {
+        "rank": "中级卿职",
+        "duties": "参议国政",
+        "holder": "叔詹",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "下大夫",
+      "type": "官职",
+      "attributes": {
+        "rank": "初级卿职",
+        "duties": "执行政务",
+        "holder": "原繁",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "name": "五牛分尸",
+      "type": "物品",
+      "attributes": {
+        "type": "刑具/行刑方式",
+        "description": "将人缚于五车，分向牵引致肢体撕裂",
+        "owner": "齐国",
+        "significance": "齐襄公用以彰显‘讨逆’之严酷，震慑诸侯",
+        "first_chapter": 13,
+        "chapter": 13
+      },
+      "chapter": 13
+    }
+  ],
+  "relations": [
+    {
+      "head": "鲁桓公",
+      "relation": "夫妻",
+      "tail": "文姜",
+      "attributes": {
+        "time": "鲁桓公十八年之前",
+        "description": "鲁桓公娶齐僖公之女文姜为夫人",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "文姜",
+      "relation": "兄妹",
+      "tail": "齐襄公",
+      "attributes": {
+        "time": "鲁桓公十八年春",
+        "description": "同父异母兄妹，乱伦私通",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐襄公",
+      "relation": "冤杀",
+      "tail": "鲁桓公",
+      "attributes": {
+        "time": "鲁桓公十八年",
+        "description": "设计灌醉并命彭生弑之于车中",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "公子彭生",
+      "relation": "执行",
+      "tail": "鲁桓公被弑事件",
+      "attributes": {
+        "time": "鲁桓公十八年",
+        "description": "受齐襄公密令于车中拉胁弑君",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐襄公",
+      "relation": "流放",
+      "tail": "王子克",
+      "attributes": {
+        "time": "周庄王四年前后",
+        "description": "因谋逆事泄，逐王子克奔燕",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "周庄王",
+      "relation": "冤杀",
+      "tail": "周公黑肩",
+      "attributes": {
+        "time": "周庄王四年前后",
+        "description": "以谋逆罪诛杀托孤重臣",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "父子",
+      "tail": "鲁庄公",
+      "attributes": {
+        "time": "鲁桓公十八年之前",
+        "description": "鲁庄公为鲁桓公与文姜之子",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "父子",
+      "tail": "公子庆父",
+      "attributes": {
+        "time": "鲁桓公十八年之前",
+        "description": "庆父为鲁桓公庶长子",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "父子",
+      "tail": "公子牙",
+      "attributes": {
+        "time": "鲁桓公十八年之前",
+        "description": "公子牙为鲁桓公庶子",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "父子",
+      "tail": "季友",
+      "attributes": {
+        "time": "鲁桓公十八年之前",
+        "description": "季友为鲁桓公嫡子",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐僖公",
+      "relation": "父子",
+      "tail": "齐襄公",
+      "attributes": {
+        "time": "齐襄公即位前",
+        "description": "齐襄公为齐僖公之子",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐僖公",
+      "relation": "父女",
+      "tail": "文姜",
+      "attributes": {
+        "time": "文姜出嫁前",
+        "description": "文姜为齐僖公之女",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑昭公",
+      "relation": "兄弟",
+      "tail": "子亹",
+      "attributes": {
+        "time": "郑昭公在位时",
+        "description": "子亹为郑昭公之弟",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "高渠弥",
+      "relation": "弑",
+      "tail": "郑昭公",
+      "attributes": {
+        "time": "郑昭公复位后不久",
+        "description": "高渠弥弑君立子亹",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "辅佐",
+      "tail": "申繻",
+      "attributes": {
+        "time": "鲁庄公元年",
+        "description": "申繻为庄公理政核心，荐施伯",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "辅佐",
+      "tail": "施伯",
+      "attributes": {
+        "time": "鲁庄公元年",
+        "description": "施伯献三耻对策，拜上士",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "辅佐",
+      "tail": "颛孙生",
+      "attributes": {
+        "time": "鲁庄公元年",
+        "description": "奉命使周、使齐",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "辅佐",
+      "tail": "曹沫",
+      "attributes": {
+        "time": "鲁庄公元年",
+        "description": "参与重整朝纲",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "兄弟",
+      "tail": "公子庆父",
+      "attributes": {
+        "time": "鲁庄公元年",
+        "description": "庆父为庄公庶兄",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "兄弟",
+      "tail": "公子牙",
+      "attributes": {
+        "time": "鲁庄公元年",
+        "description": "公子牙为庄公庶弟",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "兄弟",
+      "tail": "季友",
+      "attributes": {
+        "time": "鲁庄公元年",
+        "description": "季友为庄公同母弟",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "文姜",
+      "relation": "母子",
+      "tail": "鲁庄公",
+      "attributes": {
+        "time": "鲁庄公元年",
+        "description": "鲁庄公为文姜之子",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "石之纷如",
+      "relation": "任职于",
+      "tail": "齐襄公",
+      "attributes": {
+        "time": "鲁桓公十八年",
+        "description": "襄公心腹力士，奉命监视文姜",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "连氏",
+      "relation": "堂兄妹",
+      "tail": "连称",
+      "attributes": {
+        "time": "齐襄公在位时",
+        "description": "连氏为连称之从妹",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐襄公",
+      "relation": "君臣",
+      "tail": "连称",
+      "attributes": {
+        "time": "齐襄公在位时",
+        "description": "连称为齐国大夫",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐襄公",
+      "relation": "君臣",
+      "tail": "公子彭生",
+      "attributes": {
+        "time": "鲁桓公十八年",
+        "description": "彭生为齐襄公宗室臣属",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "周庄王",
+      "relation": "君臣",
+      "tail": "荣叔",
+      "attributes": {
+        "time": "周庄王四年",
+        "description": "荣叔为周王所遣使臣",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "周庄王",
+      "relation": "君臣",
+      "tail": "辛伯",
+      "attributes": {
+        "time": "周庄王四年",
+        "description": "辛伯告发谋逆，效忠庄王",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "周庄王",
+      "relation": "兄弟",
+      "tail": "王子克",
+      "attributes": {
+        "time": "周庄王在位时",
+        "description": "王子克为庄王之弟",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "周公黑肩",
+      "relation": "托孤于",
+      "tail": "王子克",
+      "attributes": {
+        "time": "先王去世时",
+        "description": "受先王遗命辅佐王子克",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "祭足",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "郑昭公、子亹时期",
+        "description": "郑国上卿，执政大臣",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "发生于",
+      "tail": "泺水",
+      "attributes": {
+        "time": "鲁桓公十八年春",
+        "description": "齐襄公于此迎候鲁桓公夫妇",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "发生于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "鲁桓公十八年春",
+        "description": "鲁侯夫妇入齐都，文姜与襄公私会",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁桓公被弑事件",
+      "relation": "发生于",
+      "tail": "牛山",
+      "attributes": {
+        "time": "鲁桓公十八年",
+        "description": "牛山宴后返程途中遇弑",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "文姜留齐事件",
+      "relation": "发生于",
+      "tail": "禚地",
+      "attributes": {
+        "time": "鲁桓公十八年夏",
+        "description": "文姜拒归，止于禚地",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "文姜留齐事件",
+      "relation": "发生于",
+      "tail": "祝邱",
+      "attributes": {
+        "time": "鲁庄公元年",
+        "description": "鲁庄公筑馆迎居",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "文姜",
+      "relation": "居住于",
+      "tail": "西宫",
+      "attributes": {
+        "time": "鲁桓公十八年春",
+        "description": "文姜自称宿于昔年守闺之西宫",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐襄公",
+      "relation": "居住于",
+      "tail": "临淄",
+      "attributes": {
+        "time": "齐襄公在位时",
+        "description": "齐国都城",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "description": "鲁为周初分封姬姓诸侯国",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "description": "齐为周初分封姜姓诸侯国",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "description": "郑为周初分封姬姓诸侯国",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "鲁桓公被弑事件",
+      "relation": "导致",
+      "tail": "鲁国三耻",
+      "attributes": {
+        "time": "鲁桓公十八年→庄公元年",
+        "description": "直接引发恶名、母滞、主婚三重政治伦理困境",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "高渠弥弑君事件",
+      "relation": "引发",
+      "tail": "齐襄公欲伐郑",
+      "attributes": {
+        "time": "事件发生后",
+        "description": "齐襄公闻讯大怒，拟兴兵讨伐",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "祭足聘齐事件",
+      "relation": "导致",
+      "tail": "齐襄公搁置报聘",
+      "attributes": {
+        "time": "祭足来聘后",
+        "description": "因郑乱而暂缓对郑行动",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐襄公",
+      "relation": "冤杀",
+      "tail": "郑子亹",
+      "attributes": {
+        "time": "",
+        "description": "于首止盟会中以弑君罪名诛杀",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐襄公",
+      "relation": "冤杀",
+      "tail": "高渠弥",
+      "attributes": {
+        "time": "",
+        "description": "于首止盟会后车裂于齐国南门",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "高渠弥",
+      "relation": "弑杀",
+      "tail": "郑昭公",
+      "attributes": {
+        "time": "",
+        "description": "因嫡庶争立及私怨弑君",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "高渠弥",
+      "relation": "辅佐",
+      "tail": "郑子亹",
+      "attributes": {
+        "time": "",
+        "description": "拥立子亹为郑君",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "祭足",
+      "relation": "辅佐",
+      "tail": "公子仪",
+      "attributes": {
+        "time": "",
+        "description": "主导迎立并委以国政",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "叔詹",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "任中大夫",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "原繁",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "任下大夫",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑子亹",
+      "relation": "父子",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑昭公",
+      "relation": "父子",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "公子仪",
+      "relation": "父子",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑昭公",
+      "relation": "兄弟",
+      "tail": "郑子亹",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑昭公",
+      "relation": "兄弟",
+      "tail": "公子仪",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑子亹",
+      "relation": "兄弟",
+      "tail": "公子仪",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "王姬",
+      "relation": "夫妻",
+      "tail": "齐襄公",
+      "attributes": {
+        "time": "",
+        "description": "成婚",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "卫公子黔牟",
+      "relation": "夫妻",
+      "tail": "周王",
+      "attributes": {
+        "time": "",
+        "description": "黔牟为周王之婿",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑子亹",
+      "relation": "发生于",
+      "tail": "首止",
+      "attributes": {
+        "time": "",
+        "description": "首止之会被杀",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "高渠弥",
+      "relation": "发生于",
+      "tail": "首止",
+      "attributes": {
+        "time": "",
+        "description": "首止之会被擒",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "高渠弥",
+      "relation": "发生于",
+      "tail": "南门",
+      "attributes": {
+        "time": "",
+        "description": "被车裂示众",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑子亹",
+      "relation": "发生于",
+      "tail": "东郭",
+      "attributes": {
+        "time": "",
+        "description": "藁葬于此",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "首止之会",
+      "relation": "参与",
+      "tail": "齐襄公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "首止之会",
+      "relation": "参与",
+      "tail": "郑子亹",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "首止之会",
+      "relation": "参与",
+      "tail": "高渠弥",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "首止之会",
+      "relation": "参与",
+      "tail": "王子成父",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "首止之会",
+      "relation": "参与",
+      "tail": "管至父",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "首止之会",
+      "relation": "参与",
+      "tail": "石之纷如",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "首止之会",
+      "relation": "参与",
+      "tail": "孟阳",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑昭公之死",
+      "relation": "导致",
+      "tail": "首止之会",
+      "attributes": {
+        "time": "",
+        "description": "齐襄公以此为由召集会盟讨伐",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐襄公",
+      "relation": "君臣",
+      "tail": "王子成父",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐襄公",
+      "relation": "君臣",
+      "tail": "管至父",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐襄公",
+      "relation": "君臣",
+      "tail": "石之纷如",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐襄公",
+      "relation": "君臣",
+      "tail": "孟阳",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑国",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "time": "",
+        "description": "诸侯国，奉周王为宗主",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "卫国",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "time": "",
+        "description": "诸侯国，奉周王为宗主",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑子亹",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "为郑国君主",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "公子仪",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "继位为郑国君主",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "祭足",
+      "relation": "朋友",
+      "tail": "原繁",
+      "attributes": {
+        "time": "",
+        "description": "原繁私问祭足，信其智",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "祭足",
+      "relation": "敌对",
+      "tail": "高渠弥",
+      "attributes": {
+        "time": "",
+        "description": "政见相左，祭足称疾不赴首止，预判高渠弥必败",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "齐襄公",
+      "relation": "同盟",
+      "tail": "陈国",
+      "attributes": {
+        "time": "",
+        "description": "郑子仪即位后遣使修聘于陈",
+        "chapter": 13
+      },
+      "chapter": 13
+    },
+    {
+      "head": "郑子仪",
+      "relation": "依附于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "",
+        "description": "受命于楚，年年纳贡，永为属国",
+        "chapter": 13
+      },
+      "chapter": 13
+    }
+  ]
+}

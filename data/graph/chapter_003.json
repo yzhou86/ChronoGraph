@@ -1,0 +1,1463 @@
+{
+  "chapter": 3,
+  "chapter_name": "第3回",
+  "entities": [
+    {
+      "name": "掘突",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "郑世子",
+          "郑伯掘突"
+        ],
+        "title": [
+          "卿士",
+          "伯"
+        ],
+        "gender": "男",
+        "description": "郑武公之子，率兵勤王迎立平王，英毅非常，后娶申侯之女武姜",
+        "family": {
+          "father": "郑武公",
+          "spouse": "武姜"
+        },
+        "faction": "勤王诸侯集团",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "褒姒",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "国母",
+          "王后"
+        ],
+        "gender": "女",
+        "description": "幽王宠妃，骊山烽火戏诸侯主角，致犬戎入寇，幽王败亡后自缢",
+        "family": {
+          "son": "伯服",
+          "husband": "周幽王"
+        },
+        "faction": "幽王宠幸集团",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "伯服",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "太子"
+        ],
+        "gender": "男",
+        "description": "褒姒之子，幽王废申后所立太子，与幽王同死于犬戎之乱",
+        "family": {
+          "mother": "褒姒",
+          "father": "周幽王"
+        },
+        "faction": "幽王宠幸集团",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "周幽王",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "幽王"
+        ],
+        "title": [
+          "天子",
+          "周王"
+        ],
+        "gender": "男",
+        "description": "西周第十二王，宠褒姒、废申后、戏诸侯，致犬戎攻镐京，身死国灭",
+        "family": {
+          "wife": [
+            "申后",
+            "褒姒"
+          ],
+          "son": [
+            "宜臼",
+            "伯服"
+          ]
+        },
+        "faction": "西周王室",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "宜臼",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "太子宜臼",
+          "周平王"
+        ],
+        "title": [
+          "天子",
+          "王"
+        ],
+        "gender": "男",
+        "description": "申后所生太子，幽王废黜后居申国，被诸侯迎立为王，开启东周",
+        "family": {
+          "mother": "申后",
+          "father": "周幽王",
+          "stepmother": "褒姒"
+        },
+        "faction": "正统王室继承集团",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "申侯",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "国舅",
+          "申公"
+        ],
+        "title": [
+          "侯",
+          "申公"
+        ],
+        "gender": "男",
+        "description": "申国国君，平王母舅，召犬戎攻镐京，后力主迎立平王，坚辞封赏",
+        "family": {
+          "niece": "申后",
+          "nephew": "宜臼",
+          "daughter": "武姜"
+        },
+        "faction": "申国势力",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "卫武公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "卫侯和"
+        ],
+        "title": [
+          "司徒",
+          "公"
+        ],
+        "gender": "男",
+        "description": "卫国国君，勤王核心，力谏不可迁都，主张复振西周，德高望重",
+        "family": {},
+        "faction": "勤王诸侯集团",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "襄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "郑襄公"
+        ],
+        "title": [
+          "公"
+        ],
+        "gender": "男",
+        "description": "郑国国君（此处应为郑武公，但文本称‘襄公’，存疑；按《东周列国志》惯例，此‘襄公’实指郑武公，然文本未明言其名，故依文记为‘襄公’）",
+        "family": {},
+        "faction": "勤王诸侯集团",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "晋侯仇",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "侯"
+        ],
+        "gender": "男",
+        "description": "晋国国君，参与勤王，受封河内附庸之地",
+        "family": {},
+        "faction": "勤王诸侯集团",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "秦伯嬴开",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "秦君"
+        ],
+        "title": [
+          "伯",
+          "秦伯"
+        ],
+        "gender": "男",
+        "description": "秦国国君，护送平王东迁，获封伯爵、列于诸侯",
+        "family": {},
+        "faction": "勤王诸侯集团",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "虢石父",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "卿士"
+        ],
+        "gender": "男",
+        "description": "幽王宠臣，欺君误国，死于犬戎之乱，后被追贬",
+        "family": {},
+        "faction": "幽王宠幸集团",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "尹球",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "卿士"
+        ],
+        "gender": "男",
+        "description": "幽王宠臣，欺君误国，死于犬戎之乱，后被追贬",
+        "family": {},
+        "faction": "幽王宠幸集团",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "祭公",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "公"
+        ],
+        "gender": "男",
+        "description": "周室重臣，死于犬戎之乱，后被削爵号",
+        "family": {},
+        "faction": "西周王室",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "郑伯友",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "郑桓公"
+        ],
+        "title": [
+          "伯"
+        ],
+        "gender": "男",
+        "description": "郑国始封君，死于王事（护幽王战死），赐谥桓，为掘突之父",
+        "family": {
+          "son": "掘突"
+        },
+        "faction": "西周王室",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "周公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "小周公咺"
+        ],
+        "title": [
+          "太宰"
+        ],
+        "gender": "男",
+        "description": "周室宗亲，平王即位后拜太宰，辅政大臣",
+        "family": {},
+        "faction": "西周王室/平王新朝",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "申后",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "王后",
+          "太后"
+        ],
+        "gender": "女",
+        "description": "幽王原配，宜臼之母，被废，平王即位后尊为太后",
+        "family": {
+          "son": "宜臼",
+          "husband": "周幽王",
+          "brother": "申侯"
+        },
+        "faction": "正统王室继承集团",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "武姜",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [],
+        "gender": "女",
+        "description": "申侯之女，掘突之妻，后为郑庄公之母",
+        "family": {
+          "father": "申侯",
+          "husband": "掘突"
+        },
+        "faction": "申-郑联姻集团",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "胡曾",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "先生"
+        ],
+        "gender": "男",
+        "description": "唐代诗人，作诗叹褒姒结局",
+        "family": {},
+        "faction": "后世评述者",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "伯阳父",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "太史伯阳父"
+        ],
+        "title": [
+          "太史"
+        ],
+        "gender": "男",
+        "description": "周宣王时太史，预言幽王亡国、平王东迁，神占精准",
+        "family": {},
+        "faction": "周室史官",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "周",
+      "type": "国家",
+      "attributes": {
+        "name": "周",
+        "ruler": [
+          "周幽王",
+          "周平王"
+        ],
+        "capital": [
+          "镐京",
+          "洛邑"
+        ],
+        "description": "西周及东周王朝，天下共主，宗法分封制核心",
+        "status": "由盛转衰，西周灭亡，东周开启",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "申国",
+      "type": "国家",
+      "attributes": {
+        "name": "申国",
+        "ruler": "申侯",
+        "capital": "申",
+        "description": "姜姓诸侯国，位于今河南南阳一带，平王母舅之国",
+        "status": "西周重要外戚诸侯国",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "name": "卫国",
+        "ruler": "卫武公",
+        "capital": "朝歌",
+        "description": "姬姓诸侯国，康叔之后，勤王主力，地位显赫",
+        "status": "西周至春秋重要诸侯国",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "晋国",
+      "type": "国家",
+      "attributes": {
+        "name": "晋国",
+        "ruler": "晋侯仇",
+        "capital": "翼",
+        "description": "姬姓诸侯国，唐叔虞之后，参与勤王，获封河内",
+        "status": "西周至春秋重要诸侯国",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "秦国",
+      "type": "国家",
+      "attributes": {
+        "name": "秦国",
+        "ruler": "秦伯嬴开",
+        "capital": "西垂",
+        "description": "嬴姓附庸国，护驾东迁有功，升格为诸侯",
+        "status": "由附庸升为正式诸侯国",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "镐京",
+      "type": "地点",
+      "attributes": {
+        "name": "镐京",
+        "type": "都城",
+        "location": "关中平原，今陕西西安西南",
+        "description": "西周国都，周武王所建，又称宗周",
+        "significance": "西周政治、文化、宗庙中心，犬戎焚毁后残破不堪",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "洛邑",
+      "type": "地点",
+      "attributes": {
+        "name": "洛邑",
+        "type": "都城",
+        "location": "中原腹地，今河南洛阳",
+        "description": "成王所营东都，又称成周，天下之中",
+        "significance": "东周新都，象征王室东迁与权力重心转移",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "申",
+      "type": "地点",
+      "attributes": {
+        "name": "申",
+        "type": "诸侯国都",
+        "location": "南阳盆地，今河南南阳",
+        "description": "申国都城，宜臼避难之所",
+        "significance": "平王流亡基地与勤王策源地",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "岐丰",
+      "type": "地点",
+      "attributes": {
+        "name": "岐丰",
+        "type": "地域",
+        "location": "岐山至丰水流域，关中西部",
+        "description": "周人发祥地，文王、武王经营之域",
+        "significance": "西周核心经济与战略要地，犬戎侵占后半失",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "犬戎",
+      "type": "地点",
+      "attributes": {
+        "name": "犬戎",
+        "type": "部族聚居地/军事势力",
+        "location": "西北边陲，陇西、泾渭上游",
+        "description": "西戎一支，游牧部族，受申侯召引攻周",
+        "significance": "西周灭亡直接军事力量，东周初期最大边患",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "骊山",
+      "type": "地点",
+      "attributes": {
+        "name": "骊山",
+        "type": "山岳",
+        "location": "今陕西临潼东南",
+        "description": "镐京东南屏障，幽王烽火戏诸侯处",
+        "significance": "褒姒得宠、失信诸侯、招致亡国之关键地理坐标",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "犬戎攻镐京之役",
+      "type": "事件",
+      "attributes": {
+        "name": "犬戎攻镐京之役",
+        "time": "周幽王十一年（公元前771年）",
+        "location": "镐京",
+        "participants": [
+          "犬戎",
+          "周幽王",
+          "褒姒",
+          "伯服",
+          "郑伯友"
+        ],
+        "cause": "申侯因幽王废申后、立褒姒、废太子宜臼而怨恨，召犬戎入寇",
+        "process": "犬戎攻破镐京，幽王奔骊山被杀，褒姒被掳（后自缢），伯服被杀，宫室焚烧",
+        "result": "西周灭亡；幽王、褒姒、伯服身死；镐京残毁；宜臼流亡申国",
+        "significance": "西周终结标志性事件，开启春秋时代，暴露宗法制度危机",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "诸侯勤王迎立平王",
+      "type": "事件",
+      "attributes": {
+        "name": "诸侯勤王迎立平王",
+        "time": "幽王死后，平王元年（前770年）初",
+        "location": [
+          "申国",
+          "镐京"
+        ],
+        "participants": [
+          "申侯",
+          "卫武公",
+          "郑世子掘突",
+          "晋侯仇",
+          "秦伯嬴开",
+          "宜臼"
+        ],
+        "cause": "幽王被杀、太子宜臼流亡、王位空悬、犬戎威胁",
+        "process": "申侯联合诸侯，推举宜臼；掘突率郑兵迎驾；诸侯护送至镐京；卜吉日即位",
+        "result": "宜臼即位为周平王；重建王廷；分封功臣；确立东周开端",
+        "significance": "王权重建关键行动，奠定东周初期政治格局，强化诸侯干预王位继承权",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "平王东迁",
+      "type": "事件",
+      "attributes": {
+        "name": "平王东迁",
+        "time": "平王元年（前770年）夏秋之际",
+        "location": [
+          "镐京",
+          "洛邑"
+        ],
+        "participants": [
+          "周平王",
+          "卫武公",
+          "太宰咺",
+          "秦伯嬴开",
+          "百姓"
+        ],
+        "cause": "犬戎持续侵扰岐丰、逼近镐京；宫室焚毁；府库空虚；安全堪忧",
+        "process": "平王决意东迁；卫武公力谏不可；太宰咺主迁；申侯告急；出榜谕民；祭告宗庙；护驾东行",
+        "result": "王室迁都洛邑；西周故地大部沦陷；秦人始封西土；东周正式开始",
+        "significance": "周王室权威实质性衰落的转折点，‘礼乐征伐自天子出’终结",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "宣王夜梦神主东去",
+      "type": "事件",
+      "attributes": {
+        "name": "宣王夜梦神主东去",
+        "time": "周宣王大祭之夜（约前780年代）",
+        "location": "镐京宗庙",
+        "participants": [
+          "周宣王",
+          "七庙神主（象征）"
+        ],
+        "cause": "天命预示",
+        "process": "宣王梦见美貌女子笑三声、哭三声，捆七庙神主冉冉东去",
+        "result": "预言完全应验：笑应烽火戏诸侯，哭应幽王褒姒伯服三死，神主东去应东迁",
+        "significance": "强化天命观与历史宿命论，印证伯阳父预言之神验",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "伯阳父神占",
+      "type": "事件",
+      "attributes": {
+        "name": "伯阳父神占",
+        "time": "周宣王四十六年（前782年）前后",
+        "location": "镐京",
+        "participants": [
+          "伯阳父"
+        ],
+        "cause": "观天象、察人事",
+        "process": "预言‘羊被鬼吞’（宣王卒）、‘马逢犬逐’（犬戎入寇）、‘弧箕箙’（卖桑弓箕袋者将兴）",
+        "result": "宣王卒、幽王亡、平王东迁均应验",
+        "significance": "体现先秦史官天人感应思想，为东周叙事提供神学合法性解释",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "司徒",
+      "type": "官职",
+      "attributes": {
+        "name": "司徒",
+        "rank": "六卿之一，上卿",
+        "duties": "掌管土地、户籍、教化、赋税",
+        "holder": [
+          "卫武公"
+        ],
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "卿士",
+      "type": "官职",
+      "attributes": {
+        "name": "卿士",
+        "rank": "执政大臣，最高行政长官",
+        "duties": "总领百官、辅佐天子、参决军国大事",
+        "holder": [
+          "掘突",
+          "虢石父",
+          "尹球"
+        ],
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "太宰",
+      "type": "官职",
+      "attributes": {
+        "name": "太宰",
+        "rank": "六卿之首，相当于首相",
+        "duties": "总领王室政务、典章、祭祀、宫禁",
+        "holder": [
+          "小周公咺"
+        ],
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "侯",
+      "type": "官职",
+      "attributes": {
+        "name": "侯",
+        "rank": "五等爵第二等（公侯伯子男）",
+        "duties": "镇守一方、朝觐纳贡、随王征伐",
+        "holder": [
+          "申侯",
+          "晋侯仇"
+        ],
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "伯",
+      "type": "官职",
+      "attributes": {
+        "name": "伯",
+        "rank": "五等爵第三等",
+        "duties": "诸侯封君，治国理政",
+        "holder": [
+          "郑伯友",
+          "掘突",
+          "秦伯嬴开"
+        ],
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "七庙神主",
+      "type": "物品",
+      "attributes": {
+        "name": "七庙神主",
+        "type": "礼器/宗法圣物",
+        "description": "周王室供奉七代先王的牌位，象征王权正统与宗法延续",
+        "owner": "周王室",
+        "significance": "王权神圣性载体，神主东去预示王权东移与西周终结",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "衮冕",
+      "type": "物品",
+      "attributes": {
+        "name": "衮冕",
+        "type": "礼服冠冕",
+        "description": "天子最高等级礼服，绘龙纹、垂十二旒，即位大典专用",
+        "owner": "周平王",
+        "significance": "王权合法性的视觉符号，平王‘服衮冕告庙’标志正统重建",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "name": "法驾",
+      "type": "物品",
+      "attributes": {
+        "name": "法驾",
+        "type": "帝王车驾",
+        "description": "天子出行仪仗中最隆重者，用于重大典礼与巡狩",
+        "owner": "周王室",
+        "significance": "迎立平王时‘备下法驾’，彰显仪式合法性与王权尊严",
+        "first_chapter": 3,
+        "chapter": 3
+      },
+      "chapter": 3
+    }
+  ],
+  "relations": [
+    {
+      "head": "掘突",
+      "relation": "父子",
+      "tail": "郑伯友",
+      "attributes": {
+        "time": "不详",
+        "description": "掘突为郑桓公之子",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "掘突",
+      "relation": "夫妻",
+      "tail": "武姜",
+      "attributes": {
+        "time": "平王即位后",
+        "description": "申侯以女妻之",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申侯",
+      "relation": "父女",
+      "tail": "武姜",
+      "attributes": {
+        "time": "不详",
+        "description": "申侯之女",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申侯",
+      "relation": "兄弟",
+      "tail": "申后",
+      "attributes": {
+        "time": "不详",
+        "description": "申侯为申后之兄",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申后",
+      "relation": "母子",
+      "tail": "宜臼",
+      "attributes": {
+        "time": "不详",
+        "description": "申后所生太子",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "周幽王",
+      "relation": "夫妻",
+      "tail": "申后",
+      "attributes": {
+        "time": "早期",
+        "description": "原配王后",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "周幽王",
+      "relation": "夫妻",
+      "tail": "褒姒",
+      "attributes": {
+        "time": "后期",
+        "description": "宠妃，立为后",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "褒姒",
+      "relation": "母子",
+      "tail": "伯服",
+      "attributes": {
+        "time": "不详",
+        "description": "褒姒所生太子",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "周幽王",
+      "relation": "父子",
+      "tail": "伯服",
+      "attributes": {
+        "time": "不详",
+        "description": "幽王与褒姒之子",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "周幽王",
+      "relation": "父子",
+      "tail": "宜臼",
+      "attributes": {
+        "time": "早期",
+        "description": "幽王与申后之子，初立太子",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "宜臼",
+      "relation": "祖孙",
+      "tail": "周宣王",
+      "attributes": {
+        "time": "不详",
+        "description": "宜臼为宣王之孙",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "周幽王",
+      "relation": "父子",
+      "tail": "周宣王",
+      "attributes": {
+        "time": "不详",
+        "description": "幽王为宣王之子",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "掘突",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "平王元年",
+        "description": "袭爵为郑伯",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "掘突",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "平王元年",
+        "description": "拜为卿士，留朝辅政",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "卫武公",
+      "relation": "任职于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "不详",
+        "description": "卫侯和即卫武公",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "卫武公",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "平王元年",
+        "description": "拜为司徒",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "小周公咺",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "平王元年",
+        "description": "拜为太宰",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "晋侯仇",
+      "relation": "任职于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "不详",
+        "description": "晋国国君",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "秦伯嬴开",
+      "relation": "任职于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "不详",
+        "description": "秦国国君",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申侯",
+      "relation": "任职于",
+      "tail": "申国",
+      "attributes": {
+        "time": "不详",
+        "description": "申国国君",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "掘突",
+      "relation": "辅佐",
+      "tail": "周平王",
+      "attributes": {
+        "time": "平王元年",
+        "description": "与太宰咺一同辅政",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "卫武公",
+      "relation": "辅佐",
+      "tail": "周平王",
+      "attributes": {
+        "time": "平王元年",
+        "description": "任司徒，力谏迁都",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "小周公咺",
+      "relation": "辅佐",
+      "tail": "周平王",
+      "attributes": {
+        "time": "平王元年",
+        "description": "任太宰，主迁都议",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申侯",
+      "relation": "辅佐",
+      "tail": "周平王",
+      "attributes": {
+        "time": "平王即位前",
+        "description": "联络诸侯迎立，为最大功臣",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申侯",
+      "relation": "冤杀",
+      "tail": "周幽王",
+      "attributes": {
+        "time": "幽王十一年",
+        "description": "召犬戎弑君，虽非亲手，实为主谋",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "犬戎",
+      "relation": "冤杀",
+      "tail": "周幽王",
+      "attributes": {
+        "time": "幽王十一年",
+        "description": "攻破镐京，杀幽王于骊山",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "犬戎",
+      "relation": "冤杀",
+      "tail": "郑伯友",
+      "attributes": {
+        "time": "幽王十一年",
+        "description": "死于王事，护王战死",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申侯",
+      "relation": "流放",
+      "tail": "周幽王",
+      "attributes": {
+        "time": "不适用",
+        "description": "申侯未流放幽王，但导致其流离失所并被杀；关系不成立，故不录入",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "周平王",
+      "relation": "流放",
+      "tail": "褒姒",
+      "attributes": {
+        "time": "平王即位后",
+        "description": "废为庶人，实为政治清算，等效流放",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "掘突",
+      "relation": "朋友",
+      "tail": "卫武公",
+      "attributes": {
+        "time": "勤王期间",
+        "description": "共同拥立平王，席上互动融洽",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申侯",
+      "relation": "同盟",
+      "tail": "卫武公",
+      "attributes": {
+        "time": "勤王期间",
+        "description": "共推平王，政治同盟",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申侯",
+      "relation": "同盟",
+      "tail": "晋侯仇",
+      "attributes": {
+        "time": "勤王期间",
+        "description": "联名上表，共勤王事",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申侯",
+      "relation": "敌对",
+      "tail": "周幽王",
+      "attributes": {
+        "time": "废太子后",
+        "description": "因废立之争彻底决裂",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "周幽王",
+      "relation": "出生于",
+      "tail": "镐京",
+      "attributes": {
+        "time": "不详",
+        "description": "生于王都",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "宜臼",
+      "relation": "出生于",
+      "tail": "镐京",
+      "attributes": {
+        "time": "不详",
+        "description": "生于王宫",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "掘突",
+      "relation": "出生于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "不详",
+        "description": "郑国世子",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申侯",
+      "relation": "出生于",
+      "tail": "申",
+      "attributes": {
+        "time": "不详",
+        "description": "申国国君",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "褒姒",
+      "relation": "出生于",
+      "tail": "褒国",
+      "attributes": {
+        "time": "不详",
+        "description": "褒国献女，故生于褒",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "犬戎",
+      "relation": "居住于",
+      "tail": "犬戎",
+      "attributes": {
+        "time": "不详",
+        "description": "西北游牧部族聚居地",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "周平王",
+      "relation": "居住于",
+      "tail": "镐京",
+      "attributes": {
+        "time": "即位初",
+        "description": "即位于镐京，暂居残宫",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "周平王",
+      "relation": "居住于",
+      "tail": "洛邑",
+      "attributes": {
+        "time": "平王元年夏秋",
+        "description": "东迁后定都",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "犬戎攻镐京之役",
+      "relation": "发生于",
+      "tail": "镐京",
+      "attributes": {
+        "time": "幽王十一年",
+        "description": "战役主战场",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "诸侯勤王迎立平王",
+      "relation": "发生于",
+      "tail": "申国",
+      "attributes": {
+        "time": "幽王死后",
+        "description": "决策与集结地",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "平王东迁",
+      "relation": "发生于",
+      "tail": "镐京至洛邑",
+      "attributes": {
+        "time": "平王元年",
+        "description": "全程路线",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "犬戎攻镐京之役",
+      "relation": "导致",
+      "tail": "西周灭亡",
+      "attributes": {
+        "time": "幽王十一年",
+        "description": "直接结果",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "犬戎攻镐京之役",
+      "relation": "引发",
+      "tail": "诸侯勤王迎立平王",
+      "attributes": {
+        "time": "随即",
+        "description": "应对王权真空",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "诸侯勤王迎立平王",
+      "relation": "导致",
+      "tail": "周平王即位",
+      "attributes": {
+        "time": "平王元年",
+        "description": "直接政治结果",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "犬戎持续侵扰",
+      "relation": "导致",
+      "tail": "平王东迁",
+      "attributes": {
+        "time": "平王即位后数月",
+        "description": "根本动因",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "平王东迁",
+      "relation": "导致",
+      "tail": "东周开始",
+      "attributes": {
+        "time": "平王元年",
+        "description": "历史分期标志",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "镐京",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "time": "西周时期",
+        "description": "西周国都",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "洛邑",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "time": "东周时期",
+        "description": "东周国都",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申",
+      "relation": "属于",
+      "tail": "申国",
+      "attributes": {
+        "time": "西周时期",
+        "description": "申国都城",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "岐丰",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "time": "西周时期",
+        "description": "周王畿核心区域",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "骊山",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "time": "西周时期",
+        "description": "镐京东南屏障，王畿之地",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "掘突",
+      "relation": "参与",
+      "tail": "犬戎攻镐京之役",
+      "attributes": {
+        "time": "幽王十一年",
+        "description": "率郑兵勤王，但未及救援",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "申侯",
+      "relation": "参与",
+      "tail": "犬戎攻镐京之役",
+      "attributes": {
+        "time": "幽王十一年",
+        "description": "召引犬戎，是事件发起者",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "卫武公",
+      "relation": "参与",
+      "tail": "诸侯勤王迎立平王",
+      "attributes": {
+        "time": "平王元年",
+        "description": "主导会议，推举平王",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "掘突",
+      "relation": "参与",
+      "tail": "诸侯勤王迎立平王",
+      "attributes": {
+        "time": "平王元年",
+        "description": "率兵迎驾，核心执行者",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "秦伯嬴开",
+      "relation": "参与",
+      "tail": "平王东迁",
+      "attributes": {
+        "time": "平王元年",
+        "description": "亲自领兵护驾",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "周平王",
+      "relation": "参与",
+      "tail": "平王东迁",
+      "attributes": {
+        "time": "平王元年",
+        "description": "决策者与主体",
+        "chapter": 3
+      },
+      "chapter": 3
+    },
+    {
+      "head": "卫武公",
+      "relation": "参与",
+      "tail": "平王东迁",
+      "attributes": {
+        "time": "平王元年",
+        "description": "发布安民榜，组织迁徙",
+        "chapter": 3
+      },
+      "chapter": 3
+    }
+  ]
+}

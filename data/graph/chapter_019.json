@@ -1,0 +1,1407 @@
+{
+  "chapter": 19,
+  "chapter_name": "第十九回",
+  "entities": [
+    {
+      "name": "齐桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": "公子小白",
+        "title": "齐侯",
+        "gender": "男",
+        "description": "春秋五霸之首，齐国君主，以管仲为相，倡尊王攘夷，主导诸侯会盟",
+        "faction": "齐国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "管仲",
+      "type": "人物",
+      "attributes": {
+        "alias": "管夷吾",
+        "title": "上卿、相国",
+        "gender": "男",
+        "description": "齐桓公首席辅臣，提出‘尊王攘夷’战略，主导外交与霸业布局",
+        "faction": "齐国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "宁戚",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "gender": "男",
+        "description": "齐桓公谋臣，献策助郑厉公复国以控郑制楚",
+        "faction": "齐国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "宾须无",
+      "type": "人物",
+      "attributes": {
+        "title": "大将",
+        "gender": "男",
+        "description": "齐国将领，率兵车二百乘屯栎城外，助郑厉公袭郑",
+        "faction": "齐国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "郑厉公",
+      "type": "人物",
+      "attributes": {
+        "name": "郑厉公",
+        "alias": "公子突",
+        "title": "郑伯、郑侯",
+        "gender": "男",
+        "description": "郑庄公之子，曾被逐，后借齐力复位，杀子仪而再登君位",
+        "family": "父：郑庄公；弟：子忽、子亹、子仪",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "祭足",
+      "type": "人物",
+      "attributes": {
+        "alias": "祭仲",
+        "title": "上卿、执政大臣",
+        "gender": "男",
+        "description": "郑国权臣，先后废立子忽、子亹、子仪，拥立郑厉公未果，死后郑政归叔詹",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "叔詹",
+      "type": "人物",
+      "attributes": {
+        "title": "上大夫、正卿",
+        "gender": "男",
+        "description": "郑国治国良才，非将才，继祭足掌政，助郑厉公弑子仪复位，后仍为正卿",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "傅瑕",
+      "type": "人物",
+      "attributes": {
+        "title": "守将（大陵）",
+        "gender": "男",
+        "description": "郑国大陵守将，十七年拒郑厉公于栎，后降并献计弑子仪，复位后被郑厉公诛杀以儆效尤",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "子仪",
+      "type": "人物",
+      "attributes": {
+        "alias": "姬子仪",
+        "title": "郑君（短暂在位）",
+        "gender": "男",
+        "description": "郑庄公之子，祭足所立，为郑厉公所杀，其二子亦被傅瑕所杀",
+        "family": "父：郑庄公；兄：公子突（郑厉公）、子忽、子亹",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "子忽",
+      "type": "人物",
+      "attributes": {
+        "alias": "郑昭公",
+        "title": "郑君（首次在位）",
+        "gender": "男",
+        "description": "郑庄公长子，初立为君，后被祭足逐，复位不久即被高渠弥弑杀",
+        "family": "父：郑庄公；弟：公子突、子亹、子仪",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "子亹",
+      "type": "人物",
+      "attributes": {
+        "alias": "郑子亹",
+        "title": "郑君（短暂在位）",
+        "gender": "男",
+        "description": "郑庄公之子，高渠弥所立，旋被齐襄公诱杀",
+        "family": "父：郑庄公；兄：子忽、公子突；弟：子仪",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "高渠弥",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "gender": "男",
+        "description": "郑国大夫，弑子忽而立子亹",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "原繁",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "gender": "男",
+        "description": "曾赞成立子仪，恐罪而称疾告老，被郑厉公责问后自缢",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "公子阏",
+      "type": "人物",
+      "attributes": {
+        "title": "公子",
+        "gender": "男",
+        "description": "因参与逐君之罪被郑厉公所杀",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "强鉏",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "gender": "男",
+        "description": "因逐君之罪避于叔詹家，求生得免死，被刖足",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "公父定叔",
+      "type": "人物",
+      "attributes": {
+        "title": "公子",
+        "gender": "男",
+        "description": "出奔卫国，三年后被郑厉公召回",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "堵叔",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "gender": "男",
+        "description": "郑国大夫，与叔詹、师叔并称‘三良’",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "师叔",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "gender": "男",
+        "description": "郑国大夫，与叔詹、堵叔并称‘三良’",
+        "faction": "郑国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "楚文王",
+      "type": "人物",
+      "attributes": {
+        "name": "楚文王",
+        "alias": "熊赀",
+        "title": "楚王",
+        "gender": "男",
+        "description": "楚国君主，伐蔡、伐郑，宠息妫，与齐争霸形成南北对峙",
+        "faction": "楚国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "息妫",
+      "type": "人物",
+      "attributes": {
+        "alias": "息夫人",
+        "title": "楚夫人",
+        "gender": "女",
+        "description": "息侯之妻，被楚文王所夺，三年不言，引楚伐蔡复仇",
+        "faction": "楚国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "熊囏",
+      "type": "人物",
+      "attributes": {
+        "title": "太子",
+        "gender": "男",
+        "description": "楚文王与息妫长子，后为楚王（楚堵敖）",
+        "faction": "楚国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "熊恽",
+      "type": "人物",
+      "attributes": {
+        "title": "王子",
+        "gender": "男",
+        "description": "楚文王与息妫次子，后弑兄熊囏即位，即楚成王",
+        "faction": "楚国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "蔡献舞",
+      "type": "人物",
+      "attributes": {
+        "alias": "蔡哀侯",
+        "title": "蔡侯",
+        "gender": "男",
+        "description": "因调戏息妫致息侯怒而求楚伐蔡，终肉袒请罪",
+        "faction": "蔡国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "单蔑",
+      "type": "人物",
+      "attributes": {
+        "title": "周王使者（单子）",
+        "gender": "男",
+        "description": "周釐王使臣，赴宋聘问，途经卫国",
+        "faction": "周王室",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "齐桓公",
+        "capital": "临淄",
+        "description": "春秋强国，齐桓公时期成为诸侯霸主",
+        "status": "霸主国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "郑国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "郑厉公",
+        "capital": "新郑",
+        "description": "地处中原枢纽，东迁以来强盛一时，屡经内乱，依附齐楚之间",
+        "status": "诸侯国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "楚国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "楚文王",
+        "capital": "郢",
+        "description": "南方僭号大国，地广兵强，吞并汉阳诸国，与周为敌",
+        "status": "僭国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "蔡国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "蔡献舞",
+        "capital": "上蔡",
+        "description": "诸侯国，因息妫事件遭楚伐，屈服纳贡",
+        "status": "诸侯国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "ruler": "周釐王",
+        "capital": "洛邑",
+        "description": "东周共主，权威衰微，依赖齐桓公‘尊王’以维系名义正统",
+        "status": "共主",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "卫文公（推断，文中未明示，但属当时在位）",
+        "capital": "楚丘（此时或尚在朝歌）",
+        "description": "诸侯国，地处齐、郑、宋之间，为会盟要道",
+        "status": "诸侯国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "宋桓公",
+        "capital": "商丘",
+        "description": "诸侯国，曾与齐有隙，后经周王遣使及齐会盟而归附",
+        "status": "诸侯国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "陈国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "陈宣公",
+        "capital": "宛丘",
+        "description": "诸侯国，北杏之会后事齐不贰",
+        "status": "诸侯国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "鲁庄公（推断）",
+        "capital": "曲阜",
+        "description": "诸侯国，幽之盟参与者",
+        "status": "诸侯国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "许国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "许穆公",
+        "capital": "许",
+        "description": "诸侯国，幽之盟参与者",
+        "status": "诸侯国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "邾国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "邾文公（推断）",
+        "capital": "邾",
+        "description": "诸侯国，北杏之会后事齐不贰",
+        "status": "诸侯国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "曹国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "曹昭公",
+        "capital": "陶丘",
+        "description": "诸侯国，虽未赴北杏之会，但曾同伐宋",
+        "status": "诸侯国",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "栎",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "郑国东部，近郑都新郑",
+        "description": "郑厉公流亡所居之地，齐军屯兵于此以助其复国",
+        "significance": "郑厉公复国战略支点",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "大陵",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "郑国境内",
+        "description": "傅瑕镇守之城，被宾须无绕后攻破",
+        "significance": "郑厉公复国首战关键据点",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "郑都",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "今河南新郑",
+        "description": "郑国政治中心，子仪被弑于南门太庙附近",
+        "significance": "郑厉公复位核心发生地",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "南门",
+      "type": "地点",
+      "attributes": {
+        "type": "城门",
+        "location": "郑都南侧",
+        "description": "双蛇斗于门阙，内蛇（子仪）败，外蛇（郑厉公）入太庙",
+        "significance": "天命征兆发生地，象征政权更迭",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "太庙",
+      "type": "地点",
+      "attributes": {
+        "type": "宗庙",
+        "location": "郑都内",
+        "description": "郑国宗祀之所，外蛇入此不见，喻郑厉公将主宗祀",
+        "significance": "王权正统性象征空间",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "鄄",
+      "type": "地点",
+      "attributes": {
+        "type": "会盟地",
+        "location": "卫国境内",
+        "description": "齐桓公约宋、卫、郑及周使单蔑会盟之处",
+        "significance": "齐霸业制度化重要节点（未歃血而信）",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "幽",
+      "type": "地点",
+      "attributes": {
+        "type": "会盟地",
+        "location": "宋国境内（一说齐地）",
+        "description": "齐桓公大合宋、鲁、陈、卫、郑、许诸国歃血为盟之地",
+        "significance": "正式确立齐桓公‘盟主’名号",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "洛邑",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "中原腹地",
+        "description": "周王室东都，名义天下共主所在",
+        "significance": "王权象征中心",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "擒傅暇厉公复国杀子颓惠王反正",
+      "type": "事件",
+      "attributes": {
+        "name": "郑厉公复国",
+        "time": "周釐王三年（公元前679年）夏",
+        "location": "郑国（栎、大陵、郑都）",
+        "participants": [
+          "郑厉公",
+          "宾须无",
+          "傅瑕",
+          "叔詹",
+          "子仪"
+        ],
+        "cause": "祭足死，郑政动摇；齐欲控郑以制楚；郑厉公流亡栎十七年图复位",
+        "process": "齐兵屯栎→傅瑕降并献计→叔詹伪战→子仪登城观战被刺→郑厉公入城复位→诛子仪二子",
+        "result": "郑厉公重登君位，傅瑕被诛，叔詹掌政，郑国重归齐阵营（短期）",
+        "significance": "体现齐桓公‘尊王攘夷’下以力扶正、操控诸侯内政的霸权模式",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "鄄地会盟",
+      "type": "事件",
+      "attributes": {
+        "time": "周釐王三年（公元前679年）",
+        "location": "鄄",
+        "participants": [
+          "齐桓公",
+          "宋桓公",
+          "卫文公",
+          "郑厉公",
+          "单蔑"
+        ],
+        "cause": "齐欲巩固霸业，整合未与会诸侯；周王遣使促宋归附",
+        "process": "五国集会，不歃血而揖让散会",
+        "result": "宋、卫、郑正式归附齐桓公领导体系",
+        "significance": "霸权制度化过渡形态，为幽之盟奠基",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "幽之盟",
+      "type": "事件",
+      "attributes": {
+        "time": "周釐王三年冬（公元前679年冬）",
+        "location": "幽",
+        "participants": [
+          "齐桓公",
+          "宋桓公",
+          "鲁庄公",
+          "陈宣公",
+          "卫文公",
+          "郑厉公",
+          "许穆公"
+        ],
+        "cause": "齐桓公欲确立诸侯公认盟主地位",
+        "process": "诸国歃血为盟",
+        "result": "齐桓公正式获得‘盟主’称号，霸业鼎盛",
+        "significance": "春秋首个制度化多边盟约，标志齐霸体系完成",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "楚伐蔡",
+      "type": "事件",
+      "attributes": {
+        "time": "楚文王在位期间（约前689–前677年）",
+        "location": "蔡国",
+        "participants": [
+          "楚文王",
+          "蔡献舞"
+        ],
+        "cause": "息妫被俘后泣诉，楚文王为其复仇",
+        "process": "楚军入蔡郛，蔡侯肉袒伏罪，献宝玉赎身",
+        "result": "蔡国屈服，向楚纳贡",
+        "significance": "楚势力北扩关键一步，威胁中原诸侯",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "楚伐郑",
+      "type": "事件",
+      "attributes": {
+        "time": "周釐王四年（公元前678年）",
+        "location": "郑国",
+        "participants": [
+          "楚文王",
+          "郑厉公"
+        ],
+        "cause": "郑厉公复位两年后始告楚，被楚王视为怠慢",
+        "process": "楚兴兵伐郑，郑谢罪请成",
+        "result": "郑与楚议和，转而背齐事楚",
+        "significance": "齐楚争霸格局显化，郑成为拉锯焦点",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "双蛇斗于郑南门",
+      "type": "事件",
+      "attributes": {
+        "time": "郑厉公复国前夕（周釐王三年夏）",
+        "location": "郑都南门",
+        "participants": [
+          "内蛇（象征子仪）",
+          "外蛇（象征郑厉公）"
+        ],
+        "cause": "天象异兆，被宾须无解为政权更迭之征",
+        "process": "内外二蛇斗三日，十七日后内蛇死，外蛇入太庙",
+        "result": "强化郑厉公复位合法性叙事",
+        "significance": "古代政治神学典型符号事件，服务于权力正统建构",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "上卿",
+      "type": "官职",
+      "attributes": {
+        "rank": "最高卿位",
+        "duties": "总领国政，辅佐国君，主持外交军事",
+        "holder": [
+          "管仲",
+          "祭足",
+          "叔詹"
+        ],
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "上大夫",
+      "type": "官职",
+      "attributes": {
+        "rank": "高级大夫",
+        "duties": "执掌政务，参议国事",
+        "holder": [
+          "叔詹"
+        ],
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "rank": "中高级官员",
+        "duties": "分理军政事务，封邑治民",
+        "holder": [
+          "宁戚",
+          "高渠弥",
+          "原繁",
+          "公子阏",
+          "强鉏",
+          "堵叔",
+          "师叔"
+        ],
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "大将",
+      "type": "官职",
+      "attributes": {
+        "rank": "高级武职",
+        "duties": "统率军队，执行征伐",
+        "holder": [
+          "宾须无"
+        ],
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "守将",
+      "type": "官职",
+      "attributes": {
+        "rank": "地方军事长官",
+        "duties": "镇守城邑，防御外敌",
+        "holder": [
+          "傅瑕"
+        ],
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "太子",
+      "type": "官职",
+      "attributes": {
+        "rank": "储君",
+        "duties": "监国习政，承继君位",
+        "holder": [
+          "熊囏"
+        ],
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "王子",
+      "type": "官职",
+      "attributes": {
+        "rank": "国君之子",
+        "duties": "受封食邑，参与政事",
+        "holder": [
+          "熊恽"
+        ],
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "周王使者",
+      "type": "官职",
+      "attributes": {
+        "rank": "特使",
+        "duties": "代表周王传达王命、聘问诸侯",
+        "holder": [
+          "单蔑"
+        ],
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "兵车二百乘",
+      "type": "物品",
+      "attributes": {
+        "type": "军事装备/兵力单位",
+        "description": "春秋时期一乘含甲士三人、步卒七十二人，二百乘约一万五千兵力",
+        "owner": "齐国",
+        "significance": "齐国对郑厉公复国行动投入的实质性军事支持",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "name": "齐国旗号",
+      "type": "物品",
+      "attributes": {
+        "type": "旗帜",
+        "description": "齐国军队标识，插于大陵象征占领与主权宣告",
+        "owner": "齐国",
+        "significance": "军事控制与政治合法性的视觉符号",
+        "first_chapter": 19,
+        "chapter": 19
+      },
+      "chapter": 19
+    }
+  ],
+  "relations": [
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "管仲",
+      "attributes": {
+        "time": "周釐王三年",
+        "description": "管仲为齐桓公相国，主谋霸业",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "宁戚",
+      "attributes": {
+        "time": "周釐王三年",
+        "description": "宁戚为齐桓公大夫，献助郑复国之策",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "宾须无",
+      "attributes": {
+        "time": "周釐王三年",
+        "description": "宾须无为齐桓公大将，率军助郑厉公",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公",
+      "relation": "父子",
+      "tail": "郑庄公",
+      "attributes": {
+        "description": "郑厉公为郑庄公之子",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公",
+      "relation": "兄弟",
+      "tail": "子忽",
+      "attributes": {
+        "description": "同父兄弟",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公",
+      "relation": "兄弟",
+      "tail": "子亹",
+      "attributes": {
+        "description": "同父兄弟",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公",
+      "relation": "兄弟",
+      "tail": "子仪",
+      "attributes": {
+        "description": "同父兄弟",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "子仪",
+      "relation": "兄弟",
+      "tail": "子忽",
+      "attributes": {
+        "description": "同父兄弟",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "子仪",
+      "relation": "兄弟",
+      "tail": "子亹",
+      "attributes": {
+        "description": "同父兄弟",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "祭足",
+      "relation": "辅佐",
+      "tail": "子忽",
+      "attributes": {
+        "time": "子忽初立时",
+        "description": "祭足拥立子忽为君",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "祭足",
+      "relation": "辅佐",
+      "tail": "子亹",
+      "attributes": {
+        "time": "子亹在位时",
+        "description": "祭足被高渠弥胁迫参与立子亹",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "祭足",
+      "relation": "辅佐",
+      "tail": "子仪",
+      "attributes": {
+        "time": "子仪在位时",
+        "description": "祭足拥立子仪",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "高渠弥",
+      "relation": "弑",
+      "tail": "子忽",
+      "attributes": {
+        "time": "子忽复位后不久",
+        "description": "高渠弥弑子忽立子亹",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "傅瑕",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "郑厉公流亡期间",
+        "description": "任大陵守将",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "傅瑕",
+      "relation": "参与",
+      "tail": "郑厉公复国",
+      "attributes": {
+        "time": "周釐王三年夏",
+        "description": "降齐献计，刺杀子仪",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "傅瑕",
+      "relation": "冤杀",
+      "tail": "子仪",
+      "attributes": {
+        "time": "郑都南门",
+        "description": "从后刺杀登城观战之子仪",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公",
+      "relation": "冤杀",
+      "tail": "傅瑕",
+      "attributes": {
+        "time": "复位数日后",
+        "description": "以‘心不可测’为由斩于市曹",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公",
+      "relation": "杀",
+      "tail": "公子阏",
+      "attributes": {
+        "time": "复位后",
+        "description": "治逐君之罪",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公",
+      "relation": "刖",
+      "tail": "强鉏",
+      "attributes": {
+        "time": "复位后",
+        "description": "免死而刖足",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公",
+      "relation": "流放",
+      "tail": "公父定叔",
+      "attributes": {
+        "time": "复位后",
+        "description": "初出奔卫，三年后召还",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "叔詹",
+      "relation": "辅佐",
+      "tail": "郑厉公",
+      "attributes": {
+        "time": "复国过程中",
+        "description": "伪战引子仪登城，开城迎厉公",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "叔詹",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "祭足死后",
+        "description": "继为上大夫、正卿",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "叔詹",
+      "relation": "朋友",
+      "tail": "傅瑕",
+      "attributes": {
+        "description": "文中称‘至厚’",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "楚文王",
+      "relation": "夫",
+      "tail": "息妫",
+      "attributes": {
+        "description": "息妫为楚文王夫人",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "息妫",
+      "relation": "母",
+      "tail": "熊囏",
+      "attributes": {
+        "description": "息妫长子",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "息妫",
+      "relation": "母",
+      "tail": "熊恽",
+      "attributes": {
+        "description": "息妫次子",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "楚文王",
+      "relation": "伐",
+      "tail": "蔡国",
+      "attributes": {
+        "time": "伐蔡事件发生时",
+        "description": "因息妫故兴兵伐蔡",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "楚文王",
+      "relation": "伐",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周釐王四年",
+        "description": "以郑告迟为由伐郑",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "蔡献舞",
+      "relation": "敌对",
+      "tail": "楚文王",
+      "attributes": {
+        "description": "蔡侯失礼于息妫，致楚伐蔡",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "单蔑",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "description": "周釐王使者",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "齐国",
+      "relation": "同盟",
+      "tail": "郑国",
+      "attributes": {
+        "time": "鄄地会盟至幽之盟期间",
+        "description": "郑厉公复国后与齐结盟",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "齐国",
+      "relation": "同盟",
+      "tail": "宋国",
+      "attributes": {
+        "time": "鄄地会盟后",
+        "description": "宋桓公与齐结盟",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "齐国",
+      "relation": "同盟",
+      "tail": "卫国",
+      "attributes": {
+        "time": "鄄地会盟后",
+        "description": "卫文公与齐结盟",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑国",
+      "relation": "敌对",
+      "tail": "楚国",
+      "attributes": {
+        "time": "郑厉公复国初期",
+        "description": "郑曾与楚为党，后因告迟遭伐",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑国",
+      "relation": "敌对",
+      "tail": "齐国",
+      "attributes": {
+        "time": "周釐王四年后",
+        "description": "郑背齐事楚",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公",
+      "relation": "发生于",
+      "tail": "郑都",
+      "attributes": {
+        "time": "复国当日",
+        "description": "入城、弑君、清宫均在此",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公",
+      "relation": "发生于",
+      "tail": "栎",
+      "attributes": {
+        "time": "流亡十七年及复国准备期",
+        "description": "流寓与齐军屯驻地",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公",
+      "relation": "发生于",
+      "tail": "大陵",
+      "attributes": {
+        "time": "复国首战",
+        "description": "宾须无破城处",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "双蛇斗于郑南门",
+      "relation": "发生于",
+      "tail": "南门",
+      "attributes": {
+        "time": "郑厉公复国前夕",
+        "description": "天象征兆事件",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "双蛇斗于郑南门",
+      "relation": "导致",
+      "tail": "郑厉公复国",
+      "attributes": {
+        "description": "宾须无据此断言‘君位定矣’，坚定了行动信心",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公复国",
+      "relation": "引发",
+      "tail": "鄄地会盟",
+      "attributes": {
+        "time": "同年稍后",
+        "description": "郑归附成为齐整合诸侯的关键一环",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "鄄地会盟",
+      "relation": "引发",
+      "tail": "幽之盟",
+      "attributes": {
+        "time": "同年冬",
+        "description": "五国会盟成功后扩大为八国歃血",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "郑厉公",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国君主",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "宾须无",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "description": "齐国将领",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "叔詹",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国正卿",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "傅瑕",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "description": "郑国守将",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "楚文王",
+      "relation": "属于",
+      "tail": "楚国",
+      "attributes": {
+        "description": "楚国君主",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "息妫",
+      "relation": "属于",
+      "tail": "楚国",
+      "attributes": {
+        "description": "楚国夫人",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "单蔑",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "description": "周王使者",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "兵车二百乘",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "description": "齐国派出的军事力量",
+        "chapter": 19
+      },
+      "chapter": 19
+    },
+    {
+      "head": "齐国旗号",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "description": "齐国军队标识",
+        "chapter": 19
+      },
+      "chapter": 19
+    }
+  ]
+}

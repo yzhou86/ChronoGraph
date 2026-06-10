@@ -1,0 +1,2554 @@
+{
+  "chapter": 22,
+  "chapter_name": "第二十二回",
+  "entities": [
+    {
+      "name": "公子友",
+      "type": "人物",
+      "attributes": {
+        "alias": "季友",
+        "title": "鲁国相国",
+        "gender": "男",
+        "description": "鲁庄公同母弟，手掌有‘友’字纹而得名，贤能忠直，两定鲁君（拥立子般、辅立闵公、复立僖公），鲁国安定之柱石",
+        "family": [
+          "鲁庄公",
+          "公子庆父",
+          "公子牙"
+        ],
+        "faction": "亲周礼、忠公室派",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "公子庆父",
+      "type": "人物",
+      "attributes": {
+        "alias": "仲",
+        "title": "鲁国大夫",
+        "gender": "男",
+        "description": "鲁庄公庶兄，魁伟轩昂，与哀姜私通，结党叔牙，谋弑二君（子般、闵公），鲁乱之源",
+        "family": [
+          "鲁庄公",
+          "公子牙",
+          "公子友"
+        ],
+        "faction": "篡权派",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "公子牙",
+      "type": "人物",
+      "attributes": {
+        "alias": "叔牙",
+        "title": "鲁国大夫",
+        "gender": "男",
+        "description": "鲁庄公庶弟，与庆父同母，力主立庆父为君，被季友鸩杀于鍼氏之家",
+        "family": [
+          "鲁庄公",
+          "公子庆父",
+          "公子友"
+        ],
+        "faction": "庆父党",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鲁庄公",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁国国君",
+        "gender": "男",
+        "description": "鲁桓公之子，文姜所生，即位三年纳孟任，欲立子般为嗣，临终托孤季友，病笃诛谏臣叔牙",
+        "family": [
+          "文姜",
+          "公子友",
+          "公子庆父",
+          "公子牙",
+          "子般",
+          "鲁闵公"
+        ],
+        "faction": "公室正统",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "子般",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁国君主（未正式即位即被弑）",
+        "gender": "男",
+        "description": "鲁庄公与孟任之子，庄公属意继承人，即位未逾年即被圉人荦刺杀于党氏之家",
+        "family": [
+          "鲁庄公",
+          "孟任"
+        ],
+        "faction": "公室正统继承人",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鲁闵公",
+      "type": "人物",
+      "attributes": {
+        "name": "启",
+        "title": "鲁国国君",
+        "gender": "男",
+        "description": "鲁庄公妾叔姜之子，哀姜之娣所出，齐桓公外甥，八岁即位，两年后被卜齿奇遣刺客秋亚刺杀于武闱",
+        "family": [
+          "鲁庄公",
+          "叔姜",
+          "哀姜"
+        ],
+        "faction": "公室正统继承人",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "孟任",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁庄公宠妾",
+        "gender": "女",
+        "description": "党氏之女，容色殊丽，与庄公割臂盟誓，生子般，虽未立为夫人，实掌六宫二十余年",
+        "family": [
+          "子般",
+          "党臣"
+        ],
+        "faction": "庄公内廷",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "哀姜",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁国夫人",
+        "gender": "女",
+        "description": "齐襄公之女，齐桓公侄女，文姜之侄，嫁鲁庄公，与庆父私通，主导废立，后奔邾",
+        "family": [
+          "齐襄公",
+          "文姜",
+          "齐桓公"
+        ],
+        "faction": "齐鲁联姻派/庆父同盟",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "叔姜",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁庄公妾",
+        "gender": "女",
+        "description": "哀姜之娣，随嫁入鲁，生子启（鲁闵公）",
+        "family": [
+          "哀姜",
+          "鲁闵公"
+        ],
+        "faction": "齐鲁联姻派",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "文姜",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁庄公之母、齐僖公之女",
+        "gender": "女",
+        "description": "鲁桓公夫人，与兄齐襄公私通致桓公被杀，干预鲁政，拒庄公立孟任为夫人",
+        "family": [
+          "齐僖公",
+          "齐襄公",
+          "鲁庄公"
+        ],
+        "faction": "齐鲁旧姻派",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "圉人荦",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁国养马役人",
+        "gender": "男",
+        "description": "勇力绝伦，曾飞身跃城楼、撼屋角，因被子般鞭三百怀恨，投庆父门下，刺杀子般",
+        "faction": "庆父死士",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "卜齿奇",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁国大夫",
+        "gender": "男",
+        "description": "因田产纠纷怨闵公，受庆父唆使，遣刺客秋亚夜刺闵公于武闱，旋被国人诛灭满门",
+        "faction": "庆父党羽",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "秋亚",
+      "type": "人物",
+      "attributes": {
+        "title": "刺客",
+        "gender": "男",
+        "description": "卜齿奇所募勇士，持匕首伏于武闱，刺杀鲁闵公",
+        "faction": "庆父死士",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "慎不害",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁国太傅",
+        "gender": "男",
+        "description": "闵公师傅，被庆父借故杀害于家",
+        "faction": "闵公近臣",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鍼季",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁国大夫",
+        "gender": "男",
+        "description": "奉季友命，在家中鸩杀叔牙",
+        "faction": "季友亲信",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "仲孙湫",
+      "type": "人物",
+      "attributes": {
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "齐桓公使臣，两度赴鲁察情，力劝桓公勿取鲁而助季友平乱，提出‘不去庆父，鲁难未已’",
+        "faction": "齐国卿士",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "齐桓公",
+      "type": "人物",
+      "attributes": {
+        "title": "齐国国君",
+        "gender": "男",
+        "description": "春秋五霸之首，鲁闵公外舅，支持季友复国，遣兵使臣维稳鲁政",
+        "faction": "霸主阵营",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "竖貂",
+      "type": "人物",
+      "attributes": {
+        "title": "齐国宦官、权臣",
+        "gender": "男",
+        "description": "收庆父贿赂，助其立启为鲁君（闵公）",
+        "faction": "齐国嬖臣",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "党臣",
+      "type": "人物",
+      "attributes": {
+        "title": "党氏族长",
+        "gender": "男",
+        "description": "孟任之父，子般外祖父，病卒，子般往临其丧时遇刺",
+        "family": [
+          "孟任",
+          "子般"
+        ],
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "风氏",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁庄公妾",
+        "gender": "女",
+        "description": "须句子之女，生子申（即鲁僖公）",
+        "family": [
+          "鲁僖公"
+        ],
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鲁僖公",
+      "type": "人物",
+      "attributes": {
+        "name": "申",
+        "title": "鲁国国君",
+        "gender": "男",
+        "description": "风氏所生，季友所立，鲁国中兴之主，后称僖公",
+        "family": [
+          "鲁庄公",
+          "风氏"
+        ],
+        "faction": "公室正统继承人",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "ruler": [
+          "鲁庄公",
+          "子般",
+          "鲁闵公",
+          "鲁僖公"
+        ],
+        "capital": "曲阜",
+        "description": "周初分封姬姓诸侯国，周公旦之后，以秉礼著称",
+        "status": "周王室重要藩屏",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": [
+          "齐襄公",
+          "齐桓公"
+        ],
+        "capital": "临淄",
+        "description": "姜姓诸侯国，春秋首霸，与鲁国世代联姻又屡有争端",
+        "status": "霸主国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "莒国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "莒子",
+        "capital": "莒",
+        "description": "东夷古国，与齐、鲁均有往来，文姜曾与莒医有交，庆父、哀姜先后奔莒",
+        "status": "中等诸侯国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "陈国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "陈宣公",
+        "capital": "宛丘",
+        "description": "妫姓诸侯国，季友避难之所",
+        "status": "中等诸侯国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "邾国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "邾文公",
+        "capital": "邾",
+        "description": "曹姓诸侯国，季友与公子申流亡之地，后由此返鲁",
+        "status": "小诸侯国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "郎台",
+      "type": "地点",
+      "attributes": {
+        "type": "台观",
+        "location": "鲁国境内",
+        "description": "鲁庄公游幸处，于此初见孟任并盟誓",
+        "significance": "子般出生之缘起地",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "党氏之家",
+      "type": "地点",
+      "attributes": {
+        "type": "宅邸",
+        "location": "鲁国",
+        "description": "孟任父党臣居所，子般临丧被刺之地",
+        "significance": "子般遇弑事件发生地",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "武闱",
+      "type": "地点",
+      "attributes": {
+        "type": "宫门",
+        "location": "鲁国都城",
+        "description": "鲁宫南门，闵公夜出游玩之处，遭秋亚刺杀",
+        "significance": "鲁闵公遇弑事件发生地",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "梁氏之庭",
+      "type": "地点",
+      "attributes": {
+        "type": "宅邸",
+        "location": "鲁国",
+        "description": "大夫梁氏府邸，庄公雩祭前演乐处，公子般与梁女相会、圉人荦挑逗之地",
+        "significance": "公子般与圉人荦结怨导火索地",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鍼季之家",
+      "type": "地点",
+      "attributes": {
+        "type": "宅邸",
+        "location": "鲁国",
+        "description": "叔牙待命被鸩之处",
+        "significance": "叔牙被杀事件发生地",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "落姑",
+      "type": "地点",
+      "attributes": {
+        "type": "地名",
+        "location": "齐国境内",
+        "description": "齐桓公与鲁闵公会盟之地",
+        "significance": "鲁齐政治协调关键地点",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "稷门",
+      "type": "地点",
+      "attributes": {
+        "type": "城门",
+        "location": "鲁国都城",
+        "description": "圉人荦曾飞身跃下之城楼",
+        "significance": "凸显荦勇力之空间证据",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "子般之变",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁庄公三十二年冬十月",
+        "location": "党氏之家",
+        "participants": [
+          "子般",
+          "圉人荦",
+          "庆父",
+          "党氏家众"
+        ],
+        "cause": "圉人荦被子般鞭三百怀恨，庆父唆使复仇",
+        "process": "荦逾墙伏舍外，天明突入寝室，子般取剑劈之未果，反被刺中胁部身亡",
+        "result": "子般被弑；季友出奔陈国；庆父归罪于荦并灭其家；哀姜与庆父立启为君（闵公）",
+        "significance": "鲁国第一次君位更迭流血事件，开启‘庆父不死，鲁难未已’乱局",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "闵公之弑",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁闵公二年",
+        "location": "武闱",
+        "participants": [
+          "鲁闵公",
+          "秋亚",
+          "卜齿奇",
+          "庆父",
+          "慎不害"
+        ],
+        "cause": "卜齿奇田产纠纷怨闵公，庆父煽动行刺以篡位",
+        "process": "秋亚伏武闱，闵公夜出被刺；卜齿奇夺囚；庆父杀慎不害；季友携申奔邾",
+        "result": "闵公被弑；庆父奔莒；哀姜奔邾；季友迎申归鲁即位（僖公）",
+        "significance": "鲁国二次弑君，促成季友彻底清剿庆父势力，终结连续内乱",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鸩杀叔牙",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁庄公三十二年夏",
+        "location": "鍼季之家",
+        "participants": [
+          "叔牙",
+          "季友",
+          "鍼季"
+        ],
+        "cause": "叔牙力主立庆父，危及子般继位与鲁国稳定",
+        "process": "季友假传君命召叔牙至鍼氏，封鸩酒令其自尽，鍼季强灌致死",
+        "result": "叔牙九窍流血而死；季友扫除庆父党核心；子般顺利主丧",
+        "significance": "季友以非常手段维护宗法继承，奠定‘两定鲁君’首功",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "季友奔陈",
+      "type": "事件",
+      "attributes": {
+        "time": "子般被弑后",
+        "location": "陈国",
+        "participants": [
+          "季友"
+        ],
+        "cause": "恐庆父加害",
+        "process": "闻子般之变，即日出奔",
+        "result": "暂避祸乱，为后续返国执政保存实力",
+        "significance": "季友政治韧性体现，为齐桓公介入创造条件",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "季友复国",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁闵公元年",
+        "location": "鲁国（郎地）",
+        "participants": [
+          "季友",
+          "鲁闵公",
+          "齐桓公",
+          "仲孙湫"
+        ],
+        "cause": "闵公弱小，倚重季友；齐桓公欲稳东方秩序",
+        "process": "齐桓公遣使召季友于陈，闵公候于郎地，同载归国，立为相",
+        "result": "季友执国政；鲁政渐稳；确立齐—季友合作框架",
+        "significance": "鲁国由乱入治转折点，‘两定鲁君’第二定",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "仲孙湫使鲁",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁闵公二年冬",
+        "location": "鲁国",
+        "participants": [
+          "仲孙湫",
+          "鲁闵公",
+          "季友",
+          "庆父"
+        ],
+        "cause": "齐桓公忧鲁政不稳，遣使察情",
+        "process": "仲孙湫见闵公泣不成声，转见公子申而赞其才；拒庆父贿赂；归报‘不去庆父，鲁难未已’",
+        "result": "强化齐国对庆父必除之共识；为后续国际压力铺垫",
+        "significance": "齐国深度介入鲁国内政的关键外交行动",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "庆父奔莒",
+      "type": "事件",
+      "attributes": {
+        "time": "闵公被弑后",
+        "location": "莒国",
+        "participants": [
+          "庆父"
+        ],
+        "cause": "国人围攻，知人心尽失",
+        "process": "微服商贾，载货赂奔莒",
+        "result": "暂时脱身，但丧失政治合法性",
+        "significance": "庆父政治生命终结标志，加速其败亡",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "哀姜奔邾",
+      "type": "事件",
+      "attributes": {
+        "time": "庆父奔莒后",
+        "location": "邾国",
+        "participants": [
+          "哀姜",
+          "季友"
+        ],
+        "cause": "失势无依，求季友庇护",
+        "process": "左右劝其适邾乞怜，季友拒不见",
+        "result": "哀姜政治生命终结；季友断绝旧姻余绪",
+        "significance": "鲁国肃清齐姜外戚干政的完成环节",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鲁僖公即位",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁闵公被弑后",
+        "location": "鲁国",
+        "participants": [
+          "公子申",
+          "季友",
+          "齐桓公"
+        ],
+        "cause": "闵公被弑，嫡庶序列中申为长且贤",
+        "process": "季友自邾迎申归鲁，告难于齐，齐许之，申即位为僖公",
+        "result": "鲁国恢复稳定世系；季友为相；开启中兴",
+        "significance": "‘两定鲁君’最终完成，鲁国走出连续弑君危机",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鲁国六宫之政",
+      "type": "官职",
+      "attributes": {
+        "name": "六宫之政",
+        "rank": "无品级（实际摄政权）",
+        "duties": "代行国君内廷管理、后妃册命、宫人调度等事务",
+        "holder": [
+          "孟任"
+        ],
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "相国",
+      "type": "官职",
+      "attributes": {
+        "name": "相国",
+        "rank": "上卿",
+        "duties": "总领国政、辅佐国君、统率百官",
+        "holder": [
+          "季友"
+        ],
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "太傅",
+      "type": "官职",
+      "attributes": {
+        "name": "太傅",
+        "rank": "三公之一",
+        "duties": "辅导国君、掌教化、参议国政",
+        "holder": [
+          "慎不害"
+        ],
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "圉人",
+      "type": "官职",
+      "attributes": {
+        "name": "圉人",
+        "rank": "下士",
+        "duties": "掌养马、牧畜",
+        "holder": [
+          "圉人荦"
+        ],
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鸩酒",
+      "type": "物品",
+      "attributes": {
+        "type": "毒药",
+        "description": "以鸩鸟羽毛浸制之剧毒酒，饮之立毙，九窍流血",
+        "owner": [
+          "季友",
+          "鍼季"
+        ],
+        "significance": "执行政治清洗之法定工具，象征宗法危机下的非常手段",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "利刃",
+      "type": "物品",
+      "attributes": {
+        "type": "武器",
+        "description": "刺客所用短兵，用于刺杀子般",
+        "owner": [
+          "圉人荦"
+        ],
+        "significance": "暴力夺权的直接物证",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "利匕首",
+      "type": "物品",
+      "attributes": {
+        "type": "武器",
+        "description": "秋亚所持刺杀闵公之短兵",
+        "owner": [
+          "秋亚"
+        ],
+        "significance": "第二次弑君行动的关键凶器",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "高傒",
+      "type": "人物",
+      "attributes": {
+        "title": "上卿",
+        "faction": "齐国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "公子申",
+      "type": "人物",
+      "attributes": {
+        "alias": "鲁僖公",
+        "faction": "鲁国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "季友",
+      "type": "人物",
+      "attributes": {
+        "title": "鲁国上相",
+        "faction": "鲁国",
+        "family": "桓公之孙",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "公子奚斯",
+      "type": "人物",
+      "attributes": {
+        "faction": "鲁国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "庆父",
+      "type": "人物",
+      "attributes": {
+        "alias": "仲",
+        "family": "桓公之孙",
+        "faction": "鲁国",
+        "description": "弑君者",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "莒子",
+      "type": "人物",
+      "attributes": {
+        "title": "莒国君主",
+        "faction": "莒国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "莒公子嬴拿",
+      "type": "人物",
+      "attributes": {
+        "faction": "莒国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "叔牙",
+      "type": "人物",
+      "attributes": {
+        "family": "桓公之孙",
+        "faction": "鲁国",
+        "description": "被酖杀",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "公孙敖",
+      "type": "人物",
+      "attributes": {
+        "faction": "鲁国",
+        "family": "庆父之后",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "公孙兹",
+      "type": "人物",
+      "attributes": {
+        "faction": "鲁国",
+        "family": "叔牙之后",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "管仲",
+      "type": "人物",
+      "attributes": {
+        "title": "齐国相国",
+        "faction": "齐国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "姜氏",
+      "type": "人物",
+      "attributes": {
+        "alias": "哀姜",
+        "faction": "鲁国",
+        "description": "鲁庄公夫人，参与弑君",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鲁桓公",
+      "type": "人物",
+      "attributes": {
+        "faction": "鲁国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "卫懿公",
+      "type": "人物",
+      "attributes": {
+        "faction": "卫国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "公子毁",
+      "type": "人物",
+      "attributes": {
+        "faction": "卫国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "宁速",
+      "type": "人物",
+      "attributes": {
+        "faction": "卫国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "皇子",
+      "type": "人物",
+      "attributes": {
+        "description": "齐西鄙农夫",
+        "faction": "齐国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "周惠王",
+      "type": "人物",
+      "attributes": {
+        "title": "周天子",
+        "faction": "周王室",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "卫懿公",
+        "status": "诸侯国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "邢国",
+      "type": "国家",
+      "attributes": {
+        "status": "诸侯国",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "狄",
+      "type": "国家",
+      "attributes": {
+        "status": "外族",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "南阳",
+      "type": "地点",
+      "attributes": {
+        "type": "地区",
+        "location": "齐国南部",
+        "significance": "甲士来源地",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鹿门",
+      "type": "地点",
+      "attributes": {
+        "type": "城门",
+        "location": "鲁国都城",
+        "significance": "防御邾、莒",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "汶水",
+      "type": "地点",
+      "attributes": {
+        "type": "河流",
+        "location": "齐鲁交界",
+        "significance": "庆父流寓之地",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "郦地",
+      "type": "地点",
+      "attributes": {
+        "type": "战场",
+        "location": "鲁国境内",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "夷",
+      "type": "地点",
+      "attributes": {
+        "type": "地名",
+        "location": "鲁国边境",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "大泽之陂",
+      "type": "地点",
+      "attributes": {
+        "type": "猎场",
+        "location": "齐国境内",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "成",
+      "type": "地点",
+      "attributes": {
+        "type": "采邑",
+        "location": "鲁国",
+        "significance": "孟孙氏食采地",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "郈",
+      "type": "地点",
+      "attributes": {
+        "type": "采邑",
+        "location": "鲁国",
+        "significance": "叔孙氏食采地",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "费",
+      "type": "地点",
+      "attributes": {
+        "type": "采邑",
+        "location": "鲁国",
+        "significance": "季孙氏食采地",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "汶阳之田",
+      "type": "地点",
+      "attributes": {
+        "type": "田邑",
+        "location": "鲁国",
+        "significance": "季友加封地",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "太庙",
+      "type": "地点",
+      "attributes": {
+        "type": "宗庙",
+        "location": "鲁国都城",
+        "significance": "祭祀祖先",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鲁南门",
+      "type": "地点",
+      "attributes": {
+        "type": "城门",
+        "location": "鲁国都城",
+        "significance": "预示三桓凌替之祸",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "拥立僖公",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁闵公死后",
+        "location": "鲁国",
+        "participants": [
+          "高傒",
+          "季友",
+          "公子申"
+        ],
+        "cause": "鲁闵公被弑，国无君",
+        "process": "高傒率齐兵至鲁，与季友定计拥立公子申",
+        "result": "公子申即位为鲁僖公",
+        "significance": "稳定鲁国政局，巩固齐鲁同盟",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "筑鹿门之城",
+      "type": "event",
+      "attributes": {
+        "time": "僖公元年",
+        "location": "鲁国都城",
+        "participants": [
+          "高傒",
+          "鲁人"
+        ],
+        "cause": "防邾、莒之变",
+        "process": "高傒使甲士助鲁人筑城",
+        "result": "鹿门建成",
+        "significance": "加强鲁国防御能力",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "假手莒人戮庆父",
+      "type": "event",
+      "attributes": {
+        "time": "僖公元年",
+        "location": "莒国",
+        "participants": [
+          "季友",
+          "莒子"
+        ],
+        "cause": "庆父弑君逃莒",
+        "process": "季友以重赂请莒子逐庆父",
+        "result": "莒子逐庆父出境",
+        "significance": "清除鲁国内乱根源",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "庆父自缢",
+      "type": "event",
+      "attributes": {
+        "time": "僖公元年",
+        "location": "汶水",
+        "participants": [
+          "庆父",
+          "公子奚斯"
+        ],
+        "cause": "季友坚持诛弑君者以戒后人",
+        "process": "奚斯哭于门外，庆父悟而自缢",
+        "result": "庆父死",
+        "significance": "完成大义灭亲，安定鲁政",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "季友败莒拿",
+      "type": "event",
+      "attributes": {
+        "time": "僖公元年",
+        "location": "郦地",
+        "participants": [
+          "季友",
+          "莒公子嬴拿"
+        ],
+        "cause": "莒索谢赂，鲁拒之",
+        "process": "季友以宝刀孟劳斩嬴拿",
+        "result": "鲁军全胜",
+        "significance": "震慑莒国，彰显鲁国军威",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "三桓分封",
+      "type": "event",
+      "attributes": {
+        "time": "僖公元年",
+        "location": "鲁国",
+        "participants": [
+          "鲁僖公",
+          "季友"
+        ],
+        "cause": "季友以大义灭亲后求安顿桓公诸孙",
+        "process": "僖公封公孙敖为孟孙氏、公孙兹为叔孙氏、季友为季孙氏",
+        "result": "三家鼎立，共执鲁政",
+        "significance": "开启鲁国三桓专政时代",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鲁南门自崩",
+      "type": "event",
+      "attributes": {
+        "time": "僖公元年",
+        "location": "鲁国都城",
+        "participants": [],
+        "cause": "天意示警",
+        "process": "南门无故崩塌",
+        "result": "识者以为凌替之兆",
+        "significance": "预示三桓日后僭越之祸",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "送姜氏归鲁",
+      "type": "event",
+      "attributes": {
+        "time": "僖公元年",
+        "location": "夷",
+        "participants": [
+          "齐桓公",
+          "竖貂",
+          "姜氏"
+        ],
+        "cause": "姜氏参与弑二君，齐为维系姻好而处置",
+        "process": "竖貂劝姜氏自裁于夷",
+        "result": "姜氏自缢，谥曰哀姜",
+        "significance": "平息鲁齐外交危机",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "桓公见委蛇",
+      "type": "event",
+      "attributes": {
+        "time": "周惠王十七年",
+        "location": "大泽之陂",
+        "participants": [
+          "齐桓公",
+          "竖貂",
+          "管仲",
+          "皇子"
+        ],
+        "cause": "桓公狩猎时惊见鬼物",
+        "process": "皇子解委蛇之状，桓公病愈",
+        "result": "桓公精神开爽，赐皇子粟帛",
+        "significance": "彰显齐桓公纳谏之德，衬托管仲非万能但善任众",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "狄伐卫",
+      "type": "event",
+      "attributes": {
+        "time": "周惠王十七年冬",
+        "location": "卫国",
+        "participants": [
+          "狄人",
+          "卫懿公"
+        ],
+        "cause": "狄人扩张",
+        "process": "狄破卫，杀卫懿公",
+        "result": "卫国灭亡，公子毁待立",
+        "significance": "引发齐桓公救卫之议，为后续存邢救卫张本",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "孟劳",
+      "type": "物品",
+      "attributes": {
+        "type": "宝刀",
+        "description": "长不满尺，锋利无比，削人天灵盖而刃无血痕",
+        "owner": "齐桓公→季友",
+        "significance": "助季友斩莒拿，象征齐鲁信义与武力",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "鲁国宝器",
+      "type": "物品",
+      "attributes": {
+        "type": "礼器/珍宝",
+        "description": "庆父携奔莒所载",
+        "owner": "鲁国→庆父→莒子",
+        "significance": "成为莒子贪利逐庆父的诱因",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "委蛇",
+      "type": "物品",
+      "attributes": {
+        "type": "神怪",
+        "description": "大如毂、长如辕，紫衣朱冠，恶闻轰车之声，见者必霸天下",
+        "significance": "桓公霸业之祥瑞象征",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "上卿",
+      "type": "官职",
+      "attributes": {
+        "rank": "最高卿位",
+        "duties": "辅佐国君，统率军队",
+        "holder": "高傒",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "上相",
+      "type": "官职",
+      "attributes": {
+        "rank": "鲁国最高执政官",
+        "duties": "总揽国政",
+        "holder": "季友",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "name": "齐侯",
+      "type": "官职",
+      "attributes": {
+        "rank": "诸侯爵位",
+        "duties": "统领齐国",
+        "holder": "齐桓公",
+        "first_chapter": 22,
+        "chapter": 22
+      },
+      "chapter": 22
+    }
+  ],
+  "relations": [
+    {
+      "head": "公子友",
+      "relation": "兄弟",
+      "tail": "鲁庄公",
+      "attributes": {
+        "time": "春秋早期",
+        "description": "同母兄弟",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "公子友",
+      "relation": "兄弟",
+      "tail": "公子庆父",
+      "attributes": {
+        "time": "春秋早期",
+        "description": "庶兄与同母弟",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "公子友",
+      "relation": "兄弟",
+      "tail": "公子牙",
+      "attributes": {
+        "time": "春秋早期",
+        "description": "庶弟与同母弟",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "父子",
+      "tail": "子般",
+      "attributes": {
+        "time": "庄公晚年",
+        "description": "孟任所生嫡长子",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "父子",
+      "tail": "鲁闵公",
+      "attributes": {
+        "time": "庄公晚年",
+        "description": "叔姜所生",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "父子",
+      "tail": "鲁僖公",
+      "attributes": {
+        "time": "庄公晚年",
+        "description": "风氏所生",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "子般",
+      "relation": "母子",
+      "tail": "孟任",
+      "attributes": {
+        "time": "庄公三十年前后",
+        "description": "割臂盟誓所生",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁闵公",
+      "relation": "母子",
+      "tail": "叔姜",
+      "attributes": {
+        "time": "庄公晚期",
+        "description": "哀姜之娣，随嫁入鲁",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁僖公",
+      "relation": "母子",
+      "tail": "风氏",
+      "attributes": {
+        "time": "庄公中期",
+        "description": "须句子之女",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "哀姜",
+      "relation": "夫妻",
+      "tail": "鲁庄公",
+      "attributes": {
+        "time": "庄公后期",
+        "description": "齐襄公之女，政治联姻",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "哀姜",
+      "relation": "姐妹",
+      "tail": "叔姜",
+      "attributes": {
+        "time": "出嫁前",
+        "description": "娣随姊嫁制",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "文姜",
+      "relation": "母子",
+      "tail": "鲁庄公",
+      "attributes": {
+        "time": "春秋早期",
+        "description": "鲁桓公夫人",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "文姜",
+      "relation": "姑侄",
+      "tail": "哀姜",
+      "attributes": {
+        "time": "哀姜出嫁前",
+        "description": "文姜为齐僖公女，哀姜为齐襄公女",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "齐桓公",
+      "relation": "舅甥",
+      "tail": "鲁闵公",
+      "attributes": {
+        "time": "闵公元年",
+        "description": "叔姜为齐桓公姊妹之女",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "公子庆父",
+      "relation": "敌对",
+      "tail": "公子友",
+      "attributes": {
+        "time": "庄公晚年至闵公时期",
+        "description": "政见根本对立，庆父谋篡，季友护统",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "公子庆父",
+      "relation": "同盟",
+      "tail": "公子牙",
+      "attributes": {
+        "time": "庄公在世时",
+        "description": "同母兄弟，共扶庆父为君",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "公子庆父",
+      "relation": "私通",
+      "tail": "哀姜",
+      "attributes": {
+        "time": "庄公在世后期",
+        "description": "阴使内侍往来，情好甚密",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "圉人荦",
+      "relation": "任职于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "庄公末年",
+        "description": "为圉人，职司养马",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "圉人荦",
+      "relation": "冤杀",
+      "tail": "子般",
+      "attributes": {
+        "time": "庄公三十二年冬十月",
+        "description": "因鞭背之恨，受庆父指使刺杀",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "卜齿奇",
+      "relation": "参与",
+      "tail": "闵公之弑",
+      "attributes": {
+        "time": "闵公二年",
+        "description": "主谋策划刺杀行动",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "秋亚",
+      "relation": "参与",
+      "tail": "闵公之弑",
+      "attributes": {
+        "time": "闵公二年",
+        "description": "执行刺杀者",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "慎不害",
+      "relation": "辅佐",
+      "tail": "鲁闵公",
+      "attributes": {
+        "time": "闵公元年至二年",
+        "description": "太傅，教导国君",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "慎不害",
+      "relation": "冤杀",
+      "tail": "庆父",
+      "attributes": {
+        "time": "闵公被弑当夜",
+        "description": "庆父借机清除闵公近臣",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "辅佐",
+      "tail": "子般",
+      "attributes": {
+        "time": "庄公薨后",
+        "description": "奉子般主丧，定明年改元",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "辅佐",
+      "tail": "鲁闵公",
+      "attributes": {
+        "time": "闵公元年",
+        "description": "齐桓公命立为相，托言齐侯所命",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "辅佐",
+      "tail": "鲁僖公",
+      "attributes": {
+        "time": "闵公被弑后",
+        "description": "自邾迎申归鲁即位，立为僖公",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "流放",
+      "tail": "公子牙",
+      "attributes": {
+        "time": "庄公三十二年夏",
+        "description": "鸩杀于鍼氏之家，属政治性处决",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "流放",
+      "tail": "公子庆父",
+      "attributes": {
+        "time": "闵公被弑后",
+        "description": "未直接流放，但促其奔莒，实为政治放逐",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "朋友",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "闵公元年至二年",
+        "description": "政治同盟，互信协作",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "朋友",
+      "tail": "仲孙湫",
+      "attributes": {
+        "time": "两次使鲁期间",
+        "description": "坦诚沟通，伸掌示孤掌难鸣",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "仲孙湫",
+      "relation": "辅佐",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "桓公在位期",
+        "description": "齐国重臣，献策‘不去庆父，鲁难未已’",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "西周初至春秋",
+        "description": "姬姓封国，周公之后",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "齐国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "西周初至春秋",
+        "description": "姜姓封国，太公望之后",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "郎台",
+      "relation": "发生于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "庄公三年",
+        "description": "庄公游幸处",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "党氏之家",
+      "relation": "发生于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "庄公三十二年冬十月",
+        "description": "子般遇弑地",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "武闱",
+      "relation": "发生于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "闵公二年",
+        "description": "闵公遇弑地",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鍼季之家",
+      "relation": "发生于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "庄公三十二年夏",
+        "description": "叔牙被鸩地",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "落姑",
+      "relation": "发生于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "闵公元年",
+        "description": "齐鲁会盟地",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "子般之变",
+      "relation": "导致",
+      "tail": "季友奔陈",
+      "attributes": {
+        "time": "庄公三十二年冬",
+        "description": "直接因果",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "子般之变",
+      "relation": "引发",
+      "tail": "鲁闵公即位",
+      "attributes": {
+        "time": "庄公三十二年冬",
+        "description": "庆父与哀姜立启为君",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "闵公之弑",
+      "relation": "导致",
+      "tail": "鲁僖公即位",
+      "attributes": {
+        "time": "闵公二年",
+        "description": "直接结果",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "闵公之弑",
+      "relation": "引发",
+      "tail": "庆父奔莒",
+      "attributes": {
+        "time": "闵公二年",
+        "description": "国人围攻所致",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鸩杀叔牙",
+      "relation": "参与",
+      "tail": "鍼季",
+      "attributes": {
+        "time": "庄公三十二年夏",
+        "description": "执行灌鸩者",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鸩杀叔牙",
+      "relation": "导致",
+      "tail": "子般之变缓释",
+      "attributes": {
+        "time": "庄公三十二年夏",
+        "description": "清除庆父党核心，使子般顺利即位主丧",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友奔陈",
+      "relation": "居住于",
+      "tail": "陈国",
+      "attributes": {
+        "time": "庄公三十二年冬至闵公元年",
+        "description": "政治避难",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友复国",
+      "relation": "参与",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "闵公元年",
+        "description": "齐遣使召之，授意立相",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友复国",
+      "relation": "参与",
+      "tail": "鲁闵公",
+      "attributes": {
+        "time": "闵公元年",
+        "description": "候于郎地，同载归国",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "仲孙湫使鲁",
+      "relation": "参与",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "闵公二年冬",
+        "description": "奉命出使",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "仲孙湫使鲁",
+      "relation": "参与",
+      "tail": "鲁闵公",
+      "attributes": {
+        "time": "闵公二年冬",
+        "description": "面询国政",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "仲孙湫使鲁",
+      "relation": "敌对",
+      "tail": "庆父",
+      "attributes": {
+        "time": "闵公二年冬",
+        "description": "拒其贿赂，识破其志",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "哀姜奔邾",
+      "relation": "居住于",
+      "tail": "邾国",
+      "attributes": {
+        "time": "闵公被弑后",
+        "description": "政治流亡地",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "哀姜奔邾",
+      "relation": "求见",
+      "tail": "季友",
+      "attributes": {
+        "time": "奔邾初期",
+        "description": "乞怜被拒",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁僖公即位",
+      "relation": "参与",
+      "tail": "季友",
+      "attributes": {
+        "time": "闵公被弑后",
+        "description": "主导迎立",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁僖公即位",
+      "relation": "参与",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "闵公被弑后",
+        "description": "默许并支持",
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "高傒",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "高傒",
+      "relation": "辅佐",
+      "tail": "齐桓公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "公子申",
+      "relation": "即位为",
+      "tail": "鲁僖公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "父子",
+      "tail": "行父",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "庆父",
+      "relation": "兄弟",
+      "tail": "叔牙",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "庆父",
+      "relation": "兄弟",
+      "tail": "季友",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "叔牙",
+      "relation": "兄弟",
+      "tail": "季友",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "庆父",
+      "relation": "字",
+      "tail": "仲",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "公孙敖",
+      "relation": "继承",
+      "tail": "庆父",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "公孙兹",
+      "relation": "继承",
+      "tail": "叔牙",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "继承",
+      "tail": "鲁桓公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁僖公",
+      "relation": "父子",
+      "tail": "鲁庄公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "姜氏",
+      "relation": "夫妻",
+      "tail": "鲁庄公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "姜氏",
+      "relation": "参与",
+      "tail": "弑鲁桓公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "姜氏",
+      "relation": "参与",
+      "tail": "弑鲁闵公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "父子",
+      "tail": "鲁庄公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁僖公",
+      "relation": "兄弟",
+      "tail": "鲁闵公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁僖公",
+      "relation": "兄弟",
+      "tail": "鲁庄公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "莒子",
+      "relation": "君臣",
+      "tail": "莒公子嬴拿",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "管仲",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "竖貂",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "高傒",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁僖公",
+      "relation": "君臣",
+      "tail": "季友",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁僖公",
+      "relation": "君臣",
+      "tail": "公子奚斯",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "冤杀",
+      "tail": "叔牙",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "导致",
+      "tail": "庆父自缢",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "参与",
+      "tail": "拥立僖公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "高傒",
+      "relation": "参与",
+      "tail": "拥立僖公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "公子奚斯",
+      "relation": "参与",
+      "tail": "拥立僖公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "庆父",
+      "relation": "流放",
+      "tail": "莒国",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "庆父",
+      "relation": "流放",
+      "tail": "邾国",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "庆父",
+      "relation": "流放",
+      "tail": "汶水",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "莒子",
+      "relation": "导致",
+      "tail": "庆父流放",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "导致",
+      "tail": "三桓分封",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁僖公",
+      "relation": "导致",
+      "tail": "三桓分封",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁南门",
+      "relation": "发生于",
+      "tail": "鲁国",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁南门自崩",
+      "relation": "预示",
+      "tail": "三桓凌替之祸",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "姜氏",
+      "relation": "发生于",
+      "tail": "夷",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "齐桓公",
+      "relation": "发生于",
+      "tail": "大泽之陂",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "狄",
+      "relation": "发生于",
+      "tail": "卫国",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "狄",
+      "relation": "导致",
+      "tail": "狄伐卫",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "卫懿公",
+      "relation": "发生于",
+      "tail": "卫国",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "公子毁",
+      "relation": "发生于",
+      "tail": "卫国",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "宁速",
+      "relation": "发生于",
+      "tail": "卫国",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "皇子",
+      "relation": "居住于",
+      "tail": "齐西鄙",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "孟劳",
+      "relation": "属于",
+      "tail": "齐桓公",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "孟劳",
+      "relation": "属于",
+      "tail": "季友",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁国宝器",
+      "relation": "属于",
+      "tail": "鲁国",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁国宝器",
+      "relation": "属于",
+      "tail": "庆父",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "鲁国宝器",
+      "relation": "属于",
+      "tail": "莒子",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "委蛇",
+      "relation": "属于",
+      "tail": "大泽之陂",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "受封于",
+      "tail": "费",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "公孙敖",
+      "relation": "受封于",
+      "tail": "成",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "公孙兹",
+      "relation": "受封于",
+      "tail": "郈",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季友",
+      "relation": "受封于",
+      "tail": "汶阳之田",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "孟孙氏",
+      "relation": "属于",
+      "tail": "鲁国",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "叔孙氏",
+      "relation": "属于",
+      "tail": "鲁国",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "季孙氏",
+      "relation": "属于",
+      "tail": "鲁国",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    },
+    {
+      "head": "三桓",
+      "relation": "并执",
+      "tail": "鲁政",
+      "attributes": {
+        "chapter": 22
+      },
+      "chapter": 22
+    }
+  ]
+}

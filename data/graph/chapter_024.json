@@ -1,0 +1,2870 @@
+{
+  "chapter": 24,
+  "chapter_name": "第二十四回",
+  "entities": [
+    {
+      "name": "齐桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "小白"
+        ],
+        "title": "齐侯",
+        "gender": "男",
+        "description": "春秋五霸之首，齐国君主，主持召陵之盟、首止之会，尊王攘夷之代表",
+        "faction": "齐国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "屈完",
+      "type": "人物",
+      "attributes": {
+        "title": "楚大夫",
+        "gender": "男",
+        "description": "楚成王使臣，代表楚国与齐桓公谈判，促成召陵之盟",
+        "faction": "楚国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "管仲",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "仲父"
+        ],
+        "title": "齐相、司盟",
+        "gender": "男",
+        "description": "齐桓公之相，召陵之盟司盟者，提出以包茅为辞缓兵之策",
+        "faction": "齐国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "楚成王",
+      "type": "人物",
+      "attributes": {
+        "title": "楚王",
+        "gender": "男",
+        "description": "楚国君主，三代僭号，后被迫入贡并修好于齐",
+        "faction": "楚国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "子文",
+      "type": "人物",
+      "attributes": {
+        "title": "楚令尹（文中未明言但可据史实推定为令尹）",
+        "gender": "男",
+        "description": "楚国重臣，劝谏楚成王守信履约",
+        "faction": "楚国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "许穆公",
+      "type": "人物",
+      "attributes": {
+        "title": "许国君主",
+        "gender": "男",
+        "description": "卒于伐楚途中，其丧归许国",
+        "faction": "许国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "许僖公",
+      "type": "人物",
+      "attributes": {
+        "name": "许僖公",
+        "alias": [
+          "世子业"
+        ],
+        "title": "许君",
+        "gender": "男",
+        "description": "许穆公之子，嗣位为许僖公，感念桓公德，遣师会于召陵",
+        "faction": "许国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "百佗",
+      "type": "人物",
+      "attributes": {
+        "title": "许国大夫",
+        "gender": "男",
+        "description": "许僖公所遣赴召陵会师之使臣",
+        "faction": "许国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "聃伯",
+      "type": "人物",
+      "attributes": {
+        "title": "郑国大夫",
+        "gender": "男",
+        "description": "曾被楚所执，后经管仲与屈完约定获释",
+        "faction": "郑国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "蔡侯",
+      "type": "人物",
+      "attributes": {
+        "title": "蔡国君主",
+        "gender": "男",
+        "description": "曾被楚所侵，后由屈完代为谢罪",
+        "faction": "蔡国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "辕涛涂",
+      "type": "人物",
+      "attributes": {
+        "title": "陈国大夫",
+        "gender": "男",
+        "description": "建议齐师东循海道归国以避陈郑劳费，后被桓公拘执",
+        "faction": "陈国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "申侯",
+      "type": "人物",
+      "attributes": {
+        "title": "郑国大夫",
+        "gender": "男",
+        "description": "反对辕涛涂之议，助桓公识破其私心，受赏虎牢",
+        "faction": "郑国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "鲍叔牙",
+      "type": "人物",
+      "attributes": {
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "向管仲请教以包茅为辞之深意",
+        "faction": "齐国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "周惠王",
+      "type": "人物",
+      "attributes": {
+        "title": "周天子",
+        "gender": "男",
+        "description": "东周第九代君主，欲废太子郑而立王子带",
+        "faction": "周王室",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "太子郑",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "子郑",
+          "世子郑"
+        ],
+        "title": "周世子、东宫",
+        "gender": "男",
+        "description": "周惠王嫡长子，姜后所生，后即位为周襄王",
+        "faction": "周王室",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "王子带",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "太叔带"
+        ],
+        "title": "王子",
+        "gender": "男",
+        "description": "周惠王次妃陈妫所生，受宠，图谋夺位",
+        "faction": "周王室",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "惠后",
+      "type": "人物",
+      "attributes": {
+        "title": "周惠王继后",
+        "gender": "女",
+        "description": "陈妫，王子带之母，日夜浸润惠王欲废立",
+        "faction": "周王室",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "周公孔",
+      "type": "人物",
+      "attributes": {
+        "title": "太宰",
+        "gender": "男",
+        "description": "周王室太宰，劝阻惠王勿弃齐就楚",
+        "faction": "周王室",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "隰朋",
+      "type": "人物",
+      "attributes": {
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "齐桓公使臣，赴周告服楚事，察知周室将乱，参与首止之会策划",
+        "faction": "齐国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "陈敬仲",
+      "type": "人物",
+      "attributes": {
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "桓公遣往首止筑宫迎世子郑",
+        "faction": "齐国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "伯氏",
+      "type": "人物",
+      "attributes": {
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "封地骈邑被桓公夺以益管仲",
+        "faction": "齐国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "齐桓公",
+        "capital": "临淄",
+        "description": "春秋强国，五霸之首，主导召陵之盟与首止之会",
+        "status": "诸侯盟主",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "楚国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "楚成王",
+        "capital": "郢",
+        "description": "南方大国，僭号称王三世，后与齐修好入贡",
+        "status": "半独立于周室",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "许国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "许僖公",
+        "capital": "许",
+        "description": "姜姓小国，依附齐国",
+        "status": "齐之同盟",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "陈国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "陈侯",
+        "capital": "宛丘",
+        "description": "妫姓诸侯国，曾因辕涛涂事纳赂请罪",
+        "status": "齐之同盟（表面）",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "郑国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "郑伯",
+        "capital": "新郑",
+        "description": "姬姓诸侯国，申侯受赏虎牢，郑伯心有不乐",
+        "status": "齐之同盟（存疑）",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "蔡国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "蔡侯",
+        "capital": "上蔡",
+        "description": "姬姓诸侯国，曾遭楚侵，后由屈完代为谢罪",
+        "status": "齐之同盟",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "ruler": "周惠王",
+        "capital": "洛邑",
+        "description": "东周中央政权，权威衰微，依赖齐桓公尊王",
+        "status": "名义共主",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "召陵",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "今河南郾城东",
+        "description": "齐桓公率八国诸侯驻军并与楚屈完盟誓之地",
+        "significance": "召陵之盟发生地，标志齐桓公霸业顶峰",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "首止",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "今河南睢县东南",
+        "description": "齐桓公召集诸侯拥戴太子郑之地",
+        "significance": "首止之会举办地，确立世子正统地位",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "方城",
+      "type": "地点",
+      "attributes": {
+        "type": "山险/关隘",
+        "location": "楚国北部边境",
+        "description": "楚国天然屏障，屈完称‘有方城为城’",
+        "significance": "楚国防御要地",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "汉水",
+      "type": "地点",
+      "attributes": {
+        "type": "河流",
+        "location": "流经楚国腹地",
+        "description": "楚国另一天然屏障，屈完称‘汉水为池’",
+        "significance": "楚国防御要地",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "虎牢",
+      "type": "地点",
+      "attributes": {
+        "type": "关隘",
+        "location": "今河南荥阳汜水镇",
+        "description": "郑国战略要地，桓公赐予申侯以彰其功",
+        "significance": "军事重镇，南北藩蔽",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "洛邑",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "今河南洛阳",
+        "description": "东周王都",
+        "significance": "周天子居所，天下共主象征",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "召陵之盟",
+      "type": "事件",
+      "attributes": {
+        "time": "春秋时期（具体为齐桓公三十年，前656年）",
+        "location": "召陵",
+        "participants": [
+          "齐桓公",
+          "屈完",
+          "管仲",
+          "八国诸侯"
+        ],
+        "cause": "楚不贡包茅，齐桓公率八国伐楚",
+        "process": "屈完两度使齐，桓公陈兵示威，屈完以德服人之说劝止，双方盟誓",
+        "result": "楚许入贡菁茅，齐退兵；订立‘世通盟好’盟约",
+        "significance": "不战而屈人之兵，确立齐桓公中原霸主地位",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "首止之会",
+      "type": "事件",
+      "attributes": {
+        "time": "次年夏月（前655年）",
+        "location": "首止",
+        "participants": [
+          "齐桓公",
+          "太子郑",
+          "宋、鲁、陈、卫、郑、许、曹七国诸侯"
+        ],
+        "cause": "周惠王欲废太子郑，立王子带",
+        "process": "桓公传檄会盟，筑宫迎世子，诸侯轮番献食，共戴世子",
+        "result": "世子郑地位巩固，周惠王废立图谋受阻",
+        "significance": "尊王攘夷之典范，稳定周室继承秩序",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "包茅之贡",
+      "type": "事件",
+      "attributes": {
+        "time": "召陵之盟前后",
+        "location": "召陵→洛邑",
+        "participants": [
+          "楚成王",
+          "屈完",
+          "齐桓公",
+          "周惠王"
+        ],
+        "cause": "楚自周初失职，久不贡包茅，违周礼",
+        "process": "屈完携菁茅十车及金帛赴周进贡，周惠王告庙受胙，赐命镇南",
+        "result": "楚借齐力复通于周，获周室正式承认",
+        "significance": "形式上恢复楚对周室名义臣属关系",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "东循海道争议",
+      "type": "事件",
+      "attributes": {
+        "time": "召陵班师途中",
+        "location": "陈、郑境内及东方海滨",
+        "participants": [
+          "辕涛涂",
+          "申侯",
+          "齐桓公"
+        ],
+        "cause": "避免陈郑承担大军归途粮秣供给之重负",
+        "process": "辕涛涂建言东循海道，申侯密告其私心，桓公执涛涂、赏申侯",
+        "result": "涛涂被执后陈侯纳赂请罪获赦；申侯得虎牢之赏",
+        "significance": "暴露诸侯内部利益博弈与齐桓公权术运用",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "骈邑三百户",
+      "type": "物品",
+      "attributes": {
+        "type": "封邑",
+        "description": "原属齐大夫伯氏的采邑，被桓公转赐管仲",
+        "owner": "管仲",
+        "significance": "桓公酬管仲大功之实证",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "菁茅",
+      "type": "物品",
+      "attributes": {
+        "type": "祭祀用品",
+        "description": "楚国特产，周王室缩酒专用香茅，象征贡职",
+        "owner": "楚国→周王室",
+        "significance": "召陵之盟核心物证，‘包茅不入，王祭不共’之礼制符号",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "载书",
+      "type": "物品",
+      "attributes": {
+        "type": "盟书",
+        "description": "召陵之盟所立盟约文本，载‘自今以后，世通盟好’",
+        "owner": "齐、楚及七国诸侯",
+        "significance": "春秋盟誓制度实物载体，确立国际关系准则",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "牛耳",
+      "type": "物品",
+      "attributes": {
+        "type": "礼器",
+        "description": "盟誓时执以割牲取血之器，桓公执之为主盟",
+        "owner": "齐桓公",
+        "significance": "盟主身份象征",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "胙",
+      "type": "物品",
+      "attributes": {
+        "type": "祭肉",
+        "description": "周惠王祭告文武庙后所赐楚使屈完之肉，表册命认可",
+        "owner": "屈完（代楚）",
+        "significance": "周天子对诸侯政治承认之最高礼遇",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "郑文公",
+      "type": "人物",
+      "attributes": {
+        "name": "郑文公",
+        "alias": "姬踕",
+        "title": "郑国国君",
+        "gender": "男",
+        "description": "郑国第十三任君主，反复于齐楚之间，诛杀申侯、子华",
+        "faction": "郑国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "子郑",
+      "type": "人物",
+      "attributes": {
+        "name": "子郑",
+        "alias": "姬郑",
+        "title": "王世子→周襄王",
+        "gender": "男",
+        "description": "周惠王嫡长子，后继位为周襄王",
+        "faction": "周王室",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "叔带",
+      "type": "人物",
+      "attributes": {
+        "name": "叔带",
+        "alias": "王子带",
+        "title": "太叔",
+        "gender": "男",
+        "description": "周惠王次子，惠后所生，受惠王属意为嗣",
+        "faction": "周王室（内党）",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "宰孔",
+      "type": "人物",
+      "attributes": {
+        "name": "宰孔",
+        "title": "周王室大夫",
+        "gender": "男",
+        "description": "周惠王使臣，持密书赴郑",
+        "faction": "周王室",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "孔叔",
+      "type": "人物",
+      "attributes": {
+        "name": "孔叔",
+        "title": "郑国大夫",
+        "gender": "男",
+        "description": "郑国贤臣，力谏郑伯守大义、拒楚、诛申侯、斥子华",
+        "faction": "郑国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "子华",
+      "type": "人物",
+      "attributes": {
+        "name": "子华",
+        "title": "郑国世子",
+        "gender": "男",
+        "description": "郑文公嫡长子，因惧失位密谋弑三良以附齐，事泄被杀",
+        "faction": "郑国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "子臧",
+      "type": "人物",
+      "attributes": {
+        "name": "子臧",
+        "title": "郑国公子",
+        "gender": "男",
+        "description": "郑文公庶子，燕姞所生，名兰；后奔宋被追杀",
+        "faction": "郑国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "燕姞",
+      "type": "人物",
+      "attributes": {
+        "name": "燕姞",
+        "title": "郑文公妃嫔",
+        "gender": "女",
+        "description": "南燕姞氏之女，梦伯儵赠兰而孕，生子兰（即子臧）",
+        "faction": "郑国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "叔詹",
+      "type": "人物",
+      "attributes": {
+        "name": "叔詹",
+        "title": "郑国大夫",
+        "gender": "男",
+        "description": "郑国重臣，劝子华尽孝守分，与孔叔、师叔并称‘三良’",
+        "faction": "郑国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "师叔",
+      "type": "人物",
+      "attributes": {
+        "name": "师叔",
+        "title": "郑国大夫",
+        "gender": "男",
+        "description": "郑国大夫，谏子臧勿服鹬冠，与孔叔、叔詹并称‘三良’",
+        "faction": "郑国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "令尹子文",
+      "type": "人物",
+      "attributes": {
+        "name": "子文",
+        "title": "楚国令尹",
+        "gender": "男",
+        "description": "楚国执政大臣，献策围许以解郑围",
+        "faction": "楚国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "王子虎",
+      "type": "人物",
+      "attributes": {
+        "name": "王子虎",
+        "title": "周王室大夫",
+        "gender": "男",
+        "description": "周惠王、襄王时期重要卿士，联络齐侯主持洮之会",
+        "faction": "周王室",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "召伯廖",
+      "type": "人物",
+      "attributes": {
+        "name": "召伯廖",
+        "title": "周王室卿士",
+        "gender": "男",
+        "description": "周室重臣，与周公孔共辅世子郑，问劳诸侯使臣",
+        "faction": "周王室",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "华秀老",
+      "type": "人物",
+      "attributes": {
+        "name": "华秀老",
+        "title": "宋国大夫",
+        "gender": "男",
+        "description": "宋国使臣，赴周吊唁惠王、贺襄王即位",
+        "faction": "宋国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "公孙敖",
+      "type": "人物",
+      "attributes": {
+        "name": "公孙敖",
+        "title": "鲁国大夫",
+        "gender": "男",
+        "description": "鲁国使臣，赴周吊唁惠王、贺襄王即位",
+        "faction": "鲁国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "宁速",
+      "type": "人物",
+      "attributes": {
+        "name": "宁速",
+        "title": "卫国大夫",
+        "gender": "男",
+        "description": "卫国使臣，赴周吊唁惠王、贺襄王即位",
+        "faction": "卫国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "辕选",
+      "type": "人物",
+      "attributes": {
+        "name": "辕选",
+        "title": "陈国大夫",
+        "gender": "男",
+        "description": "陈国使臣，赴周吊唁惠王、贺襄王即位",
+        "faction": "陈国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "子人师",
+      "type": "人物",
+      "attributes": {
+        "name": "子人师",
+        "title": "郑国大夫",
+        "gender": "男",
+        "description": "郑国使臣，赴周吊唁惠王、贺襄王即位；属‘三良’之一",
+        "faction": "郑国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "公子戊",
+      "type": "人物",
+      "attributes": {
+        "name": "公子戊",
+        "title": "曹国大夫",
+        "gender": "男",
+        "description": "曹国使臣，赴周吊唁惠王、贺襄王即位",
+        "faction": "曹国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "name": "宋国",
+        "ruler": "宋桓公",
+        "capital": "商丘",
+        "description": "诸侯国，参与首止之盟及洮之会",
+        "status": "诸侯国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "name": "鲁国",
+        "ruler": "鲁僖公",
+        "capital": "曲阜",
+        "description": "诸侯国，尊周礼，参与首止之盟及洮之会",
+        "status": "诸侯国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "name": "卫国",
+        "ruler": "卫文公",
+        "capital": "楚丘",
+        "description": "诸侯国，参与首止之盟及洮之会",
+        "status": "诸侯国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "曹国",
+      "type": "国家",
+      "attributes": {
+        "name": "曹国",
+        "ruler": "曹昭公",
+        "capital": "陶丘",
+        "description": "诸侯国，参与洮之会",
+        "status": "诸侯国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "南燕",
+      "type": "国家",
+      "attributes": {
+        "name": "南燕",
+        "ruler": "燕姞之父（未具名）",
+        "capital": "南燕",
+        "description": "姬姓小国，姞氏为燕姞出身国",
+        "status": "诸侯国",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "洮",
+      "type": "地点",
+      "attributes": {
+        "name": "洮",
+        "type": "地名",
+        "location": "曹国境内",
+        "description": "齐桓公大会八国诸侯之地，拥立子郑即位为襄王",
+        "significance": "完成周王室权力平稳过渡，强化诸侯尊王体制",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "新密",
+      "type": "地点",
+      "attributes": {
+        "name": "新密",
+        "type": "城邑",
+        "location": "郑国境内",
+        "description": "齐桓公伐郑时所围之城",
+        "significance": "齐郑冲突焦点之一",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "许",
+      "type": "地点",
+      "attributes": {
+        "name": "许",
+        "type": "都城",
+        "location": "许国",
+        "description": "楚国围攻之城，用以解郑之围",
+        "significance": "楚国牵制诸侯援郑的关键战场",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "宁母",
+      "type": "地点",
+      "attributes": {
+        "name": "宁母",
+        "type": "地名",
+        "location": "齐国境内",
+        "description": "齐桓公会诸侯之地，郑文公遣子华代行",
+        "significance": "齐国对郑施压与和解的转折点",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "栎",
+      "type": "地点",
+      "attributes": {
+        "name": "栎",
+        "type": "城邑",
+        "location": "郑国",
+        "description": "郑厉公流亡时居所，申侯曾事之于此",
+        "significance": "郑国内政与流亡政治的重要据点",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "首止之盟",
+      "type": "事件",
+      "attributes": {
+        "name": "首止之盟",
+        "time": "周惠王二十二年",
+        "location": "首止",
+        "participants": [
+          "齐桓公",
+          "宋桓公",
+          "鲁僖公",
+          "陈宣公",
+          "卫文公",
+          "许穆公",
+          "曹昭公",
+          "世子郑"
+        ],
+        "cause": "周惠王密命郑文公废世子郑立叔带，动摇宗法秩序",
+        "process": "齐桓公率七国诸侯会盟，世子郑临坛不歃，盟誓共翼王储",
+        "result": "确立子郑储位合法性，震慑惠后与叔带势力",
+        "significance": "维护周礼嫡长继承制，巩固齐国霸主道义权威",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "洮之会",
+      "type": "事件",
+      "attributes": {
+        "name": "洮之会",
+        "time": "周惠王二十六年冬（惠王崩后）",
+        "location": "洮",
+        "participants": [
+          "齐桓公",
+          "宋桓公",
+          "鲁僖公",
+          "卫文公",
+          "陈宣公",
+          "郑文公",
+          "曹昭公",
+          "许国代表",
+          "周世子郑"
+        ],
+        "cause": "周惠王崩，惠后叔带图谋作乱，世子郑秘告齐求援",
+        "process": "八国诸侯会于洮，共推子郑即位；八国大夫连毂赴周，假问安为名集于王城外，助世子发丧即位",
+        "result": "子郑顺利即位为周襄王，惠后叔带不敢复萌异志",
+        "significance": "实现周王室权力和平交接，是尊王攘夷实践的高峰",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "郑伯逃盟",
+      "type": "事件",
+      "attributes": {
+        "name": "郑伯逃盟",
+        "time": "首止之盟前夕",
+        "location": "首止",
+        "participants": [
+          "郑文公",
+          "申侯",
+          "孔叔"
+        ],
+        "cause": "郑文公得周惠王密书，欲舍齐从楚",
+        "process": "申侯劝归观变，郑文公托言国中有事不辞而行",
+        "result": "激怒齐桓公，引发后续伐郑",
+        "significance": "暴露郑国在齐楚间摇摆的战略困境",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "申侯之死",
+      "type": "事件",
+      "attributes": {
+        "name": "申侯之死",
+        "time": "周惠王二十六年",
+        "location": "郑国",
+        "participants": [
+          "郑文公",
+          "申侯",
+          "孔叔",
+          "辕涛涂"
+        ],
+        "cause": "申侯屡劝背齐事楚，致齐两次伐郑；辕涛涂构陷其专权媚敌",
+        "process": "郑文公召责申侯，申侯未及辩即被斩，函首献于齐军",
+        "result": "齐郑议和，郑许平",
+        "significance": "郑国清除亲楚势力，暂时回归齐国主导体系",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "子华之谋",
+      "type": "事件",
+      "attributes": {
+        "name": "子华之谋",
+        "time": "宁母之会期间",
+        "location": "宁母",
+        "participants": [
+          "子华",
+          "齐桓公",
+          "管仲",
+          "孔叔",
+          "郑文公"
+        ],
+        "cause": "子华恐失世子位，欲借齐力铲除三良以专国",
+        "process": "子华密请桓公除泄氏、孔氏、子人氏三族；管仲力谏不可；桓公伪诺而泄其谋于郑",
+        "result": "子华返郑后被囚杀，子臧奔宋被追杀",
+        "significance": "暴露宗法制度下储位危机与道德溃败，印证管仲‘礼信’之论",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "泄氏、孔氏、子人氏",
+      "type": "官职",
+      "attributes": {
+        "name": "泄氏、孔氏、子人氏",
+        "rank": "卿族",
+        "duties": "执掌郑国政事",
+        "holder": [
+          "泄氏族人",
+          "孔叔",
+          "子人师"
+        ],
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "三良",
+      "type": "官职",
+      "attributes": {
+        "name": "三良",
+        "rank": "上卿",
+        "duties": "辅佐国政，维系郑国稳定",
+        "holder": [
+          "孔叔",
+          "叔詹",
+          "师叔"
+        ],
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "令尹",
+      "type": "官职",
+      "attributes": {
+        "name": "令尹",
+        "rank": "楚国最高行政长官",
+        "duties": "总揽军政，相当于丞相",
+        "holder": [
+          "子文"
+        ],
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "王卿士",
+      "type": "官职",
+      "attributes": {
+        "name": "王卿士",
+        "rank": "周王室高级官职",
+        "duties": "辅佐天子，统领诸侯",
+        "holder": [
+          "郑武公",
+          "郑庄公"
+        ],
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "白璧",
+      "type": "物品",
+      "attributes": {
+        "name": "白璧",
+        "type": "礼器/信物",
+        "description": "楚文王赐予申侯以避祸之玉器",
+        "owner": "申侯",
+        "significance": "楚文王对申侯宠信的象征，亦为其投郑之凭信",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "兰",
+      "type": "物品",
+      "attributes": {
+        "name": "兰",
+        "type": "植物/祥瑞信物",
+        "description": "伯儵所赠，燕姞梦中所得，郑文公佩之为符，后生子兰",
+        "owner": "燕姞→子臧（郑穆公）",
+        "significance": "郑穆公得名之由，象征天命所归与国运昌盛",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "name": "玺书",
+      "type": "物品",
+      "attributes": {
+        "name": "玺书",
+        "type": "文书",
+        "description": "周惠王所颁密诏，封函甚固，授宰孔转交郑文公",
+        "owner": "周惠王",
+        "significance": "引发郑国政治转向与齐郑冲突的核心文本",
+        "first_chapter": 24,
+        "chapter": 24
+      },
+      "chapter": 24
+    }
+  ],
+  "relations": [
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "管仲",
+      "attributes": {
+        "time": "召陵之盟前后",
+        "description": "管仲为齐相，辅佐桓公成就霸业",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "隰朋",
+      "attributes": {
+        "time": "召陵之后",
+        "description": "隰朋为桓公使臣，赴周察政、告服楚",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "鲍叔牙",
+      "attributes": {
+        "time": "召陵班师途中",
+        "description": "鲍叔牙问策于管仲",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "陈敬仲",
+      "attributes": {
+        "time": "首止之会前",
+        "description": "桓公遣其筑宫迎世子",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "楚成王",
+      "relation": "君臣",
+      "tail": "屈完",
+      "attributes": {
+        "time": "召陵之盟全程",
+        "description": "屈完奉楚王命两度使齐议和",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "楚成王",
+      "relation": "君臣",
+      "tail": "子文",
+      "attributes": {
+        "time": "召陵退兵后",
+        "description": "子文谏楚王守信履约",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "许穆公",
+      "relation": "父子",
+      "tail": "许僖公",
+      "attributes": {
+        "time": "许穆公卒后",
+        "description": "世子业嗣位",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "周惠王",
+      "relation": "父子",
+      "tail": "太子郑",
+      "attributes": {
+        "time": "始终",
+        "description": "郑为姜后所生嫡长子",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "周惠王",
+      "relation": "父子",
+      "tail": "王子带",
+      "attributes": {
+        "time": "始终",
+        "description": "带为继后陈妫所生",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "周惠王",
+      "relation": "夫妻",
+      "tail": "惠后",
+      "attributes": {
+        "time": "姜后薨后",
+        "description": "陈妫继立为后",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "参与",
+      "tail": "召陵之盟",
+      "attributes": {
+        "time": "前656年",
+        "description": "主盟者",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "屈完",
+      "relation": "参与",
+      "tail": "召陵之盟",
+      "attributes": {
+        "time": "前656年",
+        "description": "楚方代表，订立盟约",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "管仲",
+      "relation": "参与",
+      "tail": "召陵之盟",
+      "attributes": {
+        "time": "前656年",
+        "description": "司盟者",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "参与",
+      "tail": "首止之会",
+      "attributes": {
+        "time": "前655年",
+        "description": "发起并主持者",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "太子郑",
+      "relation": "参与",
+      "tail": "首止之会",
+      "attributes": {
+        "time": "前655年",
+        "description": "被拥戴核心",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "召陵之盟",
+      "relation": "导致",
+      "tail": "包茅之贡",
+      "attributes": {
+        "time": "随即",
+        "description": "盟约规定楚入贡菁茅",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "包茅之贡",
+      "relation": "发生于",
+      "tail": "洛邑",
+      "attributes": {
+        "time": "召陵之后",
+        "description": "屈完赍茅至周都进贡",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "召陵之盟",
+      "relation": "发生于",
+      "tail": "召陵",
+      "attributes": {
+        "time": "前656年",
+        "description": "",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "首止之会",
+      "relation": "发生于",
+      "tail": "首止",
+      "attributes": {
+        "time": "前655年",
+        "description": "",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "始终",
+        "description": "",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "楚成王",
+      "relation": "任职于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "始终",
+        "description": "",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "周惠王",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "始终",
+        "description": "",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "屈完",
+      "relation": "辅佐",
+      "tail": "楚成王",
+      "attributes": {
+        "time": "召陵之盟前后",
+        "description": "代楚议和，保全国家",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "管仲",
+      "relation": "辅佐",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "召陵之盟前后",
+        "description": "运筹帷幄，定盟楚国",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "辕涛涂",
+      "relation": "任职于",
+      "tail": "陈国",
+      "attributes": {
+        "time": "召陵班师时",
+        "description": "陈国大夫",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "申侯",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "召陵班师时",
+        "description": "郑国大夫",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "聃伯",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "召陵之盟前",
+        "description": "郑国大夫，曾被楚执",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "蔡侯",
+      "relation": "任职于",
+      "tail": "蔡国",
+      "attributes": {
+        "time": "召陵之盟前后",
+        "description": "蔡国君主",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "冤杀",
+      "tail": "辕涛涂",
+      "attributes": {
+        "time": "班师途中",
+        "description": "虽未杀，但拘执为惩，属政治性冤抑",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "赏赐",
+      "tail": "申侯",
+      "attributes": {
+        "time": "班师途中",
+        "description": "赐虎牢之地",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "赏赐",
+      "tail": "管仲",
+      "attributes": {
+        "time": "召陵之后",
+        "description": "夺伯氏骈邑三百户益其封",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "流放",
+      "tail": "辕涛涂",
+      "attributes": {
+        "time": "班师途中",
+        "description": "执于军中，后赦免，属临时拘禁性质流放",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "屈完",
+      "relation": "出处于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "始终",
+        "description": "",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "管仲",
+      "relation": "出处于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "始终",
+        "description": "",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "召陵",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "春秋时期",
+        "description": "地理属齐之势力范围或邻境",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "首止",
+      "relation": "属于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "春秋时期",
+        "description": "卫地",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "方城",
+      "relation": "属于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "始终",
+        "description": "楚北境屏障",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "汉水",
+      "relation": "属于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "始终",
+        "description": "楚国核心流域",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "虎牢",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "始终",
+        "description": "郑国军事重镇",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "洛邑",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "始终",
+        "description": "周都",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "菁茅",
+      "relation": "用于",
+      "tail": "包茅之贡",
+      "attributes": {
+        "time": "召陵之后",
+        "description": "贡品主体",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "载书",
+      "relation": "用于",
+      "tail": "召陵之盟",
+      "attributes": {
+        "time": "前656年",
+        "description": "盟誓文书",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "牛耳",
+      "relation": "用于",
+      "tail": "召陵之盟",
+      "attributes": {
+        "time": "前656年",
+        "description": "主盟礼器",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "胙",
+      "relation": "用于",
+      "tail": "包茅之贡",
+      "attributes": {
+        "time": "屈完至周后",
+        "description": "周王赐楚之册命信物",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "敌对",
+      "tail": "楚成王",
+      "attributes": {
+        "time": "伐楚期间",
+        "description": "八国伐楚，兵临召陵",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "同盟",
+      "tail": "许僖公",
+      "attributes": {
+        "time": "召陵之盟前后",
+        "description": "许遣百佗会师",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "同盟",
+      "tail": "郑伯",
+      "attributes": {
+        "time": "召陵之盟前后",
+        "description": "郑虽心有不乐，仍属同盟体系",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "同盟",
+      "tail": "宋、鲁、陈、卫、曹",
+      "attributes": {
+        "time": "首止之会",
+        "description": "八国诸侯共会首止",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "屈完",
+      "relation": "朋友",
+      "tail": "管仲",
+      "attributes": {
+        "time": "召陵之盟后",
+        "description": "私下协商聃伯、蔡侯事宜，互信互动",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "辕涛涂",
+      "relation": "朋友",
+      "tail": "申侯",
+      "attributes": {
+        "time": "班师前",
+        "description": "曾共议东循海道之策",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "申侯",
+      "relation": "敌对",
+      "tail": "辕涛涂",
+      "attributes": {
+        "time": "班师时",
+        "description": "申侯密告致其被执",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "周惠王",
+      "relation": "父子",
+      "tail": "子郑",
+      "attributes": {
+        "time": "周惠王在位期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "周惠王",
+      "relation": "父子",
+      "tail": "叔带",
+      "attributes": {
+        "time": "周惠王在位期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "惠后",
+      "relation": "夫妻",
+      "tail": "周惠王",
+      "attributes": {
+        "time": "周惠王在位期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "惠后",
+      "relation": "母子",
+      "tail": "叔带",
+      "attributes": {
+        "time": "周惠王在位期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "父子",
+      "tail": "子华",
+      "attributes": {
+        "time": "郑文公在位期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "父子",
+      "tail": "子臧",
+      "attributes": {
+        "time": "郑文公在位期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "燕姞",
+      "relation": "母子",
+      "tail": "子臧",
+      "attributes": {
+        "time": "郑文公在位期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子华",
+      "relation": "兄弟",
+      "tail": "子臧",
+      "attributes": {
+        "time": "郑文公在位期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "孔叔",
+      "relation": "辅佐",
+      "tail": "郑文公",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "申侯",
+      "relation": "辅佐",
+      "tail": "郑文公",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "叔詹",
+      "relation": "辅佐",
+      "tail": "郑文公",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "师叔",
+      "relation": "辅佐",
+      "tail": "郑文公",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子人师",
+      "relation": "辅佐",
+      "tail": "郑文公",
+      "attributes": {
+        "time": "周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子郑",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "周惠王在位期间为世子，后为周襄王",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "宰孔",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "周惠王二十二年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "王子虎",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "周惠王末年至襄王初年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "周公孔",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "周惠王末年至襄王初年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "召伯廖",
+      "relation": "任职于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "周惠王末年至襄王初年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "隰朋",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "华秀老",
+      "relation": "任职于",
+      "tail": "宋国",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "公孙敖",
+      "relation": "任职于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "宁速",
+      "relation": "任职于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "辕选",
+      "relation": "任职于",
+      "tail": "陈国",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子人师",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "公子戊",
+      "relation": "任职于",
+      "tail": "曹国",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "百佗",
+      "relation": "任职于",
+      "tail": "许国",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "申侯",
+      "relation": "曾任于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "楚文王在位时",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子文",
+      "relation": "任职于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "楚国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "许国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "陈国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "宋国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "鲁国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "卫国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "曹国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "南燕",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "洮",
+      "relation": "属于",
+      "tail": "曹国",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "新密",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "许",
+      "relation": "属于",
+      "tail": "许国",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "宁母",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "栎",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "召陵",
+      "relation": "属于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "东周时期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "首止之盟",
+      "relation": "发生于",
+      "tail": "首止",
+      "attributes": {
+        "time": "周惠王二十二年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "洮之会",
+      "relation": "发生于",
+      "tail": "洮",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑伯逃盟",
+      "relation": "发生于",
+      "tail": "首止",
+      "attributes": {
+        "time": "周惠王二十二年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "申侯之死",
+      "relation": "发生于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子华之谋",
+      "relation": "发生于",
+      "tail": "宁母",
+      "attributes": {
+        "time": "周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "参与",
+      "tail": "首止之盟",
+      "attributes": {
+        "time": "周惠王二十二年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "参与",
+      "tail": "首止之盟",
+      "attributes": {
+        "time": "周惠王二十二年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子郑",
+      "relation": "参与",
+      "tail": "首止之盟",
+      "attributes": {
+        "time": "周惠王二十二年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "参与",
+      "tail": "洮之会",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "参与",
+      "tail": "洮之会",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子郑",
+      "relation": "参与",
+      "tail": "洮之会",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "导致",
+      "tail": "郑伯逃盟",
+      "attributes": {
+        "time": "周惠王二十二年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "周惠王",
+      "relation": "导致",
+      "tail": "郑伯逃盟",
+      "attributes": {
+        "time": "周惠王二十二年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "申侯",
+      "relation": "导致",
+      "tail": "郑伯逃盟",
+      "attributes": {
+        "time": "周惠王二十二年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "申侯",
+      "relation": "导致",
+      "tail": "申侯之死",
+      "attributes": {
+        "time": "周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "辕涛涂",
+      "relation": "导致",
+      "tail": "申侯之死",
+      "attributes": {
+        "time": "周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子华",
+      "relation": "导致",
+      "tail": "子华之谋",
+      "attributes": {
+        "time": "周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "管仲",
+      "relation": "阻止",
+      "tail": "子华之谋",
+      "attributes": {
+        "time": "周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "冤杀",
+      "tail": "申侯",
+      "attributes": {
+        "time": "周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "冤杀",
+      "tail": "子华",
+      "attributes": {
+        "time": "周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "流放",
+      "tail": "子臧",
+      "attributes": {
+        "time": "周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "杀",
+      "tail": "子臧",
+      "attributes": {
+        "time": "周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "辅佐",
+      "tail": "子郑",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "孔叔",
+      "relation": "辅佐",
+      "tail": "子华",
+      "attributes": {
+        "time": "子华为世子期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "叔詹",
+      "relation": "辅佐",
+      "tail": "子华",
+      "attributes": {
+        "time": "子华为世子期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "师叔",
+      "relation": "辅佐",
+      "tail": "子华",
+      "attributes": {
+        "time": "子华为世子期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子华",
+      "relation": "敌对",
+      "tail": "叔詹",
+      "attributes": {
+        "time": "子华为世子期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子华",
+      "relation": "敌对",
+      "tail": "孔叔",
+      "attributes": {
+        "time": "子华为世子期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子华",
+      "relation": "敌对",
+      "tail": "师叔",
+      "attributes": {
+        "time": "子华为世子期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子臧",
+      "relation": "敌对",
+      "tail": "子华",
+      "attributes": {
+        "time": "子华为世子期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "朋友",
+      "tail": "申侯",
+      "attributes": {
+        "time": "申侯仕郑初期",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "楚文王",
+      "relation": "朋友",
+      "tail": "申侯",
+      "attributes": {
+        "time": "申侯仕楚时",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑厉公",
+      "relation": "朋友",
+      "tail": "申侯",
+      "attributes": {
+        "time": "申侯仕郑于栎时",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子郑",
+      "relation": "同盟",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "首止之盟后",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子郑",
+      "relation": "同盟",
+      "tail": "郑文公",
+      "attributes": {
+        "time": "郑文公赴洮之会时",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "同盟",
+      "tail": "郑文公",
+      "attributes": {
+        "time": "宁母之会后",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "同盟",
+      "tail": "楚成王",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年部分时段",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "申侯",
+      "relation": "同盟",
+      "tail": "楚成王",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子华",
+      "relation": "同盟",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "宁母之会期间（表面）",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子华",
+      "relation": "引发",
+      "tail": "子华之谋",
+      "attributes": {
+        "time": "宁母之会期间",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "周惠王",
+      "relation": "引发",
+      "tail": "首止之盟",
+      "attributes": {
+        "time": "周惠王二十二年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "引发",
+      "tail": "首止之盟",
+      "attributes": {
+        "time": "周惠王二十二年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "齐桓公",
+      "relation": "引发",
+      "tail": "洮之会",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子郑",
+      "relation": "引发",
+      "tail": "洮之会",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子华",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子臧",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "燕姞",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "申侯",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "郑厉公复国后至周惠王二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "孔叔",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "叔詹",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "师叔",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周惠王二十二年至二十六年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子人师",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "周惠王二十六年冬",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "郑文公",
+      "relation": "出生于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "早年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子华",
+      "relation": "出生于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "早年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "子臧",
+      "relation": "出生于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "早年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "燕姞",
+      "relation": "出生于",
+      "tail": "南燕",
+      "attributes": {
+        "time": "早年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "申侯",
+      "relation": "出生于",
+      "tail": "申国（或楚，文中未明）",
+      "attributes": {
+        "time": "早年",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "白璧",
+      "relation": "所有者",
+      "tail": "申侯",
+      "attributes": {
+        "time": "楚文王赐后",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "兰",
+      "relation": "所有者",
+      "tail": "子臧",
+      "attributes": {
+        "time": "出生后",
+        "chapter": 24
+      },
+      "chapter": 24
+    },
+    {
+      "head": "玺书",
+      "relation": "所有者",
+      "tail": "周惠王",
+      "attributes": {
+        "time": "周惠王二十二年",
+        "chapter": 24
+      },
+      "chapter": 24
+    }
+  ]
+}

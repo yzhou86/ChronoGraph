@@ -1,0 +1,2774 @@
+{
+  "chapter": 25,
+  "chapter_name": "第二十五回",
+  "entities": [
+    {
+      "name": "晋献公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬诡诸"
+        ],
+        "title": [
+          "晋国国君",
+          "诸侯"
+        ],
+        "gender": "男",
+        "description": "晋武公之子，春秋时期晋国第19任国君；晚年宠骊姬、疏太子，酿成骊姬之乱；以权谋著称，采纳荀息‘假途灭虢’之策，开晋国扩张先河。",
+        "family": {
+          "father": "晋武公",
+          "son": [
+            "申生",
+            "重耳",
+            "夷吾",
+            "奚齐"
+          ],
+          "consort": [
+            "骊姬",
+            "齐姜",
+            "贾君"
+          ]
+        },
+        "faction": "晋公室",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "骊姬",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "夫人",
+          "宠妃"
+        ],
+        "gender": "女",
+        "description": "骊戎之女，晋献公伐骊戎所得；工于心计，为立己子奚齐为嗣，构陷太子申生，主导‘夜半泣诉’‘借狄试将’‘假道灭虢’等连环阴谋，是骊姬之乱核心策划者。",
+        "family": {
+          "husband": "晋献公",
+          "son": "奚齐"
+        },
+        "faction": "骊姬集团",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "申生",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "太子申生",
+          "曲沃伯"
+        ],
+        "title": [
+          "太子",
+          "曲沃主"
+        ],
+        "gender": "男",
+        "description": "晋献公嫡长子，齐姜所生；仁厚精洁，屡将兵有功，治曲沃深得民心；被骊姬诬为‘外仁内忍’‘欲靖国而祸君’，终被迫出征皋落、伐虢，战功反招忌，后自缢于曲沃。",
+        "family": {
+          "father": "晋献公",
+          "mother": "齐姜",
+          "brother": [
+            "重耳",
+            "夷吾",
+            "奚齐"
+          ]
+        },
+        "faction": "太子党",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "奚齐",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "少子",
+          "嗣君（未即位）"
+        ],
+        "gender": "男",
+        "description": "骊姬所生之子；晋献公晚年属意其继位，然未及即位即被里克所杀，引发晋国持续内乱。",
+        "family": {
+          "father": "晋献公",
+          "mother": "骊姬"
+        },
+        "faction": "骊姬集团",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "优施",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "优人",
+          "伶官"
+        ],
+        "gender": "男",
+        "description": "晋献公宠信的乐师，骊姬心腹谋士；首倡‘以次去三公子’之策，精准剖析申生性格弱点（耻自污、惮贼人），设计‘夜泣诬陷’话术，是阴谋理论奠基者。",
+        "family": {},
+        "faction": "骊姬集团",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "里克",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "少傅里克"
+        ],
+        "title": [
+          "少傅",
+          "大将"
+        ],
+        "gender": "男",
+        "description": "晋国重臣，太子申生支持者；力谏‘太子监国不可帅师’，预见骊姬之乱危局；后率军灭虢，又杀奚齐、卓子，主导迎立惠公，终被惠公所杀。",
+        "family": {},
+        "faction": "太子党/旧卿势力",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "狐突",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "大夫"
+        ],
+        "gender": "男",
+        "description": "晋国老臣，重耳、夷吾之师；洞悉政局险恶，预言‘危哉乎公子’，劝申生避祸未果，遂托疾杜门，明哲保身；后助重耳返国。",
+        "family": {
+          "student": [
+            "重耳",
+            "夷吾"
+          ]
+        },
+        "faction": "太子党/稳健派",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "荀息",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "智荀息"
+        ],
+        "title": [
+          "大夫",
+          "上大夫"
+        ],
+        "gender": "男",
+        "description": "晋国首席谋臣，以智谋著称；提出‘假途灭虢’战略：先赂虢以懈其政，再赂虞以借道，最终一箭双雕；主张‘寄璧外府，养马外厩’，体现其深远政治眼光与务实权变思想。",
+        "family": {},
+        "faction": "晋献公核心幕僚",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "虢公丑",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "虢公"
+        ],
+        "title": [
+          "虢国国君"
+        ],
+        "gender": "男",
+        "description": "西虢末代君主；好兵而骄，屡侵晋南鄙；贪恋晋国女乐，疏斥忠臣舟之侨，沉溺声色致政事怠废；犬戎之战虽初胜，终因两线受敌而亡国。",
+        "family": {},
+        "faction": "虢国公室",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "舟之侨",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "大夫"
+        ],
+        "gender": "男",
+        "description": "虢国贤臣；两次直谏虢公勿受晋女乐，指出‘此晋所以钓虢也’；被贬守下阳关，后误信虞公‘助战’之诈，开关纳晋车，致下阳失守，降晋为向导。",
+        "family": {},
+        "faction": "虢国忠臣集团",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "宫之奇",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "大夫"
+        ],
+        "gender": "男",
+        "description": "虞国贤臣；提出‘唇亡齿寒’千古名喻，力谏虞公勿借道于晋；洞察晋灭虢必及虞之逻辑链；见谏阻无效，举族出奔，不言所之，保全气节。",
+        "family": {},
+        "faction": "虞国贤臣集团",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "百里奚",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "五羖大夫（后）"
+        ],
+        "title": [
+          "大夫"
+        ],
+        "gender": "男",
+        "description": "虞国贤臣；与宫之奇并称‘虞有贤臣二人’；以‘委珠玉于道’喻强谏愚君之无益，主张审时度势；虞亡后被晋俘为奴，后饲牛于秦，终被秦穆公拜相，成就‘穷百里饲牛拜相’典故（本段仅伏笔）。",
+        "family": {},
+        "faction": "虞国贤臣集团",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "虞公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "虞侯"
+        ],
+        "title": [
+          "虞国国君"
+        ],
+        "gender": "男",
+        "description": "虞国末代君主；性贪而愚，轻信‘晋不爱重宝以交欢’之辞，拒纳宫之奇‘唇亡齿寒’之谏，为垂棘之璧、屈产之乘所惑，主动献关助晋，致虞国速亡。",
+        "family": {},
+        "faction": "虞国公室",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "赤狄皋落氏",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "皋落氏"
+        ],
+        "title": [
+          "狄族部族首领"
+        ],
+        "gender": "未知",
+        "description": "赤狄分支，居晋东鄙；屡侵晋国，成为骊姬构陷申生的工具——献公命申生伐之以‘观其能用众与否’；战败于稷桑。",
+        "family": {},
+        "faction": "狄族势力",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "犬戎",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "戎"
+        ],
+        "title": [
+          "戎族部落"
+        ],
+        "gender": "未知",
+        "description": "西戎一支；受晋贿赂侵扰虢境，初败于渭虢，后倾国来攻，与虢公大战于桑田，牵制虢军主力，为晋伐虢创造战机。",
+        "family": {},
+        "faction": "戎族势力",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "晋国",
+      "type": "国家",
+      "attributes": {
+        "name": "晋",
+        "ruler": "晋献公",
+        "capital": "绛（新田尚未迁，此时为翼/绛）",
+        "description": "周代诸侯国，姬姓，始封君唐叔虞；春秋初期强国，献公时期通过兼并小国（如耿、霍、魏）及‘假途灭虢’实现领土倍增，奠定霸业基础。",
+        "status": "强国",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "虢国",
+      "type": "国家",
+      "attributes": {
+        "name": "虢",
+        "ruler": "虢公丑",
+        "capital": "上阳",
+        "description": "姬姓诸侯国，周文王弟虢仲、虢叔之后；分北虢（虞南）、西虢（今宝鸡）；本段指北虢（与虞接壤）；‘唇齿相依’之国，以军事强盛著称但政治腐败。",
+        "status": "将亡之国",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "虞国",
+      "type": "国家",
+      "attributes": {
+        "name": "虞",
+        "ruler": "虞公",
+        "capital": "虞城（今山西平陆北）",
+        "description": "姬姓诸侯国，周太王古公亶父之子虞仲之后；地狭民寡，与虢‘同姓比邻，唇齿相依’；因贪鄙短视，借道予晋，终致‘虢亡虞亦不存’。",
+        "status": "将亡之国",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "曲沃",
+      "type": "地点",
+      "attributes": {
+        "name": "曲沃",
+        "type": "城邑",
+        "location": "晋国南部，今山西闻喜东北",
+        "description": "晋国别都，原为桓叔封地；申生长期治理，‘甚加惠于民，民乐为之死’，成为其政治根基与军事基地。",
+        "significance": "太子势力中心，晋国内部权力二元结构象征",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "稷桑",
+      "type": "地点",
+      "attributes": {
+        "name": "稷桑",
+        "type": "战场",
+        "location": "晋国东部边境",
+        "description": "申生与赤狄皋落氏决战之地；申生‘大战’获胜，‘献捷于献公’，反加剧骊姬忌惮。",
+        "significance": "申生军事能力证明地，亦是悲剧转折点",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "下阳",
+      "type": "地点",
+      "attributes": {
+        "name": "下阳",
+        "type": "关隘",
+        "location": "虢国东南门户，今山西平陆东北",
+        "description": "虢国防御晋国之要塞，‘虢都上阳之门户’；虞公献关，舟之侨开关纳晋铁叶车，晋甲士突袭夺关。",
+        "significance": "假途灭虢第一突破口，地理枢纽",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "上阳",
+      "type": "地点",
+      "attributes": {
+        "name": "上阳",
+        "type": "都城",
+        "location": "虢国核心，今河南陕县东南",
+        "description": "虢国都城；里克破下阳后‘望上阳进发’，标志灭虢战役进入总攻阶段。",
+        "significance": "虢国政治心脏，灭虢终极目标",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "桑田",
+      "type": "地点",
+      "attributes": {
+        "name": "桑田",
+        "type": "战场",
+        "location": "虢国境内",
+        "description": "虢公与犬戎主力决战之地；‘相持于桑田’，牵制虢军无法回援下阳。",
+        "significance": "晋国‘驱虎吞狼’战略关键支点",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "渭虢",
+      "type": "地点",
+      "attributes": {
+        "name": "渭虢",
+        "type": "战场",
+        "location": "渭水与虢境交界处",
+        "description": "犬戎首次侵虢被击败之地，‘为虢兵所败’，刺激犬戎倾国来攻。",
+        "significance": "犬戎全面介入虢事的导火索地点",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "皋落氏之役",
+      "type": "事件",
+      "attributes": {
+        "name": "皋落氏之役",
+        "time": "晋献公十八年左右（公元前659年）",
+        "location": "稷桑",
+        "participants": [
+          "申生",
+          "赤狄皋落氏",
+          "晋献公（决策者）"
+        ],
+        "cause": "骊姬建议‘使之将兵伐狄，以观其能用众与否’，实为制造罪名或验证威胁",
+        "process": "申生率曲沃之众出征，在稷桑与皋落氏大战，皋落氏败走，申生献捷",
+        "result": "申生战功卓著，但‘罪未著也’，骊姬更忧其威，献公踌躇",
+        "significance": "骊姬构陷计划第二步，暴露‘功高震主’逻辑，加速太子危机",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "假途灭虢",
+      "type": "事件",
+      "attributes": {
+        "name": "假途灭虢",
+        "time": "晋献公二十二年（公元前655年）",
+        "location": [
+          "虞国",
+          "下阳",
+          "上阳"
+        ],
+        "participants": [
+          "晋献公",
+          "荀息",
+          "里克",
+          "虞公",
+          "虢公丑",
+          "宫之奇",
+          "百里奚",
+          "舟之侨"
+        ],
+        "cause": "虢屡侵晋南鄙；晋欲扩张，但虞虢‘唇齿相依’，难以分击",
+        "process": "荀息献策：先赂虢女乐使其怠政→再赂虞璧马借道→虞献下阳关→晋军突入破下阳→虢亡→虞亦不存",
+        "result": "晋灭虢，获其地；旋即回师灭虞；‘垂棘之璧’‘屈产之乘’复归晋",
+        "significance": "中国军事史上经典战略欺骗案例；‘唇亡齿寒’成语出处；晋国崛起关键一役",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "夜半泣诉",
+      "type": "事件",
+      "attributes": {
+        "name": "夜半泣诉",
+        "time": "皋落之役前",
+        "location": "晋宫",
+        "participants": [
+          "骊姬",
+          "晋献公"
+        ],
+        "cause": "骊姬欲废申生立奚齐，需动摇献公对申生的信任",
+        "process": "骊姬夜半泣告，伪称申生诽谤‘君惑于妾必乱国’，劝献公杀己‘以谢申生’，并引幽王不杀宜臼致东周之乱为证",
+        "result": "献公‘意悚然’，开始怀疑申生，为后续构陷铺平心理基础",
+        "significance": "骊姬之乱的意识形态起点，成功将政治斗争包装为‘靖国’大义",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "垂棘之璧",
+      "type": "物品",
+      "attributes": {
+        "name": "垂棘之璧",
+        "type": "玉器",
+        "description": "晋国至宝，产于垂棘之地（今山西潞城北）的美玉雕琢而成；与‘屈产之乘’并为荀息指定贿虞之物。",
+        "owner": "晋献公",
+        "significance": "象征晋国国力与诚意；虞公‘手弄璧而目视马’，暴露其贪鄙本质；后随虞亡复归晋",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "屈产之乘",
+      "type": "物品",
+      "attributes": {
+        "name": "屈产之乘",
+        "type": "马匹",
+        "description": "屈地产良马，‘乘’指四马一车之制，此处代指顶级战车与骏马组合；与垂棘之璧并为晋国镇国之宝。",
+        "owner": "晋献公",
+        "significance": "军事实力象征；虞公见之‘回嗔作喜’，成为撬动其决策的关键杠杆",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "铁叶车",
+      "type": "物品",
+      "attributes": {
+        "name": "铁叶车",
+        "type": "战车",
+        "description": "荀息为虞公特制的伪装战车，外覆铁叶，内藏晋国甲士；以‘助虢战’为名骗开下阳关。",
+        "owner": "晋国（荀息调度）",
+        "significance": "战术欺骗核心载体，体现晋国军工与谋略结合水平",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "女乐",
+      "type": "物品",
+      "attributes": {
+        "name": "女乐",
+        "type": "礼乐用品/人员",
+        "description": "晋国精选美女组成的歌舞团；荀息建议‘教之歌舞，盛其车服’后献于虢公，致其‘日听淫声，夜接美色，视朝稀疏’。",
+        "owner": "晋国",
+        "significance": "文化渗透武器，首开‘糖衣炮弹’式外交先河",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "少傅",
+      "type": "官职",
+      "attributes": {
+        "name": "少傅",
+        "rank": "三公（太师、太傅、太保）之副，位列上卿",
+        "duties": "辅佐太子，教导德行与政事，太子监国时为首席顾问",
+        "holder": "里克",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "大将",
+      "type": "官职",
+      "attributes": {
+        "name": "大将",
+        "rank": "最高军事统帅（战时临时任命）",
+        "duties": "统领全军，制定作战方略，临阵指挥",
+        "holder": "里克",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "大夫",
+        "rank": "卿士阶层，世袭贵族",
+        "duties": "参与国政、出使、领兵、治邑",
+        "holder": [
+          "荀息",
+          "宫之奇",
+          "百里奚",
+          "舟之侨",
+          "狐突"
+        ],
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "虢公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "虢国君主",
+          "虢君"
+        ],
+        "title": "虢国国君",
+        "gender": "男",
+        "description": "虢国末代君主，刚愎自用，拒降晋军，弃国奔京师，后下落不明。",
+        "family": {
+          "father": "虢国先君"
+        },
+        "faction": "虢国公室",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "杜氏",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "百里奚妻"
+        ],
+        "title": "",
+        "gender": "女",
+        "description": "百里奚之妻，贤慧坚贞，宰伏雌、炊扊扅饯夫远行，嘱‘富贵勿相忘’；国破后流落失散。",
+        "family": {
+          "husband": "百里奚",
+          "son": "孟明视"
+        },
+        "faction": "",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "蹇叔",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "子桑（误记，实为公孙枝字；此处蹇叔无字载）"
+        ],
+        "title": "隐士、贤者",
+        "gender": "男",
+        "description": "齐国食至隐士，识百里奚于微时，结为兄弟；力劝其慎仕，预言王子颓、虞公必败；约居宋鸣鹿村。",
+        "family": {},
+        "faction": "士人清流",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "秦穆公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "任好"
+        ],
+        "title": "秦国国君",
+        "gender": "男",
+        "description": "秦国明君，即位六年求娶晋女，礼贤下士，得公孙枝、后得百里奚，开启秦霸西戎之路。",
+        "family": {
+          "wife": "伯姬（后）"
+        },
+        "faction": "秦国公室",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "公子絷",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "秦国大夫",
+        "gender": "男",
+        "description": "秦穆公使臣，两度赴晋议婚、纳币；途中识拔公孙枝；转达晋以百里奚为媵之事。",
+        "family": {},
+        "faction": "秦国公室",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "公孙枝",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "子桑"
+        ],
+        "title": "秦国大夫",
+        "gender": "男",
+        "description": "晋国疏族，力能扛鼎，被公子絷识于陇亩，荐于秦穆公，成为秦重要卿臣。",
+        "family": {},
+        "faction": "秦国新兴贵族",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "太史苏",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国太史",
+        "gender": "男",
+        "description": "晋国史官兼卜筮官，据《归妹》卦谏阻秦晋联姻，强调‘西邻责言’不吉，主张从筮。",
+        "family": {},
+        "faction": "晋国传统礼法派",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "郭偃",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国太卜",
+        "gender": "男",
+        "description": "晋国占卜官，以龟卜得‘上吉’，断词‘松柏为邻，世作舅甥’，力主许婚。",
+        "family": {},
+        "faction": "晋国实务决策派",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "秦国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "秦穆公",
+        "capital": "雍",
+        "description": "西陲大国，正处上升期，积极联姻中原强国以提升地位，为后续霸业奠基。",
+        "status": "崛起中",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "ruler": "周惠王（文中‘王子颓’为其弟，叛乱失败）",
+        "capital": "洛邑",
+        "description": "名义天下共主，但王权衰微，王子颓之乱反映其内政失控。",
+        "status": "衰微",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "虞城",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "今山西平陆县北",
+        "description": "虞国都城，晋军借道伐虢后回师突袭之地。",
+        "significance": "虞国政治中心，假道与覆灭双重象征地",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "箕山",
+      "type": "地点",
+      "attributes": {
+        "type": "山名",
+        "location": "虞国境内",
+        "description": "虞公与晋献公约定狩猎之地，晋军趁机袭取虞城。",
+        "significance": "晋军实施‘明修栈道，暗度陈仓’战术的关键空间支点",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "京师",
+      "type": "地点",
+      "attributes": {
+        "type": "都城（特指周王都）",
+        "location": "洛邑（今洛阳）",
+        "description": "虢公兵败后奔逃目的地，寻求周天子庇护。",
+        "significance": "周王室权威象征，虢公最后政治寄托",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "食至",
+      "type": "地点",
+      "attributes": {
+        "type": "邑名",
+        "location": "齐国境内",
+        "description": "蹇叔隐居地，百里奚乞食并被识才之处。",
+        "significance": "贤士相遇、士人网络形成之地",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "鸣鹿村",
+      "type": "地点",
+      "attributes": {
+        "type": "村落",
+        "location": "宋国境内",
+        "description": "蹇叔约定未来隐居之所，体现其超然政治立场。",
+        "significance": "士人精神家园象征，与庙堂对立",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "宛城",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "楚国北部（今河南南阳）",
+        "description": "百里奚逃亡途中被楚野人擒获并牧马之地。",
+        "significance": "百里奚人生低谷与转折点，连接晋、秦、楚三国",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "南海",
+      "type": "地点",
+      "attributes": {
+        "type": "地域（泛指）",
+        "location": "楚国南部边地",
+        "description": "楚王命百里奚牧马之所，非实指地理南海。",
+        "significance": "边缘化职位，反衬其才能",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "假道伐虢",
+      "type": "事件",
+      "attributes": {
+        "time": "春秋早期（前658年左右）",
+        "location": [
+          "下阳",
+          "上阳",
+          "虞城"
+        ],
+        "participants": [
+          "晋献公",
+          "荀息",
+          "里克",
+          "虞公",
+          "虢公"
+        ],
+        "cause": "晋欲吞并虢国，但虢虞毗邻，须借道虞国；虞公贪图晋国贿赂（垂棘之璧、屈产之乘）。",
+        "process": "荀息献策→晋遣使赂虞→虞公拒宫之奇谏→许道→晋军先灭下阳→再破上阳→回师袭虞城。",
+        "result": "虢国灭亡；虞国灭亡；晋获虢、虞两国土地、人口、府库；秦晋联姻启动。",
+        "significance": "中国古代经典战略案例，‘唇亡齿寒’典故出处，标志晋国霸业开端",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "虞公失国",
+      "type": "事件",
+      "attributes": {
+        "time": "紧随虢亡之后（前655年）",
+        "location": [
+          "虞城",
+          "箕山"
+        ],
+        "participants": [
+          "虞公",
+          "晋献公",
+          "里克",
+          "百里奚",
+          "舟之侨"
+        ],
+        "cause": "虞公轻信晋‘接应’说辞，倾国出猎，致都城空虚。",
+        "process": "虞公郊迎晋侯→同猎箕山→晋军佯猎实袭→火起报信→百里奚密谏→虞公仓皇回撤→城楼见晋将→拒降被围。",
+        "result": "虞公被俘，囚于晋军；虞国宗庙社稷覆灭；百里奚为媵入秦。",
+        "significance": "背信弃义者自食其果的道德寓言；暴露小国在大国博弈中的脆弱性",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "百里奚流亡",
+      "type": "事件",
+      "attributes": {
+        "time": "虞亡后至入秦前（约前655–前651年）",
+        "location": [
+          "虞城",
+          "晋国",
+          "宋国（途经）",
+          "楚国（宛城、南海）"
+        ],
+        "participants": [
+          "百里奚",
+          "杜氏",
+          "蹇叔",
+          "楚王"
+        ],
+        "cause": "不愿仕晋为臣，坚守士节；又恐仕仇国失节。",
+        "process": "拒为晋媵→中途逃亡→欲适宋受阻→改道入楚→被野人执→牧牛有方→荐于楚王→牧马南海。",
+        "result": "百里奚身份由大夫沦为圉人，但才能终被秦知。",
+        "significance": "士人风骨与命运沉浮的史诗，凸显‘待价而沽’的儒家士人观",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "秦晋联姻",
+      "type": "事件",
+      "attributes": {
+        "time": "晋献公在位后期（前655年后）",
+        "location": [
+          "秦国",
+          "晋国"
+        ],
+        "participants": [
+          "秦穆公",
+          "晋献公",
+          "公子絷",
+          "太史苏",
+          "郭偃",
+          "伯姬"
+        ],
+        "cause": "秦欲提升国际地位，晋欲巩固霸权，双方有政治联姻需求。",
+        "process": "秦遣公子絷求婚→晋使太史苏筮得《归妹》凶兆→复使郭偃龟卜得‘上吉’→献公决断许婚→纳币迎伯姬。",
+        "result": "秦晋结为姻亲；百里奚作为媵臣入秦；为秦穆公得贤、秦晋百年和好奠基。",
+        "significance": "春秋大国关系范式转变，从征伐转向联姻结盟；埋下秦晋争霸伏笔",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "中大夫",
+      "type": "官职",
+      "attributes": {
+        "rank": "中等卿爵（虞国设，略低于上卿）",
+        "duties": "参与国政决策、辅佐国君、统领军政事务",
+        "holder": "百里奚",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "圉人",
+      "type": "官职",
+      "attributes": {
+        "rank": "低级职官（楚国）",
+        "duties": "掌管养马、牧畜",
+        "holder": "百里奚",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "伏雌",
+      "type": "物品",
+      "attributes": {
+        "type": "家禽",
+        "description": "百里奚家唯一母鸡，被杜氏宰杀为丈夫饯行。",
+        "owner": "百里奚家",
+        "significance": "贫士家庭最后温情，映照‘富贵勿相忘’之重诺",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "扊扅",
+      "type": "物品",
+      "attributes": {
+        "type": "门闩（木制）",
+        "description": "杜氏拆下门闩当柴烧，烹制饯行饭，典出‘扊扅饭’，喻极贫守节。",
+        "owner": "百里奚家",
+        "significance": "中国文学著名意象，象征清贫中的尊严与深情",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "楚王",
+      "type": "人物",
+      "attributes": {
+        "alias": "楚成王（据史实推定，文本未明言）",
+        "title": "楚国国君",
+        "gender": "男",
+        "description": "未识百里奚之贤，仅令其‘牧马于海滨’；轻信秦使‘逃媵赎罪’说辞，以囚徒形式移交百里奚，错失一代贤才；反映楚国对人才识别机制之疏漏。",
+        "family": null,
+        "faction": "楚国旧贵族保守派",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "东海人",
+      "type": "人物",
+      "attributes": {
+        "alias": null,
+        "title": "楚国地方官吏（押送者）",
+        "gender": "男",
+        "description": "奉楚王命押解百里奚赴秦的基层执行者；误判百里奚将被处死而泣，反衬百里奚洞悉时势、自信非凡；其‘持之而泣’成为凸显百里奚人格魅力的关键细节。",
+        "family": null,
+        "faction": "楚国地方行政系统",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "吕尚",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姜尚",
+          "太公望",
+          "师尚父"
+        ],
+        "title": "周文王太师、周武王相国",
+        "gender": "男",
+        "description": "周初开国元勋，八十岁遇文王于渭水之滨，拜为‘尚父’，辅佐灭商建周，定鼎天下；百里奚自比吕尚，强调大器晚成、明主识才之历史规律。",
+        "family": null,
+        "faction": "周王朝开国功臣集团",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "管夷吾",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "管仲"
+        ],
+        "title": "齐桓公相国",
+        "gender": "男",
+        "description": "春秋第一相，曾被鲁国囚禁，齐桓公以‘射钩之仇’不计前嫌，重用为相，九合诸侯，一匡天下；公孙枝引其‘脱身于鲁’典故，为‘贱赎百里奚’提供历史合法性与操作范式。",
+        "family": null,
+        "faction": "齐国霸业奠基派",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "楚国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "楚王",
+        "capital": "郢都（今湖北荆州纪南城）",
+        "description": "南方大国，芈姓，熊氏；文化独特，军事强盛，但对中原人才识别存在盲区；本段中沦为百里奚‘转场之地’，凸显其用人机制短板。",
+        "status": "鼎盛期南方霸主",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "海滨",
+      "type": "地点",
+      "attributes": {
+        "type": "地理区域",
+        "location": "楚国东部沿海地带（泛指，非确指今东海沿岸）",
+        "description": "楚国边远荒僻之地，用于流放、役使失势者；百里奚在此‘为楚君牧马’，象征其贤才被埋没之境。",
+        "significance": "人才沉沦的地理符号；反衬秦穆公‘牛口之下举贤’的识人魄力",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "雍岐之地",
+      "type": "地点",
+      "attributes": {
+        "type": "地理区域",
+        "location": "关中平原西部，雍水、岐山一带（今陕西宝鸡至凤翔）",
+        "description": "周族发祥地，文王、武王创业根基；‘山如犬牙，原如长蛇’，地形险固而沃野千里；周室东迁后弃守，秦受封于此，成为立国根本。",
+        "significance": "秦国战略腹地与文明正统性来源；百里奚论证‘天所以开秦’的核心地理依据",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "西戎",
+      "type": "地点",
+      "attributes": {
+        "type": "族群聚居区/地理区域",
+        "location": "秦国以西及西北广大地区（今甘肃、宁夏、陕北）",
+        "description": "由数十个戎族方国组成，土地可耕、人口可征；百里奚主张‘以德抚而以力征’，将其整合为秦国兵源与粮仓。",
+        "significance": "秦国差异化崛起的战略突破口；避开中原诸侯正面竞争，实现‘力聚而兵强’",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "中国",
+      "type": "地点",
+      "attributes": {
+        "type": "文化政治概念",
+        "location": "中原诸夏诸侯国（周王室及齐、晋、宋、卫等）",
+        "description": "周代以宗周、成周为中心的华夏文明核心区，以礼乐制度、会盟体系为标志；秦国‘不与中国会盟’，既为现实隔绝，亦含文化边缘性。",
+        "significance": "秦国终极战略目标指向——‘阨山川之险，以临中国，俟隙而进’",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "渭滨",
+      "type": "地点",
+      "attributes": {
+        "type": "地理区域",
+        "location": "渭水之畔（今陕西宝鸡附近）",
+        "description": "吕尚垂钓处，周文王访贤之地；百里奚援引此典，构建自身与吕尚的历史镜像关系，强化‘明主—贤臣’政治合法性。",
+        "significance": "圣王求贤的文化原型空间；赋予百里奚入秦以神圣叙事维度",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "牛口之下",
+      "type": "地点",
+      "attributes": {
+        "type": "典故性地点（非实指）",
+        "location": "楚国牧马场所（隐喻卑微处境）",
+        "description": "指百里奚在楚国为奴牧牛之地；‘举于牛口之下’成为其传奇性的标志性表述，强调贤才起于微末。",
+        "significance": "秦国不拘一格用人的精神图腾；与‘五羖大夫’共同构成百里奚身份双重符号",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "百里奚入秦",
+      "type": "事件",
+      "attributes": {
+        "time": "公元前655年左右（虞亡后，秦穆公五年前后）",
+        "location": "楚国海滨→秦国边境→雍都",
+        "participants": [
+          "秦穆公",
+          "公孙枝",
+          "百里奚",
+          "楚王",
+          "东海人",
+          "秦使者"
+        ],
+        "cause": "秦穆公渴求治国大才；闻百里奚贤名及其妻在楚；虞亡后百里奚流落楚国牧马。",
+        "process": "公孙枝献策→秦遣使携五羖皮诈称赎逃媵→楚王信而交人→东海人泣送→秦穆公郊迎释囚→三日论政→拜为上卿。",
+        "result": "百里奚出任秦国上卿，执掌国政；提出‘西取戎狄、东图中原’总方略；秦国开启实质性崛起进程。",
+        "significance": "秦国历史上首次系统性引进顶级战略人才；标志秦国从‘偏邦’向‘争霸主体’转型的起点；确立‘务实重才’的秦文化基因",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "五羖皮赎贤",
+      "type": "事件",
+      "attributes": {
+        "time": "百里奚入秦当日",
+        "location": "楚国都城郢→秦楚边境",
+        "participants": [
+          "秦穆公",
+          "公孙枝",
+          "楚王",
+          "秦使者"
+        ],
+        "cause": "避免楚国识破百里奚价值而截留；借鉴管仲脱鲁先例。",
+        "process": "秦以‘逃媵’罪名，仅携五张黑羊皮为赎金，向楚王请求引渡百里奚。",
+        "result": "楚王轻视百里奚，同意移交；百里奚顺利抵达秦国。",
+        "significance": "中国古代外交智谋典范；低成本获取顶级人才的制度创新；凸显信息不对称下的战略欺骗艺术",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "三日论政",
+      "type": "事件",
+      "attributes": {
+        "time": "百里奚入秦后连续三日",
+        "location": "秦国雍都宫室",
+        "participants": [
+          "秦穆公",
+          "百里奚"
+        ],
+        "cause": "秦穆公亟需治国方略；百里奚欲展经世之才。",
+        "process": "穆公问策→百里奚纵论雍岐地利、戎狄可取、中国可图→穆公‘不觉起立’，叹为‘孤之有井伯，犹齐之得仲父也’。",
+        "result": "确立百里奚‘上卿’地位；形成君臣高度互信的政治共同体。",
+        "significance": "秦国国家战略顶层设计的诞生时刻；奠定‘富国强兵、渐次东进’百年国策基础",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "上卿",
+      "type": "官职",
+      "attributes": {
+        "rank": "最高爵位（秦制：卿分上、中、下，上卿为执政首辅）",
+        "duties": "总领国政、参决军国大事、统率百官、制定法令",
+        "holder": "百里奚（后由公孙枝继任）",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "五羖大夫",
+      "type": "官职",
+      "attributes": {
+        "rank": "尊号性荣衔（非正式品级，等同上卿）",
+        "duties": "同上卿",
+        "holder": "百里奚",
+        "description": "因秦以五张羖羊皮赎回而得名，是秦国授予百里奚的专属尊称，兼具纪念性与政治象征意义。",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "羖羊之皮",
+      "type": "物品",
+      "attributes": {
+        "type": "礼聘信物/赎金",
+        "description": "黑色公羊皮，共五张；表面为卑微赎金，实为秦刻意设计的‘价值遮蔽’工具，成功误导楚国判断。",
+        "owner": "秦国（秦穆公授意）",
+        "significance": "中国古代人才争夺战中‘以贱掩贵’的经典物质符号；与‘五羖大夫’称号共同构成百里奚传奇的核心意象",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "囚车",
+      "type": "物品",
+      "attributes": {
+        "type": "刑具/交通工具",
+        "description": "运送囚徒的封闭车辆；百里奚‘遽上囚车而去’，从容不迫，彰显其对历史大势的绝对自信。",
+        "owner": "楚国（临时征用）",
+        "significance": "权力表象与实质倒置的视觉隐喻——囚车载着未来宰辅，驶向霸业起点",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "name": "髯翁诗",
+      "type": "物品",
+      "attributes": {
+        "type": "文学作品",
+        "description": "《东周列国志》作者冯梦龙（托名‘髯翁’）所作七绝，赞颂百里奚脱囚拜相之奇、秦穆公识人之明、五羖皮之价重于千金。",
+        "owner": "《东周列国志》作者",
+        "significance": "小说叙事的诗意升华；将历史事件升华为文化母题——‘贤才待价而沽’的东方智慧",
+        "first_chapter": 25,
+        "chapter": 25
+      },
+      "chapter": 25
+    }
+  ],
+  "relations": [
+    {
+      "head": "晋献公",
+      "relation": "君臣",
+      "tail": "骊姬",
+      "attributes": {
+        "time": "献公晚年",
+        "description": "骊姬为献公宠妃，深度干预国政",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋献公",
+      "relation": "君臣",
+      "tail": "申生",
+      "attributes": {
+        "time": "献公前期至中期",
+        "description": "申生为太子，法定储君",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋献公",
+      "relation": "君臣",
+      "tail": "里克",
+      "attributes": {
+        "time": "全程",
+        "description": "里克为少傅、大将，献公倚重之臣",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋献公",
+      "relation": "君臣",
+      "tail": "荀息",
+      "attributes": {
+        "time": "献公中后期",
+        "description": "荀息为献公首席谋臣，献‘假途灭虢’策",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋献公",
+      "relation": "君臣",
+      "tail": "狐突",
+      "attributes": {
+        "time": "早期",
+        "description": "狐突为老臣，后托疾杜门",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "骊姬",
+      "relation": "辅佐",
+      "tail": "优施",
+      "attributes": {
+        "time": "构陷申生期间",
+        "description": "优施为骊姬心腹，献‘夜半泣诉’话术",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "申生",
+      "relation": "父子",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "出生至自缢",
+        "description": "申生为献公嫡长子",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "申生",
+      "relation": "母子",
+      "tail": "齐姜",
+      "attributes": {
+        "time": "申生幼年",
+        "description": "齐姜为申生生母，早逝",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "申生",
+      "relation": "兄弟",
+      "tail": "重耳",
+      "attributes": {
+        "time": "全程",
+        "description": "同父异母兄弟，后为晋文公",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "申生",
+      "relation": "兄弟",
+      "tail": "夷吾",
+      "attributes": {
+        "time": "全程",
+        "description": "同父异母兄弟，后为晋惠公",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "申生",
+      "relation": "兄弟",
+      "tail": "奚齐",
+      "attributes": {
+        "time": "献公晚年",
+        "description": "异母弟，骊姬所生，申生政敌",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "骊姬",
+      "relation": "母子",
+      "tail": "奚齐",
+      "attributes": {
+        "time": "出生至献公卒",
+        "description": "骊姬为奚齐生母",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢公丑",
+      "relation": "君臣",
+      "tail": "舟之侨",
+      "attributes": {
+        "time": "虢亡前",
+        "description": "舟之侨为虢国大夫，两次直谏",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞公",
+      "relation": "君臣",
+      "tail": "宫之奇",
+      "attributes": {
+        "time": "虞亡前",
+        "description": "宫之奇为虞国大夫，力谏勿借道",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞公",
+      "relation": "君臣",
+      "tail": "百里奚",
+      "attributes": {
+        "time": "虞亡前",
+        "description": "百里奚为虞国大夫，与宫之奇并称贤臣",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞公",
+      "relation": "冤杀",
+      "tail": "宫之奇",
+      "attributes": {
+        "time": "谏阻借道时",
+        "description": "虞公怒斥‘子退，勿预吾事’，实为政治放逐",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢公丑",
+      "relation": "冤杀",
+      "tail": "舟之侨",
+      "attributes": {
+        "time": "舟之侨二次谏时",
+        "description": "虢公怒‘使出守下阳之关’，实为贬黜",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "宫之奇",
+      "relation": "朋友",
+      "tail": "百里奚",
+      "attributes": {
+        "time": "虞亡前",
+        "description": "二人并称‘虞有贤臣二人’，共议国事",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "宫之奇",
+      "relation": "敌对",
+      "tail": "虞公",
+      "attributes": {
+        "time": "谏阻借道时",
+        "description": "宫之奇主张拒晋，虞公执意借道",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "敌对",
+      "tail": "虞公",
+      "attributes": {
+        "time": "谏阻借道时",
+        "description": "百里奚默然止谏，实为不认同虞公政策",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋国",
+      "relation": "同盟",
+      "tail": "犬戎",
+      "attributes": {
+        "time": "伐虢前夕",
+        "description": "晋‘行赂犬戎，使侵扰虢境’，形成事实同盟",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢国",
+      "relation": "敌对",
+      "tail": "晋国",
+      "attributes": {
+        "time": "全程",
+        "description": "虢‘屡侵晋之南鄙’，晋‘谋欲伐虢’",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞国",
+      "relation": "同盟",
+      "tail": "虢国",
+      "attributes": {
+        "time": "灭虢前",
+        "description": "‘虞、虢二国，乃是同姓比邻，唇齿相依’",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞国",
+      "relation": "敌对",
+      "tail": "晋国",
+      "attributes": {
+        "time": "借道后",
+        "description": "虞公许道，实为政治依附，但晋终灭之",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "申生",
+      "relation": "出生于",
+      "tail": "曲沃",
+      "attributes": {
+        "time": "幼年",
+        "description": "申生长期居曲沃，‘在曲沃，甚加惠于民’",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "申生",
+      "relation": "居住于",
+      "tail": "曲沃",
+      "attributes": {
+        "time": "太子时期",
+        "description": "申生以曲沃为根据地",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢公丑",
+      "relation": "居住于",
+      "tail": "上阳",
+      "attributes": {
+        "time": "在位期",
+        "description": "上阳为虢国都城",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞公",
+      "relation": "居住于",
+      "tail": "虞城",
+      "attributes": {
+        "time": "在位期",
+        "description": "虞国都城",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "皋落氏之役",
+      "relation": "发生于",
+      "tail": "稷桑",
+      "attributes": {
+        "time": "晋献公十八年",
+        "description": "申生与皋落氏决战地",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "假途灭虢",
+      "relation": "发生于",
+      "tail": "下阳",
+      "attributes": {
+        "time": "晋献公二十二年",
+        "description": "晋军破关首战地",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "假途灭虢",
+      "relation": "发生于",
+      "tail": "上阳",
+      "attributes": {
+        "time": "晋献公二十二年",
+        "description": "灭虢最终战役地",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "假途灭虢",
+      "relation": "导致",
+      "tail": "虞国灭亡",
+      "attributes": {
+        "time": "同年",
+        "description": "荀息明言‘虢亡，虞不独存’",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "假途灭虢",
+      "relation": "引发",
+      "tail": "唇亡齿寒",
+      "attributes": {
+        "time": "虞公决策时",
+        "description": "宫之奇以此谚谏阻，成为经典政治隐喻",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "夜半泣诉",
+      "relation": "导致",
+      "tail": "晋献公疑申生",
+      "attributes": {
+        "time": "皋落之役前",
+        "description": "献公‘意悚然’，动摇对申生信任",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "申生",
+      "relation": "参与",
+      "tail": "皋落氏之役",
+      "attributes": {
+        "time": "晋献公十八年",
+        "description": "申生为主帅",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "申生",
+      "relation": "参与",
+      "tail": "假途灭虢",
+      "attributes": {
+        "time": "前期",
+        "description": "申生未直接参战，但其被构陷是该战略前提",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "里克",
+      "relation": "参与",
+      "tail": "假途灭虢",
+      "attributes": {
+        "time": "晋献公二十二年",
+        "description": "里克为大将，率军灭虢",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "荀息",
+      "relation": "参与",
+      "tail": "假途灭虢",
+      "attributes": {
+        "time": "全程",
+        "description": "荀息为总策划与执行者",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞公",
+      "relation": "参与",
+      "tail": "假途灭虢",
+      "attributes": {
+        "time": "晋献公二十二年",
+        "description": "虞公许道、献关，客观上协助晋军",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "舟之侨",
+      "relation": "参与",
+      "tail": "假途灭虢",
+      "attributes": {
+        "time": "下阳关破时",
+        "description": "舟之侨守关，误信诈降，开关致失守",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "垂棘之璧",
+      "relation": "属于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "献公时期",
+        "description": "晋国镇国之宝",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "屈产之乘",
+      "relation": "属于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "献公时期",
+        "description": "晋国镇国之宝",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "铁叶车",
+      "relation": "属于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "假途灭虢时",
+        "description": "晋国特制战车",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "女乐",
+      "relation": "属于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "伐虢前夕",
+        "description": "晋国所献外交礼品",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "里克",
+      "relation": "任职于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "献公朝",
+        "description": "里克为晋国少傅、大将",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "荀息",
+      "relation": "任职于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "献公朝",
+        "description": "荀息为晋国大夫、谋臣",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "宫之奇",
+      "relation": "任职于",
+      "tail": "虞国",
+      "attributes": {
+        "time": "虞亡前",
+        "description": "宫之奇为虞国大夫",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "任职于",
+      "tail": "虞国",
+      "attributes": {
+        "time": "虞亡前",
+        "description": "百里奚为虞国大夫",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "舟之侨",
+      "relation": "任职于",
+      "tail": "虢国",
+      "attributes": {
+        "time": "虢亡前",
+        "description": "舟之侨为虢国大夫",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢公",
+      "relation": "统治于",
+      "tail": "虢国",
+      "attributes": {
+        "time": "亡国前",
+        "description": "虢公为虢国末代君主",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋献公",
+      "relation": "统治于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "伐虢时期",
+        "description": "晋国实际最高统治者",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞公",
+      "relation": "统治于",
+      "tail": "虞国",
+      "attributes": {
+        "time": "假道前后",
+        "description": "虞国末代君主",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "秦穆公",
+      "relation": "统治于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "联姻时期",
+        "description": "秦国国君",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "西周至春秋初",
+        "description": "周王室分封诸侯国",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "西周至春秋初",
+        "description": "周王室分封诸侯国",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "西周至春秋",
+        "description": "周王室分封诸侯国",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "秦国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "西周晚期始封",
+        "description": "周王室分封诸侯国",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢公",
+      "relation": "父子",
+      "tail": "虢国先君",
+      "attributes": {
+        "time": "不详",
+        "description": "文本提及‘吾先君为王卿士’",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "夫妻",
+      "tail": "杜氏",
+      "attributes": {
+        "time": "虞国时期",
+        "description": "百里奚之妻，共育一子",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "父子",
+      "tail": "孟明视",
+      "attributes": {
+        "time": "后文伏笔",
+        "description": "【逻辑推断】百里奚子，后为秦名将",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "蹇叔",
+      "relation": "朋友",
+      "tail": "百里奚",
+      "attributes": {
+        "time": "齐国食至时期",
+        "description": "结为兄弟，共论时事",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "宫之奇",
+      "relation": "朋友",
+      "tail": "蹇叔",
+      "attributes": {
+        "time": "虞国时期",
+        "description": "蹇叔言‘吾之故人也’",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞公",
+      "relation": "君臣",
+      "tail": "舟之侨",
+      "attributes": {
+        "time": "虢亡后、虞亡前",
+        "description": "舟之侨原为虢臣，降虞？文本未明，但‘误听弃虢’暗示其曾为虞近臣",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "任职于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "流亡期间",
+        "description": "任圉人，牧马南海",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "荀息",
+      "relation": "辅佐",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "伐虢全程",
+        "description": "提出并执行假道之策",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "里克",
+      "relation": "辅佐",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "伐虢全程",
+        "description": "统军执行作战",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "舟之侨",
+      "relation": "辅佐",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "虞亡后",
+        "description": "献计、荐贤、参赞军务",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "辅佐",
+      "tail": "虞公",
+      "attributes": {
+        "time": "虞国时期",
+        "description": "任中大夫，参与国政",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "宫之奇",
+      "relation": "辅佐",
+      "tail": "虞公",
+      "attributes": {
+        "time": "虞国时期",
+        "description": "力谏假道之害",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢公",
+      "relation": "冤杀",
+      "tail": "不详",
+      "attributes": {
+        "time": "不详",
+        "description": "【文本未载具体冤杀事件，故不强行生成】",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢公",
+      "relation": "流放",
+      "tail": "不详",
+      "attributes": {
+        "time": "不详",
+        "description": "【文本未载流放行为，虢公奔京师属逃亡，非流放】",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋献公",
+      "relation": "敌对",
+      "tail": "虢公",
+      "attributes": {
+        "time": "伐虢期间",
+        "description": "晋灭虢之战双方",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋献公",
+      "relation": "敌对",
+      "tail": "虞公",
+      "attributes": {
+        "time": "袭虞期间",
+        "description": "晋灭虞之战双方",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢公",
+      "relation": "敌对",
+      "tail": "虞公",
+      "attributes": {
+        "time": "假道前",
+        "description": "两国毗邻，但文本未载直接冲突；‘唇亡齿寒’暗示潜在同盟而非敌对，故不建立敌对关系",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋国",
+      "relation": "同盟",
+      "tail": "秦国",
+      "attributes": {
+        "time": "联姻后",
+        "description": "通过伯姬婚姻结为姻亲同盟",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢国",
+      "relation": "同盟",
+      "tail": "虞国",
+      "attributes": {
+        "time": "假道前",
+        "description": "地理相邻，宫之奇言‘辅车相依’，属天然同盟",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "出生于",
+      "tail": "虞国",
+      "attributes": {
+        "time": "早年",
+        "description": "文本明言‘百里奚是虞国人’",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "居住于",
+      "tail": "虞国",
+      "attributes": {
+        "time": "任中大夫前",
+        "description": "与妻杜氏居虞",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "居住于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "游齐时期",
+        "description": "求事襄公，久困食至",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "居住于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "仕王子颓时期",
+        "description": "谒见王子颓，以饲牛术进",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "居住于",
+      "tail": "楚国",
+      "attributes": {
+        "time": "流亡后期",
+        "description": "牧马宛城、南海",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢公",
+      "relation": "发生于",
+      "tail": "桑田",
+      "attributes": {
+        "time": "闻晋破关时",
+        "description": "虢公驻军地",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虢公",
+      "relation": "发生于",
+      "tail": "上阳",
+      "attributes": {
+        "time": "被围四月",
+        "description": "虢国都城，最终失守",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋军",
+      "relation": "发生于",
+      "tail": "下阳",
+      "attributes": {
+        "time": "伐虢首战",
+        "description": "攻破虢国第一道防线",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋军",
+      "relation": "发生于",
+      "tail": "上阳",
+      "attributes": {
+        "time": "伐虢决战",
+        "description": "长围破城",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋军",
+      "relation": "发生于",
+      "tail": "虞城",
+      "attributes": {
+        "time": "袭虞",
+        "description": "乘虚而入，灭亡虞国",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "晋军",
+      "relation": "发生于",
+      "tail": "箕山",
+      "attributes": {
+        "time": "虞公狩猎时",
+        "description": "晋献公与虞公较猎之地，晋军行动掩护点",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "假道伐虢",
+      "relation": "参与",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "全程",
+        "description": "",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "假道伐虢",
+      "relation": "参与",
+      "tail": "荀息",
+      "attributes": {
+        "time": "全程",
+        "description": "",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "假道伐虢",
+      "relation": "参与",
+      "tail": "里克",
+      "attributes": {
+        "time": "全程",
+        "description": "",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "假道伐虢",
+      "relation": "参与",
+      "tail": "虞公",
+      "attributes": {
+        "time": "决策阶段",
+        "description": "同意假道",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "假道伐虢",
+      "relation": "参与",
+      "tail": "虢公",
+      "attributes": {
+        "time": "被动承受",
+        "description": "被伐对象",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞公失国",
+      "relation": "参与",
+      "tail": "虞公",
+      "attributes": {
+        "time": "全程",
+        "description": "",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞公失国",
+      "relation": "参与",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "全程",
+        "description": "",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞公失国",
+      "relation": "参与",
+      "tail": "里克",
+      "attributes": {
+        "time": "执行阶段",
+        "description": "率军袭城",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞公失国",
+      "relation": "参与",
+      "tail": "舟之侨",
+      "attributes": {
+        "time": "善后阶段",
+        "description": "劝虞公降晋",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚流亡",
+      "relation": "参与",
+      "tail": "百里奚",
+      "attributes": {
+        "time": "全程",
+        "description": "",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚流亡",
+      "relation": "参与",
+      "tail": "杜氏",
+      "attributes": {
+        "time": "起点",
+        "description": "送别饯行",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚流亡",
+      "relation": "参与",
+      "tail": "蹇叔",
+      "attributes": {
+        "time": "前期",
+        "description": "同行至虞，后别去",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚流亡",
+      "relation": "参与",
+      "tail": "楚王",
+      "attributes": {
+        "time": "后期",
+        "description": "任其为圉人",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "秦晋联姻",
+      "relation": "参与",
+      "tail": "秦穆公",
+      "attributes": {
+        "time": "全程",
+        "description": "",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "秦晋联姻",
+      "relation": "参与",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "全程",
+        "description": "",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "秦晋联姻",
+      "relation": "参与",
+      "tail": "公子絷",
+      "attributes": {
+        "time": "执行阶段",
+        "description": "往返聘问",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "秦晋联姻",
+      "relation": "参与",
+      "tail": "太史苏",
+      "attributes": {
+        "time": "决策阶段",
+        "description": "筮卜谏阻",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "秦晋联姻",
+      "relation": "参与",
+      "tail": "郭偃",
+      "attributes": {
+        "time": "决策阶段",
+        "description": "龟卜支持",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "假道伐虢",
+      "relation": "导致",
+      "tail": "虢国灭亡",
+      "attributes": {
+        "time": "前655年",
+        "description": "直接因果",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "假道伐虢",
+      "relation": "导致",
+      "tail": "虞国灭亡",
+      "attributes": {
+        "time": "前655年",
+        "description": "间接但决定性因果",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "虞公失国",
+      "relation": "引发",
+      "tail": "百里奚流亡",
+      "attributes": {
+        "time": "随即",
+        "description": "虞亡致其为媵，继而逃亡",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "秦晋联姻",
+      "relation": "引发",
+      "tail": "百里奚入秦",
+      "attributes": {
+        "time": "联姻执行环节",
+        "description": "晋以百里奚为媵，使其入秦",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "父子",
+      "tail": null,
+      "attributes": {
+        "time": null,
+        "description": "父名不详，未在文本中出现",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "夫妻",
+      "tail": "百里奚之妻",
+      "attributes": {
+        "time": "虞国时期",
+        "description": "妻子留在虞国，后流落楚国，成为秦寻贤线索",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "任职于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "公元前655年后",
+        "description": "秦穆公拜为上卿，任以国政",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "辅佐",
+      "tail": "秦穆公",
+      "attributes": {
+        "time": "入秦后",
+        "description": "提出西戎战略，助秦崛起",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "秦穆公",
+      "relation": "君臣",
+      "tail": "百里奚",
+      "attributes": {
+        "time": "入秦后",
+        "description": "穆公尊称其为‘井伯’，比之齐桓公与管仲",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "公孙枝",
+      "relation": "辅佐",
+      "tail": "秦穆公",
+      "attributes": {
+        "time": "百里奚入秦前及同期",
+        "description": "献策赎贤，后继任上卿",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "公孙枝",
+      "relation": "推荐",
+      "tail": "百里奚",
+      "attributes": {
+        "time": "秦穆公询贤时",
+        "description": "力荐‘贤人也’，并献赎贤之策",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "楚王",
+      "relation": "君臣",
+      "tail": "百里奚",
+      "attributes": {
+        "time": "流落楚国期间",
+        "description": "令其牧马，实为役使而非任用",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "发生于",
+      "tail": "海滨",
+      "attributes": {
+        "time": "流落楚国期间",
+        "description": "为楚君牧马之地",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "发生于",
+      "tail": "牛口之下",
+      "attributes": {
+        "time": "流落楚国期间",
+        "description": "典故性地点，指牧牛卑微之境",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚入秦",
+      "relation": "参与",
+      "tail": "秦穆公",
+      "attributes": {
+        "time": "公元前655年左右",
+        "description": "主导者与决策者",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚入秦",
+      "relation": "参与",
+      "tail": "公孙枝",
+      "attributes": {
+        "time": "同上",
+        "description": "核心策划与执行者",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚入秦",
+      "relation": "参与",
+      "tail": "百里奚",
+      "attributes": {
+        "time": "同上",
+        "description": "事件核心人物，被动转为主动",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚入秦",
+      "relation": "参与",
+      "tail": "楚王",
+      "attributes": {
+        "time": "同上",
+        "description": "被策略性误导的参与者",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "五羖皮赎贤",
+      "relation": "导致",
+      "tail": "百里奚入秦",
+      "attributes": {
+        "time": "直接前置事件",
+        "description": "关键操作步骤，促成人才转移",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "假道伐虢",
+      "relation": "引发",
+      "tail": "百里奚流落晋楚",
+      "attributes": {
+        "time": "前655年",
+        "description": "虞亡直接导致百里奚被俘、拒仕晋、流楚",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "居住于",
+      "tail": "海滨",
+      "attributes": {
+        "time": "流落楚国期间",
+        "description": "为楚君牧马，实际居所",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "百里奚",
+      "relation": "居住于",
+      "tail": "秦国雍都",
+      "attributes": {
+        "time": "入秦后",
+        "description": "任上卿，居国都理政",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "秦国",
+      "relation": "属于",
+      "tail": "中国诸侯国体系",
+      "attributes": {
+        "time": "春秋时期",
+        "description": "虽‘不与中国会盟’，但法理上属周王室分封诸侯",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "雍岐之地",
+      "relation": "属于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "西周晚期至春秋",
+        "description": "周平王赐秦襄公‘岐以西之地’，为秦立国根基",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "西戎",
+      "relation": "属于",
+      "tail": "秦国战略扩张方向",
+      "attributes": {
+        "time": "百里奚献策后",
+        "description": "百里奚明确主张‘并其地’‘籍其民’",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "吕尚",
+      "relation": "朋友",
+      "tail": "周文王",
+      "attributes": {
+        "time": "西周初年",
+        "description": "文本未直接写二人关系，但‘文王载之以归，拜为尚父’隐含君臣兼师友",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "管夷吾",
+      "relation": "朋友",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "春秋早期",
+        "description": "‘管夷吾所以脱身于鲁’典故中，齐桓公不计前嫌任相，属深度信任关系",
+        "chapter": 25
+      },
+      "chapter": 25
+    },
+    {
+      "head": "秦国",
+      "relation": "同盟",
+      "tail": "西戎诸部（部分）",
+      "attributes": {
+        "time": "百里奚执政后",
+        "description": "百里奚主张‘以德抚而以力征’，对归顺者实行怀柔同盟政策",
+        "chapter": 25
+      },
+      "chapter": 25
+    }
+  ]
+}

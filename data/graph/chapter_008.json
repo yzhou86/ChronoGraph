@@ -1,0 +1,909 @@
+{
+  "chapter": 8,
+  "chapter_name": "第八回",
+  "entities": [
+    {
+      "name": "齐僖公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "僖公"
+        ],
+        "title": "齐国君主",
+        "gender": "男",
+        "description": "春秋时期齐国第十三任国君，姜姓，吕氏，名禄甫，谥号僖。政治务实，重视联姻与外交，曾多次欲嫁女予郑世子忽未果。",
+        "family": {
+          "father": "齐庄公",
+          "daughter": "文姜"
+        },
+        "faction": "齐国公室",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "郑世子忽",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "世子忽",
+          "郑忽",
+          "昭公忽"
+        ],
+        "title": "郑国太子（后为郑昭公）",
+        "gender": "男",
+        "description": "郑庄公长子，以勇略著称，曾率郑军援齐击退北戎，拒婚齐僖公之女以避‘挟功求娶’之讥，恪守礼法，然性格优柔，失于权谋制衡。",
+        "family": {
+          "father": "郑庄公",
+          "mother": "邓曼（隐含）",
+          "spouse": "妫氏（陈国公主）",
+          "brothers": [
+            "公子突",
+            "公子仪",
+            "公子亹"
+          ]
+        },
+        "faction": "郑国世子党/正统派",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "郑庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "庄公"
+        ],
+        "title": "郑国君主",
+        "gender": "男",
+        "description": "春秋初期郑国最杰出君主，‘春秋小霸’，雄才大略，多内宠，育有公子突、公子仪、公子亹等庶子，对世子忽辞婚持宽容态度，但暗藏继承危机。",
+        "family": {
+          "son": [
+            "郑世子忽",
+            "公子突",
+            "公子仪",
+            "公子亹"
+          ],
+          "consort": [
+            "邓曼",
+            "宋雍氏女（雍姞）",
+            "其他内宠"
+          ]
+        },
+        "faction": "郑国公室（主导势力）",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "高渠弥",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "渠弥"
+        ],
+        "title": "郑国大夫、卿士（后为弑君者）",
+        "gender": "男",
+        "description": "郑国重臣，善权术，与公子亹深度结党，曾受齐僖公重金托付说媒被拒，后因忌惮世子忽而密谋，终弑忽立亹，开启郑国十年内乱。",
+        "family": {},
+        "faction": "公子亹集团",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "夷仲年",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "夷仲"
+        ],
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "齐僖公亲信使臣，两次奉命向郑世子忽议婚，代表齐国公室外交意志。",
+        "family": {},
+        "faction": "齐国公室",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "祭足",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "祭仲",
+          "祭足"
+        ],
+        "title": "郑国上卿、执政大臣",
+        "gender": "男",
+        "description": "郑国三朝元老，政治现实主义者，力主世子忽联姻大国以固位，预见庶子争立风险，提出‘结陈修卫’战略，是郑国实际治国核心。",
+        "family": {},
+        "faction": "郑国世子支持派（务实派）",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "公子突",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "郑厉公"
+        ],
+        "title": "郑国公子（后为郑厉公）",
+        "gender": "男",
+        "description": "郑庄公庶长子，母为宋雍氏女，得宋国支持，与世子忽构成主要权力竞争关系，后借宋力夺位，流亡复辟，引发郑国长期动荡。",
+        "family": {
+          "father": "郑庄公",
+          "mother": "雍姞",
+          "brother": [
+            "郑世子忽",
+            "公子仪",
+            "公子亹"
+          ]
+        },
+        "faction": "宋-突集团",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "公子仪",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "郑子仪"
+        ],
+        "title": "郑国公子",
+        "gender": "男",
+        "description": "郑庄公庶子，无显著政治作为记载，但在庄公诸子中位列第三，属潜在觊觎者之一，后被公子突所杀。",
+        "family": {
+          "father": "郑庄公",
+          "brother": [
+            "郑世子忽",
+            "公子突",
+            "公子亹"
+          ]
+        },
+        "faction": "郑国公室庶子集团（边缘）",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "公子亹",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "郑子亹"
+        ],
+        "title": "郑国公子（后短暂即位）",
+        "gender": "男",
+        "description": "郑庄公庶子，与高渠弥结成政治同盟，因世子忽告发其私通而心生怨恨，后在高渠弥扶持下弑兄即位，旋即被齐襄公诱杀。",
+        "family": {
+          "father": "郑庄公",
+          "brother": [
+            "郑世子忽",
+            "公子突",
+            "公子仪"
+          ]
+        },
+        "faction": "高渠弥-亹集团",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "文姜",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "齐国公主",
+        "gender": "女",
+        "description": "齐僖公之女，以美貌与争议性闻名，后许婚鲁桓公，其婚姻牵动齐鲁郑三国政局，是后续‘鲁桓公遇弑’事件关键人物。",
+        "family": {
+          "father": "齐僖公",
+          "brother": [
+            "齐襄公（诸儿）"
+          ]
+        },
+        "faction": "齐国公室",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "妫氏",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "陈国公主",
+        "gender": "女",
+        "description": "陈侯之女，郑世子忽正妻，郑陈联姻的政治象征，其婚姻系祭足所策、庄公首肯，标志郑国转向陈卫联盟以自固。",
+        "family": {
+          "father": "陈侯"
+        },
+        "faction": "陈国公室",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "鲁桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "桓公"
+        ],
+        "title": "鲁国君主",
+        "gender": "男",
+        "description": "鲁国第十五任君主，姬姓，名允，通过迎娶文姜与齐国结亲，此举直接触发后续齐鲁矛盾及鲁桓公之死，是东周国际关系链式反应的关键节点。",
+        "family": {
+          "spouse": "文姜"
+        },
+        "faction": "鲁国公室",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "齐僖公",
+        "capital": "临淄",
+        "description": "西周初年分封的姜姓诸侯国，春秋前期强国，地处东方，经济富庶，军事强盛，以‘尊王攘夷’先声与联姻外交著称。",
+        "status": "存续中（春秋前期）",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "郑国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "郑庄公",
+        "capital": "新郑",
+        "description": "周王室同宗姬姓诸侯国，地处中原腹地，春秋初期最强诸侯之一，‘挟天子以令诸侯’实践者，内政以嫡庶之争为核心矛盾。",
+        "status": "存续中（春秋前期）",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "陈国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "陈侯",
+        "capital": "宛丘",
+        "description": "妫姓诸侯国，位于今河南淮阳一带，文化昌盛，与郑国地理邻近、政经互补，是郑国摆脱齐依赖后的重要盟友。",
+        "status": "存续中（春秋前期）",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "卫侯（未具名）",
+        "capital": "楚丘（或帝丘）",
+        "description": "姬姓诸侯国，地处中原北部，与郑国接壤，曾与陈国交好，被祭足列为郑国‘鼎足之势’构想中的关键一极。",
+        "status": "存续中（春秋前期）",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "鲁桓公",
+        "capital": "曲阜",
+        "description": "姬姓诸侯国，周公旦封国，文化正统象征，政治影响力大于军事实力，通过与齐联姻试图提升地位，反陷被动。",
+        "status": "存续中（春秋前期）",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "临淄",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "齐国东部（今山东淄博临淄区）",
+        "description": "齐国政治、经济、文化中心，春秋时期东方最大都市之一，工商业繁荣，人口稠密。",
+        "significance": "齐国权力中枢，外交决策地（如僖公宴世子忽、遣夷仲年议婚均在此）",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "新郑",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "郑国中部（今河南新郑）",
+        "description": "郑国迁都后的新政治中心，地处天下之中，交通便利，为郑庄公争霸战略支点。",
+        "significance": "郑国权力核心，世子忽回国禀报、庄公召见祭足、高渠弥密谋皆发生于此",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "宛丘",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "陈国境内（今河南淮阳）",
+        "description": "陈国都城，相传为太昊伏羲氏故都，文化积淀深厚。",
+        "significance": "陈国政治中心，郑世子忽亲迎妫氏之地，郑陈联姻仪式举办地",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "曲阜",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "鲁国南部（今山东曲阜）",
+        "description": "鲁国都城，周礼保存最完整之地，孔子故乡，文化圣地。",
+        "significance": "鲁国权力中心，鲁桓公遣使求婚齐国之出发地",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "北戎",
+      "type": "地点",
+      "attributes": {
+        "type": "部族聚居地/敌对势力区域",
+        "location": "燕山以北、太行山以西（泛指中原以北游牧部族活动区）",
+        "description": "春秋时期活跃于华北北部的非华夏戎狄部族联盟，常侵扰中原诸侯。",
+        "significance": "世子忽‘救齐’所对抗对象，其退兵构成事件起点与政治资本来源",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "世子忽辞婚齐国事件",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁桓公六年（公元前706年）前后（据《左传》推定）",
+        "location": [
+          "临淄",
+          "齐国"
+        ],
+        "participants": [
+          "齐僖公",
+          "郑世子忽",
+          "夷仲年",
+          "高渠弥"
+        ],
+        "cause": "齐僖公欲借世子忽援齐退戎之功，缔结政治婚姻以巩固齐郑同盟；世子忽顾忌‘挟功求娶’之讥，坚守礼法程序（须禀父命）。",
+        "process": "僖公设宴嘉奖→席间提婚→忽谦辞→僖公遣夷仲年私托高渠弥→高渠弥劝说被拒→次日再议仍辞→忽以‘未禀父命’为由即日归国。",
+        "result": "齐郑联姻失败；齐僖公震怒；郑国内部埋下世子忽与公子亹—高渠弥集团对立种子；郑转向陈卫联盟。",
+        "significance": "东周国际关系转折点，暴露郑国继承危机；催生‘郑陈联姻’新战略；为后续高渠弥弑君、公子突复辟、郑国十年乱局埋下伏笔；体现春秋‘重礼’与‘重利’政治伦理张力。",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "郑陈联姻事件",
+      "type": "event",
+      "attributes": {
+        "time": "紧随辞婚之后（约公元前705年）",
+        "location": [
+          "新郑",
+          "宛丘"
+        ],
+        "participants": [
+          "郑世子忽",
+          "郑庄公",
+          "祭足",
+          "陈侯",
+          "妫氏"
+        ],
+        "cause": "祭足预判齐婚失败将削弱世子忽外援，主张‘结陈修卫’构建三角平衡以自固。",
+        "process": "祭足献策→庄公采纳→遣使至陈求婚→陈侯应允→世子忽亲赴陈国迎娶妫氏。",
+        "result": "郑陈正式结盟；形成郑—陈—卫‘鼎足之势’雏形；世子忽获得合法配偶与外部支持。",
+        "significance": "郑国外交战略重大转向；强化世子忽正统性；但未能根本化解庶子威胁，属防御性布局。",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "鲁齐联姻事件",
+      "type": "event",
+      "attributes": {
+        "time": "与郑陈联姻同期或稍后",
+        "location": [
+          "曲阜",
+          "临淄"
+        ],
+        "participants": [
+          "鲁桓公",
+          "齐僖公",
+          "文姜"
+        ],
+        "cause": "鲁国欲借齐国强势提升自身地位；齐国需拓展东方盟友以对冲郑国疏离。",
+        "process": "鲁桓公遣使求婚→齐僖公应允，将文姜许配鲁侯。",
+        "result": "鲁齐结为姻亲；文姜出嫁；间接激化齐襄公（文姜兄）与鲁桓公矛盾，酿成后续血案。",
+        "significance": "触发更大范围国际连锁反应；凸显春秋婚姻即政治的本质；为‘鲁桓公被弑’事件直接铺垫。",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "高渠弥与公子亹结党事件",
+      "type": "event",
+      "attributes": {
+        "time": "世子忽辞婚之后，郑庄公在位晚期",
+        "location": [
+          "新郑"
+        ],
+        "participants": [
+          "高渠弥",
+          "公子亹",
+          "郑世子忽",
+          "郑庄公",
+          "祭足"
+        ],
+        "cause": "世子忽向庄公告发高渠弥与公子亹私通；庄公面责高渠弥；高渠弥转告公子亹，双方恐惧被清算。",
+        "process": "忽告发→庄公责问→高渠弥否认并密告公子亹→公子亹忧惧→二人结成生死同盟→公开与世子忽对立。",
+        "result": "形成稳固的反世子政治集团；高渠弥获公子亹绝对信任；为日后弑君提供组织基础。",
+        "significance": "郑国内部权力结构质变；标志着世子忽丧失对卿大夫的控制力；是‘高渠弥弑忽’的直接前奏。",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "白璧二双，黄金百镒",
+      "type": "物品",
+      "attributes": {
+        "type": "聘礼/贿赂",
+        "description": "齐僖公为促成与郑世子忽联姻，许诺赠予高渠弥的重金厚礼，象征政治交易的物质载体，亦反映春秋卿大夫阶层可被收买的现实。",
+        "owner": "齐僖公（承诺方）",
+        "significance": "体现齐国对联姻的高度重视；暴露外交运作中对中间人的倚重与收买逻辑；成为高渠弥积极斡旋的直接动因。",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "《载驱》",
+      "type": "物品",
+      "attributes": {
+        "type": "诗篇（《诗经·齐风》）",
+        "description": "讽刺齐襄公与文姜淫乱的诗作，此处借指‘失礼招祸’的历史警示。",
+        "owner": "髯翁（作者）",
+        "significance": "作为评点工具，暗示世子忽辞婚虽合礼法，却可能错失政治先机，暗喻鲁桓公因纳文姜而招祸。",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "《敝笱》",
+      "type": "物品",
+      "attributes": {
+        "type": "诗篇（《诗经·齐风》）",
+        "description": "以破鱼篓喻文姜失德，讽其婚鲁后仍与兄齐襄公私通，预示鲁桓公悲剧结局。",
+        "owner": "髯翁（作者）",
+        "significance": "与《载驱》并列，构成历史镜鉴：强调政治决策需兼顾礼法与实效，过度拘泥或致更大危机。",
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "name": "正卿",
+      "type": "官职",
+      "attributes": {
+        "rank": "最高卿职（相当于宰相）",
+        "duties": "总领国政、统帅三军、主持祭祀、外交决策",
+        "holder": [
+          "高渠弥（未实授）",
+          "祭足（实际担任）"
+        ],
+        "first_chapter": 8,
+        "chapter": 8
+      },
+      "chapter": 8
+    }
+  ],
+  "relations": [
+    {
+      "head": "齐僖公",
+      "relation": "君臣",
+      "tail": "夷仲年",
+      "attributes": {
+        "time": "鲁桓公六年",
+        "description": "夷仲年作为齐僖公使臣执行议婚任务",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "齐僖公",
+      "relation": "君臣",
+      "tail": "高渠弥",
+      "attributes": {
+        "time": "世子忽在齐期间",
+        "description": "齐僖公托付高渠弥为媒，视其为可交涉的郑国重臣",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "郑世子忽",
+      "relation": "父子",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "始终",
+        "description": "郑庄公长子，法定继承人",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "郑世子忽",
+      "relation": "兄弟",
+      "tail": "公子突",
+      "attributes": {
+        "time": "庄公在位期",
+        "description": "同父异母兄弟，政治竞争对手",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "郑世子忽",
+      "relation": "兄弟",
+      "tail": "公子仪",
+      "attributes": {
+        "time": "庄公在位期",
+        "description": "同父异母兄弟",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "郑世子忽",
+      "relation": "兄弟",
+      "tail": "公子亹",
+      "attributes": {
+        "time": "庄公在位期",
+        "description": "同父异母兄弟，后成政敌",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "郑世子忽",
+      "relation": "夫妻",
+      "tail": "妫氏",
+      "attributes": {
+        "time": "辞婚齐国后",
+        "description": "郑陈联姻正妻",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "郑世子忽",
+      "relation": "参与",
+      "tail": "世子忽辞婚齐国事件",
+      "attributes": {
+        "time": "鲁桓公六年",
+        "description": "事件核心当事人与决策者",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "齐僖公",
+      "relation": "参与",
+      "tail": "世子忽辞婚齐国事件",
+      "attributes": {
+        "time": "鲁桓公六年",
+        "description": "主动发起方，设宴提婚",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "高渠弥",
+      "relation": "参与",
+      "tail": "世子忽辞婚齐国事件",
+      "attributes": {
+        "time": "鲁桓公六年",
+        "description": "受托说媒，关键中介",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "夷仲年",
+      "relation": "参与",
+      "tail": "世子忽辞婚齐国事件",
+      "attributes": {
+        "time": "鲁桓公六年",
+        "description": "齐僖公两次派遣的正式使节",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "祭足",
+      "relation": "辅佐",
+      "tail": "郑世子忽",
+      "attributes": {
+        "time": "辞婚前后",
+        "description": "为其制定陈卫联盟战略，力主联姻以固位",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "祭足",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "庄公至昭公初年",
+        "description": "郑国上卿，实际执政者",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "高渠弥",
+      "relation": "辅佐",
+      "tail": "公子亹",
+      "attributes": {
+        "time": "庄公晚年",
+        "description": "结成政治同盟，共抗世子忽",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "公子亹",
+      "relation": "参与",
+      "tail": "高渠弥与公子亹结党事件",
+      "attributes": {
+        "time": "庄公在位晚期",
+        "description": "核心当事人，因恐惧而结盟",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "高渠弥",
+      "relation": "参与",
+      "tail": "高渠弥与公子亹结党事件",
+      "attributes": {
+        "time": "庄公在位晚期",
+        "description": "核心当事人，告密并结盟",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "郑世子忽",
+      "relation": "导致",
+      "tail": "高渠弥与公子亹结党事件",
+      "attributes": {
+        "time": "告发之时",
+        "description": "其告发行为直接触发对方结党自保",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "郑世子忽",
+      "relation": "引发",
+      "tail": "郑陈联姻事件",
+      "attributes": {
+        "time": "辞婚之后",
+        "description": "其拒绝齐婚迫使郑国启动替代性外交方案",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "祭足",
+      "relation": "引发",
+      "tail": "郑陈联姻事件",
+      "attributes": {
+        "time": "献策之时",
+        "description": "战略设计者与推动者",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "郑庄公",
+      "relation": "引发",
+      "tail": "郑陈联姻事件",
+      "attributes": {
+        "time": "批准之时",
+        "description": "最终决策者，赋予合法性",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "参与",
+      "tail": "鲁齐联姻事件",
+      "attributes": {
+        "time": "辞婚齐国后",
+        "description": "主动求婚方",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "齐僖公",
+      "relation": "参与",
+      "tail": "鲁齐联姻事件",
+      "attributes": {
+        "time": "辞婚齐国后",
+        "description": "应允方，将文姜许配鲁侯",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "文姜",
+      "relation": "发生于",
+      "tail": "鲁齐联姻事件",
+      "attributes": {
+        "time": "辞婚齐国后",
+        "description": "联姻核心人物",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "郑世子忽",
+      "relation": "发生于",
+      "tail": "世子忽辞婚齐国事件",
+      "attributes": {
+        "time": "鲁桓公六年",
+        "description": "事件发生地为齐国临淄",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "临淄",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "始终",
+        "description": "齐国都城",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "新郑",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "始终",
+        "description": "郑国都城",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "宛丘",
+      "relation": "属于",
+      "tail": "陈国",
+      "attributes": {
+        "time": "始终",
+        "description": "陈国都城",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "曲阜",
+      "relation": "属于",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "始终",
+        "description": "鲁国都城",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "高渠弥",
+      "relation": "冤杀",
+      "tail": "郑世子忽",
+      "attributes": {
+        "time": "郑庄公卒后",
+        "description": "此事件虽在文本末尾预告，但因果根源于本段结党，故提前建立关系",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "高渠弥",
+      "relation": "朋友",
+      "tail": "公子亹",
+      "attributes": {
+        "time": "庄公晚年",
+        "description": "政治同盟兼私人交厚",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "郑世子忽",
+      "relation": "敌对",
+      "tail": "公子亹",
+      "attributes": {
+        "time": "告发之后",
+        "description": "因政治猜忌与权力冲突形成敌对关系",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "郑世子忽",
+      "relation": "敌对",
+      "tail": "高渠弥",
+      "attributes": {
+        "time": "告发之后",
+        "description": "因告发与反告发形成不可调和矛盾",
+        "chapter": 8
+      },
+      "chapter": 8
+    },
+    {
+      "head": "白璧二双，黄金百镒",
+      "relation": "赠予",
+      "tail": "高渠弥",
+      "attributes": {
+        "time": "世子忽在齐期间",
+        "description": "齐僖公承诺的酬谢",
+        "chapter": 8
+      },
+      "chapter": 8
+    }
+  ]
+}

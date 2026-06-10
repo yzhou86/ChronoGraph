@@ -1,0 +1,387 @@
+{
+  "chapter": 30,
+  "chapter_name": "第三十回",
+  "entities": [
+    {
+      "name": "穆姬",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "秦穆公夫人",
+          "晋献公之女",
+          "夷吾之姊",
+          "重耳之姊"
+        ],
+        "title": "秦国君夫人",
+        "gender": "女",
+        "description": "晋献公之女，秦穆公正妻，以仁德、明礼、深晓大义著称；在晋惠公被俘于秦后，以衣袂自缚、登台履薪、持三子而泣谏秦穆公，力保晋侯性命，避免秦晋彻底决裂。",
+        "family": {
+          "father": "晋献公",
+          "brothers": [
+            "晋惠公夷吾",
+            "晋文公重耳"
+          ],
+          "husband": "秦穆公",
+          "sons": [
+            "太子罃（后为秦康公）",
+            "公子弘",
+            "公子繇"
+          ]
+        },
+        "faction": "秦国王室核心/晋国宗室外戚",
+        "first_chapter": 30,
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "name": "晋侯",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "夷吾",
+          "晋惠公"
+        ],
+        "title": "晋国国君",
+        "gender": "男",
+        "description": "晋献公之子，穆姬同父异母弟；因骊姬之乱出奔梁国，后借秦兵返晋即位；背信弃约（拒割河西五城），引发韩原之战，兵败被俘于秦。",
+        "family": {
+          "father": "晋献公",
+          "sister": "穆姬",
+          "son": "晋怀公圉"
+        },
+        "faction": "晋国公室（曲沃一系）",
+        "first_chapter": 30,
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "name": "秦穆公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "嬴任好"
+        ],
+        "title": "秦国国君",
+        "gender": "男",
+        "description": "春秋五霸之一，秦国第九代国君；重用百里奚、蹇叔，拓地西戎；与晋国联姻结盟又数度交战；在穆姬以死相谏后赦免晋惠公。",
+        "family": {
+          "wife": "穆姬",
+          "sons": [
+            "太子罃",
+            "公子弘",
+            "公子繇"
+          ]
+        },
+        "faction": "秦国公室",
+        "first_chapter": 30,
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "name": "内侍",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "宫人",
+          "宦者",
+          "侍从"
+        ],
+        "title": "秦国宫廷近侍",
+        "gender": "未明（多为阉人，但《东周列国志》未特指）",
+        "description": "侍奉秦穆公与穆姬的宫廷人员，见证并传颂穆姬贤德言行。",
+        "faction": "秦国宫廷侍从集团",
+        "first_chapter": 30,
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "name": "秦国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "秦穆公",
+        "capital": "雍城",
+        "description": "春秋时期位于关中西部的诸侯国，嬴姓，伯益之后；经秦穆公经营，成为西方强国，‘益国十二，开地千里’。",
+        "status": "强国（春秋五霸之一）",
+        "first_chapter": 30,
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "name": "晋国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "晋惠公（夷吾）",
+        "capital": "绛都（今山西翼城东南）",
+        "description": "姬姓诸侯国，周成王弟唐叔虞封国；春秋前期最强大诸侯之一，地跨汾河中下游，‘启以夏政，疆以戎索’。",
+        "status": "大国（但此时因背信遭挫，国势受挫）",
+        "first_chapter": 30,
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "name": "雍城",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "今陕西省凤翔县南",
+        "description": "秦国自德公起至献公初的都城，秦穆公时代政治、军事与礼仪中心。",
+        "significance": "秦国鼎盛期的政治中枢；穆姬谏秦穆公事件发生地（秦宫所在）",
+        "first_chapter": 30,
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "name": "韩原",
+      "type": "地点",
+      "attributes": {
+        "type": "古战场",
+        "location": "今陕西省韩城市西南",
+        "description": "晋惠公与秦穆公决战之地；晋军因战马陷于泥沼而溃败，惠公被俘。",
+        "significance": "决定秦晋关系走向的关键战役发生地；直接导致晋侯被俘、穆姬谏秦事件",
+        "first_chapter": 30,
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "name": "穆姬谏秦穆公赦晋侯事件",
+      "type": "事件",
+      "attributes": {
+        "time": "鲁僖公十五年（公元前645年）冬，晋惠公被俘后数日内",
+        "location": "秦国雍都宫室（具体为‘清台’或‘薪台’）",
+        "participants": [
+          "穆姬",
+          "秦穆公",
+          "晋惠公（被囚）",
+          "内侍（见证者）"
+        ],
+        "cause": "晋惠公兵败被俘，秦穆公欲杀之以绝后患，激化秦晋矛盾；穆姬忧‘仁者不弃礼’，恐秦因私怨失道义而招祸。",
+        "process": "穆姬身着丧服，携太子罃、公子弘、公子繇登台，以衣袂自缚，置柴薪于下，遣使告秦穆公：‘上天降灾于晋国，亦将及秦。若君杀晋侯，请先焚妾与三子。’秦穆公感其大义，遂赦晋侯。",
+        "result": "秦穆公释放晋惠公，仅令其割让河西之地、送太子圉为质；晋惠公归国，秦晋暂息干戈。",
+        "significance": "彰显女性政治智慧与礼义力量；维系秦晋‘秦晋之好’脆弱纽带；成为儒家‘妇德载道’典范叙事；深刻影响后续秦晋关系（如重耳流亡得秦助）",
+        "first_chapter": 30,
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "name": "仁者虽怨不忘亲，虽怒不弃礼",
+      "type": "物品",
+      "attributes": {
+        "type": "格言/箴言",
+        "description": "穆姬所引古训，体现周代宗法伦理核心价值——血缘亲亲之仁与礼制规范之序不可因私怨私怒而废。",
+        "owner": "穆姬",
+        "significance": "事件的思想纲领与道德合法性依据；被《左传》《东周列国志》反复征引，成为该事件的精神标识",
+        "first_chapter": 30,
+        "chapter": 30
+      },
+      "chapter": 30
+    }
+  ],
+  "relations": [
+    {
+      "head": "穆姬",
+      "relation": "夫妻",
+      "tail": "秦穆公",
+      "attributes": {
+        "time": "公元前655年后（秦晋联姻）",
+        "description": "政治联姻，巩固秦晋同盟",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "穆姬",
+      "relation": "兄弟",
+      "tail": "晋侯",
+      "attributes": {
+        "time": "出生起",
+        "description": "同父（晋献公）异母兄妹",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "穆姬",
+      "relation": "辅佐",
+      "tail": "秦穆公",
+      "attributes": {
+        "time": "公元前655–前621年",
+        "description": "以德谏言，匡正君失，维护秦国外交道义形象",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "晋侯",
+      "relation": "君臣",
+      "tail": "秦穆公",
+      "attributes": {
+        "time": "公元前645年韩原战后",
+        "description": "战败被俘，名义上臣服于秦，接受赦免条件",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "晋侯",
+      "relation": "发生于",
+      "tail": "韩原",
+      "attributes": {
+        "time": "公元前645年秋",
+        "description": "韩原之战兵败被俘",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "穆姬谏秦穆公赦晋侯事件",
+      "relation": "发生于",
+      "tail": "雍城",
+      "attributes": {
+        "time": "公元前645年冬",
+        "description": "秦宫清台/薪台",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "穆姬",
+      "relation": "参与",
+      "tail": "穆姬谏秦穆公赦晋侯事件",
+      "attributes": {
+        "time": "公元前645年冬",
+        "description": "主导者与核心行动者",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "秦穆公",
+      "relation": "参与",
+      "tail": "穆姬谏秦穆公赦晋侯事件",
+      "attributes": {
+        "time": "公元前645年冬",
+        "description": "决策者，最终采纳谏言",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "内侍",
+      "relation": "参与",
+      "tail": "穆姬谏秦穆公赦晋侯事件",
+      "attributes": {
+        "time": "公元前645年冬",
+        "description": "现场见证者与德行传播者",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "穆姬谏秦穆公赦晋侯事件",
+      "relation": "导致",
+      "tail": "晋侯归国",
+      "attributes": {
+        "time": "公元前645年末",
+        "description": "直接促成晋惠公获释返晋",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "穆姬谏秦穆公赦晋侯事件",
+      "relation": "引发",
+      "tail": "秦晋暂时和解",
+      "attributes": {
+        "time": "公元前645–前637年",
+        "description": "为后续秦助重耳返国埋下伏笔",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "穆姬",
+      "relation": "出生于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "约公元前670年代",
+        "description": "晋献公在位期间生于绛都",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "穆姬",
+      "relation": "居住于",
+      "tail": "雍城",
+      "attributes": {
+        "time": "公元前655年起",
+        "description": "嫁入秦国后居秦都雍城宫室",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "晋侯",
+      "relation": "居住于",
+      "tail": "绛都",
+      "attributes": {
+        "time": "即位后（前651年）至被俘（前645年）",
+        "description": "晋国都城",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "仁者虽怨不忘亲，虽怒不弃礼",
+      "relation": "属于",
+      "tail": "穆姬谏秦穆公赦晋侯事件",
+      "attributes": {
+        "description": "核心思想表达，事件的精神内核",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "穆姬",
+      "relation": "母子",
+      "tail": "太子罃",
+      "attributes": {
+        "time": "出生起",
+        "description": "秦穆公与穆姬长子，后继位为秦康公",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "穆姬",
+      "relation": "母子",
+      "tail": "公子弘",
+      "attributes": {
+        "time": "出生起",
+        "description": "秦穆公与穆姬次子",
+        "chapter": 30
+      },
+      "chapter": 30
+    },
+    {
+      "head": "穆姬",
+      "relation": "母子",
+      "tail": "公子繇",
+      "attributes": {
+        "time": "出生起",
+        "description": "秦穆公与穆姬三子",
+        "chapter": 30
+      },
+      "chapter": 30
+    }
+  ]
+}

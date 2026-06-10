@@ -1,0 +1,5 @@
+# 核心依赖
+dashscope>=1.25.0
+neo4j>=5.14.0
+flask>=3.0.0
+python-dotenv>=1.0.0

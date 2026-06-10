@@ -1,0 +1,1368 @@
+{
+  "chapter": 20,
+  "chapter_name": "第二十回",
+  "entities": [
+    {
+      "name": "史苏",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "晋国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "里克",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "晋国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "郭偃",
+      "type": "人物",
+      "attributes": {
+        "title": "太卜",
+        "faction": "晋国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "晋献公",
+      "type": "人物",
+      "attributes": {
+        "title": "君主",
+        "faction": "晋国",
+        "description": "晋国国君，欲废太子申生而立骊姬之子奚齐",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "骊姬",
+      "type": "人物",
+      "attributes": {
+        "title": "夫人",
+        "faction": "晋国",
+        "description": "晋献公宠妃，谋夺嫡位",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "奚齐",
+      "type": "人物",
+      "attributes": {
+        "title": "公子",
+        "faction": "晋国",
+        "description": "骊姬之子，被立为嗣",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "申生",
+      "type": "人物",
+      "attributes": {
+        "title": "太子",
+        "faction": "晋国",
+        "description": "晋献公长子，曲沃宗邑之主",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "重耳",
+      "type": "人物",
+      "attributes": {
+        "title": "公子",
+        "faction": "晋国",
+        "description": "晋献公之子，后为晋文公",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "夷吾",
+      "type": "人物",
+      "attributes": {
+        "title": "公子",
+        "faction": "晋国",
+        "description": "晋献公之子，后为晋惠公",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "卓子",
+      "type": "人物",
+      "attributes": {
+        "title": "公子",
+        "faction": "晋国",
+        "description": "骊姬之子，与奚齐同在君侧",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "梁五",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "晋国",
+        "description": "献公嬖幸，与东关五并称‘二五’",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "东关五",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "晋国",
+        "description": "献公嬖幸，与梁五并称‘二五’",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "优施",
+      "type": "人物",
+      "attributes": {
+        "title": "优人",
+        "faction": "晋国",
+        "description": "伶人，骊姬心腹，献策离间三公子",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "杜原款",
+      "type": "人物",
+      "attributes": {
+        "title": "太傅",
+        "faction": "晋国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "狐毛",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "晋国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "吕饴甥",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "晋国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "赵夙",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "晋国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "士蔿",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "晋国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "毕万",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "晋国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "楚熊囏",
+      "type": "人物",
+      "attributes": {
+        "title": "君主",
+        "faction": "楚国",
+        "description": "楚文王长子，继位三年被弟熊恽所杀",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "熊恽",
+      "type": "人物",
+      "attributes": {
+        "title": "君主",
+        "faction": "楚国",
+        "description": "楚文王次子，弑兄即位，是为楚成王",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "文夫人",
+      "type": "人物",
+      "attributes": {
+        "title": "夫人",
+        "faction": "楚国",
+        "description": "楚文王夫人，息妫",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "息妫",
+      "type": "人物",
+      "attributes": {
+        "alias": "息夫人",
+        "faction": "楚国",
+        "description": "陈国公主，嫁息侯，后被楚文王所纳",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "子元",
+      "type": "人物",
+      "attributes": {
+        "title": "令尹",
+        "faction": "楚国",
+        "description": "楚文王之弟，熊恽叔父，觊觎嫂息妫，后率军伐郑",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "斗伯比",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "楚国",
+        "description": "楚国贤臣，正直多智，周惠王十一年病卒",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "斗御疆",
+      "type": "人物",
+      "attributes": {
+        "title": "将军",
+        "faction": "楚国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "斗梧",
+      "type": "人物",
+      "attributes": {
+        "title": "将军",
+        "faction": "楚国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "王孙游",
+      "type": "人物",
+      "attributes": {
+        "title": "将军",
+        "faction": "楚国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "王孙嘉",
+      "type": "人物",
+      "attributes": {
+        "title": "将军",
+        "faction": "楚国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "郑文公",
+      "type": "人物",
+      "attributes": {
+        "title": "君主",
+        "faction": "郑国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "堵叔",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "郑国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "师叔",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "郑国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "世子华",
+      "type": "人物",
+      "attributes": {
+        "title": "世子",
+        "faction": "郑国",
+        "description": "郑文公之子",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "叔詹",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "faction": "郑国",
+        "description": "郑国贤臣，识破楚军空营计",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "齐侯",
+      "type": "人物",
+      "attributes": {
+        "title": "君主",
+        "faction": "齐国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "宋国诸侯",
+      "type": "人物",
+      "attributes": {
+        "title": "君主",
+        "faction": "宋国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "鲁国诸侯",
+      "type": "人物",
+      "attributes": {
+        "title": "君主",
+        "faction": "鲁国",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "晋国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "晋献公",
+        "capital": "绛",
+        "description": "春秋诸侯国，姬姓，唐叔虞之后",
+        "status": "存续",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "楚国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "熊恽",
+        "capital": "郢",
+        "description": "春秋诸侯国，芈姓，熊绎之后",
+        "status": "存续",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "郑国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "郑文公",
+        "capital": "新郑",
+        "description": "春秋诸侯国，姬姓，宣王封其弟友于郑",
+        "status": "存续",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "齐侯",
+        "capital": "临淄",
+        "description": "春秋诸侯国，姜姓，太公望之后",
+        "status": "存续",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "宋国诸侯",
+        "capital": "商丘",
+        "description": "春秋诸侯国，子姓，微子启之后",
+        "status": "存续",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "鲁国诸侯",
+        "capital": "曲阜",
+        "description": "春秋诸侯国，姬姓，周公旦之后",
+        "status": "存续",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "骊戎",
+      "type": "国家",
+      "attributes": {
+        "description": "西戎部族，被晋所伐，献女骊姬",
+        "status": "已灭",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "有施",
+      "type": "国家",
+      "attributes": {
+        "description": "古国，夏桀所伐，献妹喜",
+        "status": "已灭",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "有苏",
+      "type": "国家",
+      "attributes": {
+        "description": "古国，商纣所伐，献妲己",
+        "status": "已灭",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "有褒",
+      "type": "国家",
+      "attributes": {
+        "description": "古国，周幽王所伐，献褒姒",
+        "status": "已灭",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "狄",
+      "type": "国家",
+      "attributes": {
+        "description": "北方部族，被晋所灭",
+        "status": "已灭",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "霍",
+      "type": "国家",
+      "attributes": {
+        "description": "西周分封小国，被晋所灭",
+        "status": "已灭",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "魏",
+      "type": "国家",
+      "attributes": {
+        "description": "西周分封小国，被晋所灭，后为毕万采邑",
+        "status": "已灭",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "曲沃",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "晋国南部",
+        "description": "晋国始封之地，宗庙所在",
+        "significance": "晋国宗邑，政治象征",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "蒲",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "晋国西北",
+        "description": "边疆要地，近戎狄",
+        "significance": "晋国防御重镇",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "屈",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "晋国西南",
+        "description": "边疆要地，近戎狄",
+        "significance": "晋国防御重镇",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "桔柣关",
+      "type": "地点",
+      "attributes": {
+        "type": "关隘",
+        "location": "郑国边境",
+        "description": "郑国重要关隘",
+        "significance": "楚军入郑第一道防线",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "纯门",
+      "type": "地点",
+      "attributes": {
+        "type": "城门",
+        "location": "郑国都城",
+        "description": "郑国都城外郭之门",
+        "significance": "楚军攻入郑都之关键节点",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "逵市",
+      "type": "地点",
+      "attributes": {
+        "type": "街市",
+        "location": "郑国都城内",
+        "description": "郑国都城中心集市",
+        "significance": "楚军进攻最远点",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "桐邱",
+      "type": "地点",
+      "attributes": {
+        "type": "地名",
+        "location": "郑国境内",
+        "description": "郑国避难之所",
+        "significance": "战时临时避难地",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "楚宫旁馆舍",
+      "type": "地点",
+      "attributes": {
+        "type": "建筑",
+        "location": "楚国郢都王宫旁",
+        "description": "子元所筑以蛊惑文夫人",
+        "significance": "子元图谋私通之证",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "晋乱预言事件",
+      "type": "事件",
+      "attributes": {
+        "time": "晋献公时期",
+        "location": "晋国",
+        "participants": [
+          "史苏",
+          "里克",
+          "郭偃"
+        ],
+        "cause": "晋伐骊戎获骊姬，宠之过甚",
+        "process": "史苏引夏商周亡国例警示，郭偃断言‘晋乱而已，亡则未也’，预言十年内将乱",
+        "result": "里克记言于简；晋国后续发生骊姬之乱",
+        "significance": "预示晋国权力结构危机",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "骊姬之乱",
+      "type": "事件",
+      "attributes": {
+        "time": "晋献公晚年",
+        "location": "晋国",
+        "participants": [
+          "骊姬",
+          "优施",
+          "梁五",
+          "东关五",
+          "晋献公",
+          "申生",
+          "重耳",
+          "夷吾"
+        ],
+        "cause": "骊姬欲立奚齐为嗣，忌太子申生及二公子",
+        "process": "骊姬贿赂二五，使献公遣三公子出镇；优施献策，士蔿敷衍筑城；申生、重耳、夷吾远居边鄙",
+        "result": "三公子失势，奚齐、卓子专宠于内；为后续申生自杀、重耳流亡埋下伏笔",
+        "significance": "导致晋国长期内乱，影响春秋格局",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "楚伐郑",
+      "type": "事件",
+      "attributes": {
+        "time": "周惠王十一年",
+        "location": "郑国",
+        "participants": [
+          "子元",
+          "斗御疆",
+          "斗梧",
+          "王孙游",
+          "王孙嘉",
+          "郑文公",
+          "叔詹",
+          "堵叔",
+          "师叔",
+          "世子华"
+        ],
+        "cause": "子元欲媚息夫人，借伐郑立功",
+        "process": "楚发六百乘兵车围郑，破桔柣关、纯门，至逵市；郑叔詹设空城计，楚闻诸侯救兵将至而夜遁",
+        "result": "楚军不战自退，子元惭愧；郑感齐恩，亲附齐国",
+        "significance": "暴露楚国内政紊乱，强化齐国中原霸权",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "熊恽弑兄",
+      "type": "事件",
+      "attributes": {
+        "time": "楚文王死后不久",
+        "location": "楚国",
+        "participants": [
+          "熊恽",
+          "熊囏",
+          "文夫人"
+        ],
+        "cause": "熊囏忌弟才智，欲诛之；熊恽蓄死士自保",
+        "process": "熊恽乘熊囏出猎袭杀之，伪称病薨",
+        "result": "熊恽即位为楚成王，熊囏号堵敖，不以王礼葬",
+        "significance": "开启楚成王时代，奠定楚国强盛基础",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "子元专权",
+      "type": "事件",
+      "attributes": {
+        "time": "斗伯比卒后",
+        "location": "楚国",
+        "participants": [
+          "子元",
+          "文夫人",
+          "斗伯比"
+        ],
+        "cause": "斗伯比病卒，子元再无顾忌",
+        "process": "子元筑馆近宫，歌舞蛊惑文夫人；闻文夫人讥讽后伐郑",
+        "result": "伐郑失败，威信受损；楚成王渐生不悦",
+        "significance": "加速楚国君权与令尹权之争",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "空城计退楚",
+      "type": "事件",
+      "attributes": {
+        "time": "楚伐郑期间",
+        "location": "郑国都城",
+        "participants": [
+          "叔詹",
+          "郑文公",
+          "楚军"
+        ],
+        "cause": "楚军压境，郑弱难敌",
+        "process": "叔詹开城门、市如常，伏甲待变；楚疑有诈扎营五里；次日闻诸侯救兵将至，楚夜遁留空营",
+        "result": "楚军全退；叔詹辨鸟噪知空营，众服其智",
+        "significance": "经典心理战术范例，巩固郑国战略自主",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "上军",
+      "type": "官职",
+      "attributes": {
+        "rank": "最高军事编制之一",
+        "duties": "统率主力作战",
+        "holder": "晋献公",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "下军",
+      "type": "官职",
+      "attributes": {
+        "rank": "最高军事编制之一",
+        "duties": "统率次主力作战",
+        "holder": "申生",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "太傅",
+      "type": "官职",
+      "attributes": {
+        "rank": "三公之一",
+        "duties": "辅佐太子，教导德行",
+        "holder": "杜原款",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "令尹",
+      "type": "官职",
+      "attributes": {
+        "rank": "楚国最高行政军事长官",
+        "duties": "总揽国政，统率军队",
+        "holder": "子元",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "新城",
+      "type": "物品",
+      "attributes": {
+        "type": "城池",
+        "description": "赵夙为太子申生所筑曲沃新城，较旧城高广",
+        "owner": "申生",
+        "significance": "象征太子地位，亦为骊姬忌惮之由",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "name": "狐裘尨茸诗",
+      "type": "物品",
+      "attributes": {
+        "type": "诗歌",
+        "description": "士蔿所赋，讽喻‘一国三公’嫡庶不分之危",
+        "owner": "士蔿",
+        "significance": "预言骊姬之乱，体现士人政治警觉",
+        "first_chapter": 20,
+        "chapter": 20
+      },
+      "chapter": 20
+    }
+  ],
+  "relations": [
+    {
+      "head": "史苏",
+      "relation": "政治",
+      "tail": "里克",
+      "attributes": {
+        "description": "史苏向里克预言晋国将乱",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "里克",
+      "relation": "政治",
+      "tail": "郭偃",
+      "attributes": {
+        "description": "里克向郭偃转述史苏之言",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "晋献公",
+      "relation": "政治",
+      "tail": "骊姬",
+      "attributes": {
+        "description": "晋献公宠爱骊姬",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "骊姬",
+      "relation": "政治",
+      "tail": "优施",
+      "attributes": {
+        "description": "骊姬与优施私通，共谋离间三公子",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "优施",
+      "relation": "政治",
+      "tail": "梁五",
+      "attributes": {
+        "description": "优施受骊姬指使贿赂梁五",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "优施",
+      "relation": "政治",
+      "tail": "东关五",
+      "attributes": {
+        "description": "优施受骊姬指使贿赂东关五",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "梁五",
+      "relation": "政治",
+      "tail": "晋献公",
+      "attributes": {
+        "description": "梁五进言使三公子出镇",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "东关五",
+      "relation": "政治",
+      "tail": "晋献公",
+      "attributes": {
+        "description": "东关五附和梁五进言",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "申生",
+      "relation": "家庭",
+      "tail": "晋献公",
+      "attributes": {
+        "description": "父子关系",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "重耳",
+      "relation": "家庭",
+      "tail": "晋献公",
+      "attributes": {
+        "description": "父子关系",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "夷吾",
+      "relation": "家庭",
+      "tail": "晋献公",
+      "attributes": {
+        "description": "父子关系",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "奚齐",
+      "relation": "家庭",
+      "tail": "晋献公",
+      "attributes": {
+        "description": "父子关系",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "卓子",
+      "relation": "家庭",
+      "tail": "晋献公",
+      "attributes": {
+        "description": "父子关系",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "申生",
+      "relation": "家庭",
+      "tail": "重耳",
+      "attributes": {
+        "description": "兄弟关系",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "申生",
+      "relation": "家庭",
+      "tail": "夷吾",
+      "attributes": {
+        "description": "兄弟关系",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "重耳",
+      "relation": "家庭",
+      "tail": "夷吾",
+      "attributes": {
+        "description": "兄弟关系",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "熊囏",
+      "relation": "家庭",
+      "tail": "熊恽",
+      "attributes": {
+        "description": "兄弟关系，熊囏为兄，熊恽为弟",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "熊恽",
+      "relation": "家庭",
+      "tail": "文夫人",
+      "attributes": {
+        "description": "母子关系",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "熊囏",
+      "relation": "家庭",
+      "tail": "文夫人",
+      "attributes": {
+        "description": "母子关系",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "子元",
+      "relation": "家庭",
+      "tail": "文夫人",
+      "attributes": {
+        "description": "叔嫂关系",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "子元",
+      "relation": "政治",
+      "tail": "熊恽",
+      "attributes": {
+        "description": "子元为熊恽叔父，任令尹辅政",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "斗伯比",
+      "relation": "政治",
+      "tail": "子元",
+      "attributes": {
+        "description": "斗伯比在世时制约子元",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "郑文公",
+      "relation": "政治",
+      "tail": "叔詹",
+      "attributes": {
+        "description": "郑文公采纳叔詹空城计",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "叔詹",
+      "relation": "事件",
+      "tail": "空城计退楚",
+      "attributes": {
+        "description": "叔詹主导实施",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "子元",
+      "relation": "事件",
+      "tail": "楚伐郑",
+      "attributes": {
+        "description": "子元亲自统帅",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "熊恽",
+      "relation": "事件",
+      "tail": "熊恽弑兄",
+      "attributes": {
+        "description": "熊恽为主谋与执行者",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "士蔿",
+      "relation": "事件",
+      "tail": "骊姬之乱",
+      "attributes": {
+        "description": "士蔿奉命筑蒲、屈二城，敷衍了事并赋诗预警",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "赵夙",
+      "relation": "事件",
+      "tail": "骊姬之乱",
+      "attributes": {
+        "description": "赵夙为太子申生筑新城",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "申生",
+      "relation": "空间",
+      "tail": "曲沃",
+      "attributes": {
+        "description": "申生被派往曲沃镇守",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "重耳",
+      "relation": "空间",
+      "tail": "蒲",
+      "attributes": {
+        "description": "重耳被派往蒲镇守",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "夷吾",
+      "relation": "空间",
+      "tail": "屈",
+      "attributes": {
+        "description": "夷吾被派往屈镇守",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "楚伐郑",
+      "relation": "空间",
+      "tail": "桔柣关",
+      "attributes": {
+        "description": "楚军由此入郑",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "楚伐郑",
+      "relation": "空间",
+      "tail": "纯门",
+      "attributes": {
+        "description": "楚军攻破之门",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "楚伐郑",
+      "relation": "空间",
+      "tail": "逵市",
+      "attributes": {
+        "description": "楚军抵达最远点",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "晋国",
+      "relation": "空间",
+      "tail": "曲沃",
+      "attributes": {
+        "description": "曲沃属晋国",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "晋国",
+      "relation": "空间",
+      "tail": "蒲",
+      "attributes": {
+        "description": "蒲属晋国",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "晋国",
+      "relation": "空间",
+      "tail": "屈",
+      "attributes": {
+        "description": "屈属晋国",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "郑国",
+      "relation": "空间",
+      "tail": "桔柣关",
+      "attributes": {
+        "description": "桔柣关属郑国",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "郑国",
+      "relation": "空间",
+      "tail": "纯门",
+      "attributes": {
+        "description": "纯门属郑国",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "郑国",
+      "relation": "空间",
+      "tail": "逵市",
+      "attributes": {
+        "description": "逵市属郑国",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "楚国",
+      "relation": "空间",
+      "tail": "楚宫旁馆舍",
+      "attributes": {
+        "description": "馆舍建于楚宫旁",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "晋献公",
+      "relation": "任职于",
+      "tail": "上军",
+      "attributes": {
+        "description": "晋献公自将上军",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "申生",
+      "relation": "任职于",
+      "tail": "下军",
+      "attributes": {
+        "description": "申生将下军",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "杜原款",
+      "relation": "任职于",
+      "tail": "太傅",
+      "attributes": {
+        "description": "杜原款为太子太傅",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "子元",
+      "relation": "任职于",
+      "tail": "令尹",
+      "attributes": {
+        "description": "子元任楚国令尹",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "士蔿",
+      "relation": "任职于",
+      "tail": "监筑蒲、屈二城",
+      "attributes": {
+        "description": "士蔿受命监筑",
+        "chapter": 20
+      },
+      "chapter": 20
+    },
+    {
+      "head": "赵夙",
+      "relation": "任职于",
+      "tail": "为太子城曲沃",
+      "attributes": {
+        "description": "赵夙受命筑新城",
+        "chapter": 20
+      },
+      "chapter": 20
+    }
+  ]
+}

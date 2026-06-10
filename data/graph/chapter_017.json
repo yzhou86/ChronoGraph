@@ -1,0 +1,2143 @@
+{
+  "chapter": 17,
+  "chapter_name": "第十七回",
+  "entities": [
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "宋闵公捷",
+        "capital": "商丘",
+        "description": "周代诸侯国，子姓，始封君微子启，地处中原，为千乘之国",
+        "status": "诸侯国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "楚国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "楚文王",
+        "capital": "郢",
+        "description": "春秋时期南方大国，芈姓，熊氏",
+        "status": "诸侯国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "齐桓公小白",
+        "capital": "临淄",
+        "description": "周代姜姓诸侯国，春秋首霸",
+        "status": "诸侯国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "鲁庄公",
+        "capital": "曲阜",
+        "description": "周代姬姓诸侯国，周公旦之后，礼仪之邦",
+        "status": "诸侯国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "ruler": "周庄王、周僖王胡齐",
+        "capital": "洛邑",
+        "description": "天下共主，姬姓",
+        "status": "中央政权",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "陈国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "陈宣公",
+        "capital": "宛丘",
+        "description": "妫姓诸侯国",
+        "status": "诸侯国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "曹国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "曹昭公",
+        "capital": "陶丘",
+        "description": "姬姓诸侯国",
+        "status": "诸侯国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "卫惠公",
+        "capital": "朝歌",
+        "description": "姬姓诸侯国",
+        "status": "诸侯国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "徐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "徐国君主",
+        "capital": "徐城",
+        "description": "嬴姓诸侯国",
+        "status": "诸侯国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "蔡国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "蔡哀侯",
+        "capital": "上蔡",
+        "description": "姬姓诸侯国",
+        "status": "诸侯国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "郎城",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "鲁国境内",
+        "description": "齐宋联军会师之地",
+        "significance": "军事集结地",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "雩门",
+      "type": "地点",
+      "attributes": {
+        "type": "城门",
+        "location": "鲁国都城曲阜",
+        "description": "鲁军偷袭宋营的出兵之门",
+        "significance": "军事行动起点",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "乘邱",
+      "type": "地点",
+      "attributes": {
+        "type": "地名",
+        "location": "鲁国境内",
+        "description": "鲁宋交战之地，南宫长万被擒处",
+        "significance": "战役发生地",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "蒙泽",
+      "type": "地点",
+      "attributes": {
+        "type": "湖泊",
+        "location": "宋国境内",
+        "description": "宋闵公与南宫长万游乐并遭弑之地",
+        "significance": "弑君事件发生地",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "亳",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "宋国境内",
+        "description": "公子御说避难并组织反攻之地",
+        "significance": "政治避难与军事反攻中心",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "萧",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "宋国境内",
+        "description": "群公子出奔所居之地",
+        "significance": "流亡势力聚集地",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "东宫",
+      "type": "地点",
+      "attributes": {
+        "type": "宫殿",
+        "location": "宋国都城",
+        "description": "太宰华督遇害处",
+        "significance": "政变关键地点",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "南宫长万",
+      "type": "人物",
+      "attributes": {
+        "alias": "南宫万",
+        "title": "宋国大将",
+        "gender": "男",
+        "description": "宋国猛将，力能举鼎掷戟，后弑宋闵公，终奔陈",
+        "family": "子：南宫牛；母：八十余岁老母",
+        "faction": "宋国武将派",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "宋闵公捷",
+      "type": "人物",
+      "attributes": {
+        "alias": "宋闵公",
+        "title": "宋国国君",
+        "gender": "男",
+        "description": "宋国第十七任国君，因戏辱南宫长万被弑",
+        "family": "从弟：公子游；嫡弟：公子御说",
+        "faction": "宋国公室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "公子御说",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "宋国公子",
+        "gender": "男",
+        "description": "宋闵公嫡弟，后继位为宋桓公",
+        "family": "兄：宋闵公捷；叔父：公子游",
+        "faction": "宋国公室（戴、武、宣、穆、庄五族）",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "公子游",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "宋国公子",
+        "gender": "男",
+        "description": "宋闵公从弟，被南宫长万拥立为君，旋被杀",
+        "family": "从兄：宋闵公捷",
+        "faction": "南宫长万拥立政权",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "仇牧",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "宋国大夫",
+        "gender": "男",
+        "description": "直谏宋闵公勿戏辱南宫长万，后斥责长万弑君而被杀",
+        "family": "",
+        "faction": "宋国公室忠臣",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "华督",
+      "type": "人物",
+      "attributes": {
+        "alias": "太宰华督",
+        "title": "宋国太宰",
+        "gender": "男",
+        "description": "宋国执政大臣，闻变起兵讨乱，途中被南宫长万所杀",
+        "family": "",
+        "faction": "宋国公室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "猛获",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "宋国将领",
+        "gender": "男",
+        "description": "南宫长万副将，乘邱之战败逃，后投卫国",
+        "family": "",
+        "faction": "南宫长万部将",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "南宫牛",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "宋国将领",
+        "gender": "男",
+        "description": "南宫长万之子，率师围亳，兵败被杀",
+        "family": "父：南宫长万",
+        "faction": "南宫长万部将",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "萧叔大心",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "萧国国君",
+        "gender": "男",
+        "description": "率五族及曹师救亳，助公子御说复国",
+        "family": "",
+        "faction": "宋国反长万联盟",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "戴叔皮",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "宋国大夫",
+        "gender": "男",
+        "description": "为公子御说献诈降计破宋都",
+        "family": "",
+        "faction": "公子御说阵营",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "鲁庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国国君",
+        "gender": "男",
+        "description": "鲁国第十六任国君，长勺、乘邱之战胜利者",
+        "family": "父：鲁桓公；戎右：颛孙生；大夫：曹刿、公子偃、施伯",
+        "faction": "鲁国公室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "曹刿",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国大夫",
+        "gender": "男",
+        "description": "长勺之战指挥者，以‘一鼓作气’论著称",
+        "family": "",
+        "faction": "鲁国公室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "公子偃",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国大夫",
+        "gender": "男",
+        "description": "乘邱之战先锋，以虎皮马突袭宋营",
+        "family": "",
+        "faction": "鲁国公室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "颛孙生",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁庄公戎右",
+        "gender": "男",
+        "description": "鲁庄公车右武士，力敌南宫长万，助擒之",
+        "family": "",
+        "faction": "鲁国公室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "施伯",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国大夫",
+        "gender": "男",
+        "description": "荐曹刿于鲁庄公有功，受厚赏",
+        "family": "",
+        "faction": "鲁国公室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "齐桓公小白",
+      "type": "人物",
+      "attributes": {
+        "alias": "公子小白",
+        "title": "齐国国君",
+        "gender": "男",
+        "description": "春秋首霸，乾时、长勺之战参与者，后与鲁修好",
+        "family": "父：齐僖公；辅佐：鲍叔牙、隰朋",
+        "faction": "齐国公室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "鲍叔牙",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "齐桓公重臣，建议联合宋国伐鲁，后见宋败而退兵",
+        "family": "",
+        "faction": "齐国公室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "隰朋",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国大行",
+        "gender": "男",
+        "description": "齐桓公使臣，赴周告即位并求婚",
+        "family": "",
+        "faction": "齐国公室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "仲孙湫",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国大夫",
+        "gender": "男",
+        "description": "鲍叔牙副将，参与郎城会师",
+        "family": "",
+        "faction": "齐国公室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "周庄王",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "周天子",
+        "gender": "男",
+        "description": "周朝第十九位君主，崩于十五年",
+        "family": "子：周僖王胡齐",
+        "faction": "周王室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "周僖王胡齐",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "周天子",
+        "gender": "男",
+        "description": "周庄王太子，继位为周僖王",
+        "family": "父：周庄王",
+        "faction": "周王室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "王姬",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "周王室公主",
+        "gender": "女",
+        "description": "周庄王之女，嫁齐桓公为夫人",
+        "family": "父：周庄王",
+        "faction": "周王室",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "金仆姑",
+      "type": "物品",
+      "attributes": {
+        "type": "箭矢",
+        "description": "鲁国军府所藏劲矢，鲁庄公用以射伤南宫长万",
+        "owner": "鲁庄公",
+        "significance": "决定乘邱之战胜负的关键武器",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "博局",
+      "type": "物品",
+      "attributes": {
+        "type": "赌具",
+        "description": "宋闵公与南宫长万赌酒所用器具，后被长万用以击杀闵公",
+        "owner": "宋闵公",
+        "significance": "弑君凶器",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "画戟",
+      "type": "物品",
+      "attributes": {
+        "type": "兵器",
+        "description": "南宫长万所持长戟，用于刺杀华督、搏战鲁军",
+        "owner": "南宫长万",
+        "significance": "标志性武器，象征其勇力与暴行",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "笏",
+      "type": "物品",
+      "attributes": {
+        "type": "礼器/兵器",
+        "description": "仇牧所执朝笏，用以击打南宫长万，被击碎嵌入门内",
+        "owner": "仇牧",
+        "significance": "忠烈象征",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "大金斗",
+      "type": "物品",
+      "attributes": {
+        "type": "酒器",
+        "description": "宋闵公与南宫长万赌酒所用罚酒器",
+        "owner": "宋闵公",
+        "significance": "激化矛盾的导火索器物",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "虎皮",
+      "type": "物品",
+      "attributes": {
+        "type": "动物皮毛",
+        "description": "公子偃用百余张虎皮覆盖战马，制造猛虎突袭假象",
+        "owner": "公子偃",
+        "significance": "战术欺骗工具",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "长勺之战",
+      "type": "事件",
+      "attributes": {
+        "time": "周庄王十三年春",
+        "location": "长勺",
+        "participants": [
+          "鲁庄公",
+          "曹刿",
+          "齐桓公",
+          "鲍叔牙"
+        ],
+        "cause": "齐国为报复乾时之败，联合宋国伐鲁",
+        "process": "曹刿指挥鲁军待齐军三鼓气竭后一鼓反击，大败齐师",
+        "result": "鲁国获胜，齐师败归；曹刿拜为大夫",
+        "significance": "以弱胜强经典战例，确立‘一鼓作气’军事思想",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "乘邱之战",
+      "type": "event",
+      "attributes": {
+        "time": "周庄王十三年夏六月",
+        "location": "乘邱",
+        "participants": [
+          "鲁庄公",
+          "公子偃",
+          "颛孙生",
+          "南宫长万",
+          "猛获"
+        ],
+        "cause": "齐宋联军会师郎城，欲伐鲁",
+        "process": "公子偃虎皮疑兵突袭宋营，鲁庄公接应追击至乘邱，射伤并擒获南宫长万",
+        "result": "宋师大败，南宫长万被俘；齐军退兵",
+        "significance": "粉碎齐宋联盟，奠定鲁齐和解基础",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "南宫长万弑君",
+      "type": "event",
+      "attributes": {
+        "time": "周庄王十五年",
+        "location": "蒙泽、宋都",
+        "participants": [
+          "南宫长万",
+          "宋闵公捷",
+          "仇牧",
+          "华督"
+        ],
+        "cause": "宋闵公屡次戏辱南宫长万，致其羞愤酒醉失控",
+        "process": "蒙泽掷戟赌酒受辱→怒杀闵公于蒙泽→朝门杀仇牧→东宫西杀华督→拥立公子游→被五族与曹师击败→弑君伏诛",
+        "result": "宋闵公被弑；仇牧、华督死；公子游被杀；公子御说即位为宋桓公",
+        "significance": "春秋时期典型臣弑君事件，暴露礼崩乐坏之世相",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "亳之围",
+      "type": "event",
+      "attributes": {
+        "time": "周庄王十五年冬十月",
+        "location": "亳",
+        "participants": [
+          "南宫牛",
+          "猛获",
+          "公子御说",
+          "萧叔大心",
+          "曹国军队",
+          "戴叔皮"
+        ],
+        "cause": "南宫长万欲除公子御说以绝后患",
+        "process": "南宫牛、猛获围亳→萧叔大心合曹师来救→内外夹攻→南宫牛被杀→猛获奔卫→戴叔皮献诈降计→群公子破都",
+        "result": "南宫长万政权覆灭；公子御说入主宋都",
+        "significance": "宋国内乱终结，公室正统恢复",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "齐鲁和好",
+      "type": "event",
+      "attributes": {
+        "time": "周庄王十三年之后，至十四年秋",
+        "location": "齐、鲁、周",
+        "participants": [
+          "齐桓公",
+          "鲁庄公",
+          "周僖王",
+          "王姬"
+        ],
+        "cause": "齐败于长勺，需借周室权威重建威信；鲁需缓和外部压力",
+        "process": "齐遣隰朋告即位于周并求婚→周使鲁主婚→王姬下嫁→徐蔡卫媵→鲁齐约为兄弟",
+        "result": "齐鲁捐弃前嫌，结为兄弟之国",
+        "significance": "促成春秋早期大国关系重构，为齐桓公称霸奠基",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "宋国大水",
+      "type": "event",
+      "attributes": {
+        "time": "周庄王十三年之后",
+        "location": "宋国",
+        "participants": [
+          "鲁庄公",
+          "宋闵公"
+        ],
+        "cause": "自然灾害",
+        "process": "宋国发生严重水灾，鲁庄公遣使吊唁，宋国感德而谢，并请释南宫长万",
+        "result": "南宫长万被释归宋；三国（齐鲁宋）和好",
+        "significance": "体现诸侯间恤灾怀远的邦交伦理",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "公子目夷",
+      "type": "人物",
+      "attributes": {
+        "alias": "子鱼",
+        "gender": "男",
+        "description": "宋桓公侄，时年五岁，聪慧识断",
+        "family": "宋公室",
+        "faction": "宋国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "卫惠公",
+      "type": "人物",
+      "attributes": {
+        "alias": "卫侯",
+        "title": "卫国国君",
+        "gender": "男",
+        "faction": "卫国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "公孙耳",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "gender": "男",
+        "faction": "卫国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "陈宣公",
+      "type": "人物",
+      "attributes": {
+        "title": "陈国国君",
+        "gender": "男",
+        "faction": "陈国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "公子结",
+      "type": "人物",
+      "attributes": {
+        "title": "陈国公子",
+        "gender": "男",
+        "faction": "陈国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "宋桓公",
+      "type": "国家",
+      "attributes": {
+        "ruler": "公子御说",
+        "capital": "商丘",
+        "description": "春秋时期诸侯国，子姓，始封君微子启",
+        "status": "存续",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "汝水",
+      "type": "地点",
+      "attributes": {
+        "type": "河流/地域",
+        "location": "楚国北部",
+        "description": "古水名，今河南汝河一带",
+        "significance": "楚王安置息侯之处",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "息国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "息侯",
+        "capital": "息邑",
+        "description": "姬姓小国，位于今河南息县",
+        "status": "已灭",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "邓国",
+      "type": "国家",
+      "attributes": {
+        "description": "曼姓小国，已被楚所灭",
+        "status": "已灭",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "权国",
+      "type": "国家",
+      "attributes": {
+        "description": "子姓小国，已被楚所灭",
+        "status": "已灭",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "随国",
+      "type": "国家",
+      "attributes": {
+        "description": "姬姓小国，已服楚",
+        "status": "附庸于楚",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "郧国",
+      "type": "国家",
+      "attributes": {
+        "description": "妘姓小国，已被楚所败",
+        "status": "已败",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "绞国",
+      "type": "国家",
+      "attributes": {
+        "description": "偃姓小国，已与楚盟",
+        "status": "附庸于楚",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "息妫",
+      "type": "人物",
+      "attributes": {
+        "alias": "桃花夫人",
+        "gender": "女",
+        "description": "息侯夫人，陈国公主，绝世美貌，后被楚文王强纳为夫人",
+        "family": "陈国宗室",
+        "faction": "息国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "息侯",
+      "type": "人物",
+      "attributes": {
+        "gender": "男",
+        "description": "息国国君，因妻受辱设计引楚灭蔡，反遭楚所灭",
+        "faction": "息国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "蔡哀侯献舞",
+      "type": "人物",
+      "attributes": {
+        "alias": "献舞",
+        "title": "蔡国国君",
+        "gender": "男",
+        "description": "因戏辱息妫致息侯借楚复仇，后被俘于楚",
+        "faction": "蔡国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "楚文王熊赀",
+      "type": "人物",
+      "attributes": {
+        "alias": "楚文王",
+        "title": "楚国国君",
+        "gender": "男",
+        "description": "楚国第六任文王，称王二世，扩张汉东",
+        "faction": "楚国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "鬻拳",
+      "type": "人物",
+      "attributes": {
+        "title": "大阍（守门官）",
+        "gender": "男",
+        "description": "楚国忠直之臣，以自刖谏楚王赦蔡侯",
+        "faction": "楚国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "斗祈",
+      "type": "人物",
+      "attributes": {
+        "gender": "男",
+        "faction": "楚国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "屈重",
+      "type": "人物",
+      "attributes": {
+        "gender": "男",
+        "faction": "楚国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "斗伯比",
+      "type": "人物",
+      "attributes": {
+        "gender": "男",
+        "faction": "楚国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "薳章",
+      "type": "人物",
+      "attributes": {
+        "gender": "男",
+        "faction": "楚国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "斗廉",
+      "type": "人物",
+      "attributes": {
+        "gender": "男",
+        "faction": "楚国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "齐桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": "小白",
+        "title": "齐国国君",
+        "gender": "男",
+        "description": "春秋五霸之首，委政管仲而霸业始兴",
+        "faction": "齐国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "管仲",
+      "type": "人物",
+      "attributes": {
+        "title": "相国",
+        "gender": "男",
+        "description": "齐国贤相，辅佐齐桓公成就霸业",
+        "faction": "齐国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "竖貂",
+      "type": "人物",
+      "attributes": {
+        "title": "内侍",
+        "gender": "男",
+        "description": "齐桓公宠臣，自宫以进，与易牙共专权",
+        "faction": "齐国内廷",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "易牙",
+      "type": "人物",
+      "attributes": {
+        "alias": "雍巫",
+        "title": "庖人、近臣",
+        "gender": "男",
+        "description": "齐桓公宠臣，善烹调，杀子媚君",
+        "faction": "齐国内廷",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "卫姬",
+      "type": "人物",
+      "attributes": {
+        "gender": "女",
+        "description": "齐桓公宠妃，病愈后荐易牙",
+        "faction": "齐国内廷",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "华家",
+      "type": "人物",
+      "attributes": {
+        "title": "司马",
+        "gender": "男",
+        "description": "华督之子，承父职为宋国司马",
+        "family": "华氏",
+        "faction": "宋国",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "子游",
+      "type": "人物",
+      "attributes": {
+        "gender": "男",
+        "description": "宋国公子，曾短暂被立为君，为群公子所杀",
+        "faction": "宋国公室（篡位派）",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "五族",
+      "type": "组织",
+      "attributes": {
+        "description": "宋国显贵宗族，其贤者被选为公族大夫",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "公族大夫",
+      "type": "官职",
+      "attributes": {
+        "rank": "卿级",
+        "duties": "掌管公族事务、宗法教育",
+        "holder": [
+          "戴叔皮",
+          "五族贤者"
+        ],
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "司马",
+      "type": "官职",
+      "attributes": {
+        "rank": "卿级",
+        "duties": "掌军事、军赋",
+        "holder": [
+          "华家"
+        ],
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "大阍",
+      "type": "官职",
+      "attributes": {
+        "rank": "大夫级",
+        "duties": "掌守城门、宫门警卫",
+        "holder": [
+          "鬻拳"
+        ],
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "醢",
+      "type": "物品",
+      "attributes": {
+        "type": "肉酱",
+        "description": "将猛获、南宫长万剁为肉泥所制",
+        "owner": "宋桓公",
+        "significance": "用以警示不忠之臣",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "犀革",
+      "type": "物品",
+      "attributes": {
+        "type": "皮革制品",
+        "description": "包裹南宫长万的坚韧牛皮",
+        "owner": "陈国公子结",
+        "significance": "制服长万的关键工具",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "牛筋",
+      "type": "物品",
+      "attributes": {
+        "type": "绳索",
+        "description": "捆缚南宫长万的坚韧绳索",
+        "owner": "陈国公子结",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "name": "白玉卮",
+      "type": "物品",
+      "attributes": {
+        "type": "酒器",
+        "description": "息妫向楚王敬酒所用玉杯",
+        "owner": "息国宫室",
+        "significance": "息妫被迫示敬之物，象征屈辱",
+        "first_chapter": 17,
+        "chapter": 17
+      },
+      "chapter": 17
+    }
+  ],
+  "relations": [
+    {
+      "head": "宋国",
+      "relation": "ruler",
+      "tail": "宋闵公捷",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "齐国",
+      "relation": "ruler",
+      "tail": "齐桓公小白",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "鲁国",
+      "relation": "ruler",
+      "tail": "鲁庄公",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "周王室",
+      "relation": "ruler",
+      "tail": "周庄王",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "周王室",
+      "relation": "ruler",
+      "tail": "周僖王胡齐",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "南宫长万",
+      "relation": "father of",
+      "tail": "南宫牛",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "南宫长万",
+      "relation": "serves as",
+      "tail": "宋国大将",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋闵公捷",
+      "relation": "brother of",
+      "tail": "公子御说",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋闵公捷",
+      "relation": "cousin of",
+      "tail": "公子游",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "仇牧",
+      "relation": "advises",
+      "tail": "宋闵公捷",
+      "attributes": {
+        "time": "周庄王十五年之前",
+        "description": "谏止戏辱南宫长万",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "华督",
+      "relation": "opposes",
+      "tail": "南宫长万",
+      "attributes": {
+        "time": "周庄王十五年",
+        "description": "闻变起兵讨乱",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "南宫长万",
+      "relation": "kills",
+      "tail": "宋闵公捷",
+      "attributes": {
+        "time": "周庄王十五年",
+        "description": "于蒙泽以博局击杀",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "南宫长万",
+      "relation": "kills",
+      "tail": "仇牧",
+      "attributes": {
+        "time": "周庄王十五年",
+        "description": "于朝门以手击碎其头",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "南宫长万",
+      "relation": "kills",
+      "tail": "华督",
+      "attributes": {
+        "time": "周庄王十五年",
+        "description": "于东宫之西以戟刺杀",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "南宫长万",
+      "relation": "serves under",
+      "tail": "宋闵公捷",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "公子御说",
+      "relation": "opposed by",
+      "tail": "南宫长万",
+      "attributes": {
+        "time": "周庄王十五年冬",
+        "description": "长万遣子南宫牛围亳欲杀之",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "萧叔大心",
+      "relation": "allies with",
+      "tail": "曹国",
+      "attributes": {
+        "time": "周庄王十五年冬十月",
+        "description": "合曹师救亳",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "公子御说",
+      "relation": "supported by",
+      "tail": "萧叔大心",
+      "attributes": {
+        "time": "周庄王十五年冬十月",
+        "description": "率五族及曹师救亳",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "戴叔皮",
+      "relation": "advises",
+      "tail": "公子御说",
+      "attributes": {
+        "time": "周庄王十五年冬十月",
+        "description": "献诈降计破宋都",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "defeats",
+      "tail": "齐桓公小白",
+      "attributes": {
+        "time": "周庄王十三年春",
+        "description": "长勺之战",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "defeats",
+      "tail": "南宫长万",
+      "attributes": {
+        "time": "周庄王十三年夏六月",
+        "description": "乘邱之战擒获",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "曹刿",
+      "relation": "advises",
+      "tail": "鲁庄公",
+      "attributes": {
+        "time": "周庄王十三年春",
+        "description": "长勺之战战前及战后论战",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "公子偃",
+      "relation": "leads",
+      "tail": "鲁军突袭",
+      "attributes": {
+        "time": "周庄王十三年夏六月",
+        "description": "雩门出兵，虎皮疑兵破宋营",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "颛孙生",
+      "relation": "fights",
+      "tail": "南宫长万",
+      "attributes": {
+        "time": "周庄王十三年夏六月",
+        "description": "乘邱之战单挑，配合鲁庄公射伤长万",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "uses",
+      "tail": "金仆姑",
+      "attributes": {
+        "time": "周庄王十三年夏六月",
+        "description": "乘邱之战射中南宫长万右肩",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋闵公捷",
+      "relation": "uses",
+      "tail": "博局",
+      "attributes": {
+        "time": "周庄王十五年",
+        "description": "与南宫长万赌酒，后被长万用以击杀",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "仇牧",
+      "relation": "uses",
+      "tail": "笏",
+      "attributes": {
+        "time": "周庄王十五年",
+        "description": "朝门击南宫长万，被击碎",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "南宫长万",
+      "relation": "uses",
+      "tail": "画戟",
+      "attributes": {
+        "time": "周庄王十三年夏六月及十五年",
+        "description": "乘邱作战及弑华督",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "公子偃",
+      "relation": "uses",
+      "tail": "虎皮",
+      "attributes": {
+        "time": "周庄王十三年夏六月",
+        "description": "覆盖战马制造猛虎假象",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "南宫长万",
+      "relation": "resides in",
+      "tail": "宋国",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋闵公捷",
+      "relation": "resides in",
+      "tail": "宋国",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "resides in",
+      "tail": "鲁国",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "齐桓公小白",
+      "relation": "resides in",
+      "tail": "齐国",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "周庄王",
+      "relation": "resides in",
+      "tail": "周王室",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "长勺之战",
+      "relation": "occurs at",
+      "tail": "长勺",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "乘邱之战",
+      "relation": "occurs at",
+      "tail": "乘邱",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "南宫长万弑君",
+      "relation": "occurs at",
+      "tail": "蒙泽",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "亳之围",
+      "relation": "occurs at",
+      "tail": "亳",
+      "attributes": {
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "齐鲁和好",
+      "relation": "involves",
+      "tail": "王姬",
+      "attributes": {
+        "time": "周庄王十四年秋",
+        "description": "王姬下嫁齐桓公",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋国大水",
+      "relation": "leads to",
+      "tail": "齐鲁宋和好",
+      "attributes": {
+        "time": "周庄王十三年后",
+        "description": "鲁吊宋灾，促三国修好",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "南宫长万",
+      "relation": "exiled to",
+      "tail": "陈国",
+      "attributes": {
+        "time": "周庄王十五年",
+        "description": "弑君失败后推母辇奔陈",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "公子御说",
+      "relation": "即位为",
+      "tail": "宋桓公",
+      "attributes": {
+        "time": "子游被杀后",
+        "description": "群公子拥立御说为君",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋桓公",
+      "relation": "任命",
+      "tail": "戴叔皮",
+      "attributes": {
+        "time": "即位初",
+        "description": "拜为大夫",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋桓公",
+      "relation": "任命",
+      "tail": "五族贤者",
+      "attributes": {
+        "time": "即位初",
+        "description": "选为公族大夫",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋桓公",
+      "relation": "命使",
+      "tail": "卫国",
+      "attributes": {
+        "time": "即位初",
+        "description": "请执猛获",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋桓公",
+      "relation": "命使",
+      "tail": "陈国",
+      "attributes": {
+        "time": "即位初",
+        "description": "请执南宫长万",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "公子目夷",
+      "relation": "侍于",
+      "tail": "宋桓公",
+      "attributes": {
+        "time": "即位初",
+        "description": "年五岁，侍侧献策",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "卫惠公",
+      "relation": "采纳",
+      "tail": "公孙耳谏言",
+      "attributes": {
+        "time": "宋使至卫时",
+        "description": "听从劝谏缚猛获予宋",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "卫国",
+      "relation": "交付",
+      "tail": "猛获",
+      "attributes": {
+        "time": "宋使至卫后",
+        "description": "缚送至宋",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "陈宣公",
+      "relation": "接受",
+      "tail": "宋国重宝",
+      "attributes": {
+        "time": "宋使至陈时",
+        "description": "贪赂许送长万",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "公子结",
+      "relation": "设计擒获",
+      "tail": "南宫长万",
+      "attributes": {
+        "time": "宋使至陈后",
+        "description": "以酒宴诱醉，裹犀革牛筋缚之",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "南宫长万",
+      "relation": "被囚",
+      "tail": "老母",
+      "attributes": {
+        "time": "被缚时",
+        "description": "一同囚禁并押送",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋桓公",
+      "relation": "下令处决",
+      "tail": "猛获",
+      "attributes": {
+        "time": "押至宋后",
+        "description": "剁为肉泥制醢",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋桓公",
+      "relation": "下令处决",
+      "tail": "南宫长万",
+      "attributes": {
+        "time": "押至宋后",
+        "description": "剁为肉泥制醢",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋桓公",
+      "relation": "诛杀",
+      "tail": "南宫长万老母",
+      "attributes": {
+        "time": "押至宋后",
+        "description": "八十岁老母亦并诛",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋桓公",
+      "relation": "升爵",
+      "tail": "萧叔大心",
+      "attributes": {
+        "time": "平乱后",
+        "description": "因救亳功升萧为附庸，称萧君",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "宋桓公",
+      "relation": "任用",
+      "tail": "华家",
+      "attributes": {
+        "time": "平乱后",
+        "description": "念华督死难，用其子为司马",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "华家",
+      "relation": "继承",
+      "tail": "华督",
+      "attributes": {
+        "description": "子承父职",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "齐桓公",
+      "relation": "委政于",
+      "tail": "管仲",
+      "attributes": {
+        "time": "长勺战败后",
+        "description": "委国以治，三年大治",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "齐桓公",
+      "relation": "宠信",
+      "tail": "竖貂",
+      "attributes": {
+        "time": "早期",
+        "description": "幸童，自宫以进，宠信不离左右",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "齐桓公",
+      "relation": "宠信",
+      "tail": "易牙",
+      "attributes": {
+        "time": "卫姬荐后",
+        "description": "以杀子媚君得宠",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "竖貂",
+      "relation": "推荐",
+      "tail": "易牙",
+      "attributes": {
+        "description": "以滋味媚之，遂荐于桓公",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "卫姬",
+      "relation": "推荐",
+      "tail": "易牙",
+      "attributes": {
+        "description": "病愈后爱近之，复从中称誉",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "竖貂",
+      "relation": "合谋进谗",
+      "tail": "易牙",
+      "attributes": {
+        "time": "管仲秉政时",
+        "description": "内外用事，共谮管仲",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "楚文王熊赀",
+      "relation": "灭",
+      "tail": "邓国",
+      "attributes": {
+        "description": "楚方强盛时所灭",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "楚文王熊赀",
+      "relation": "克",
+      "tail": "权国",
+      "attributes": {
+        "description": "楚方强盛时所克",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "楚文王熊赀",
+      "relation": "服",
+      "tail": "随国",
+      "attributes": {
+        "description": "楚方强盛时所服",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "楚文王熊赀",
+      "relation": "败",
+      "tail": "郧国",
+      "attributes": {
+        "description": "楚方强盛时所败",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "楚文王熊赀",
+      "relation": "盟",
+      "tail": "绞国",
+      "attributes": {
+        "description": "楚方强盛时所盟",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "楚文王熊赀",
+      "relation": "役",
+      "tail": "息国",
+      "attributes": {
+        "description": "假巡方之名灭息，掳息妫",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "息侯",
+      "relation": "遣使密告",
+      "tail": "楚文王熊赀",
+      "attributes": {
+        "time": "息妫归宁返息后",
+        "description": "献计借楚伐蔡",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "息侯",
+      "relation": "求救于",
+      "tail": "蔡哀侯献舞",
+      "attributes": {
+        "time": "楚伐息时",
+        "description": "依计求援",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "蔡哀侯献舞",
+      "relation": "救援",
+      "tail": "息国",
+      "attributes": {
+        "time": "息侯求救时",
+        "description": "起兵亲救，败于莘野",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "楚文王熊赀",
+      "relation": "俘虏",
+      "tail": "蔡哀侯献舞",
+      "attributes": {
+        "time": "莘野之战后",
+        "description": "活虏归国",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "鬻拳",
+      "relation": "谏阻",
+      "tail": "楚文王熊赀",
+      "attributes": {
+        "time": "楚王欲杀蔡侯时",
+        "description": "苦谏不从，乃劫君自刖",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "鬻拳",
+      "relation": "自刖",
+      "tail": "左足",
+      "attributes": {
+        "time": "谏阻后",
+        "description": "断足明志，楚王尊为大阍",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "楚文王熊赀",
+      "relation": "赦免",
+      "tail": "蔡哀侯献舞",
+      "attributes": {
+        "time": "鬻拳自刖后",
+        "description": "听谏释之",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "蔡哀侯献舞",
+      "relation": "诋毁",
+      "tail": "息妫",
+      "attributes": {
+        "time": "楚王设宴饯行时",
+        "description": "称其绝世美色以激楚王贪欲",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "楚文王熊赀",
+      "relation": "诱捕",
+      "tail": "息侯",
+      "attributes": {
+        "time": "赴馆舍答礼时",
+        "description": "伏甲擒之，絷于席间",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "楚文王熊赀",
+      "relation": "强纳",
+      "tail": "息妫",
+      "attributes": {
+        "time": "息国破后",
+        "description": "入息宫掳之，立为夫人",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "息妫",
+      "relation": "出生于",
+      "tail": "陈国",
+      "attributes": {
+        "description": "陈女，妫氏",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "息妫",
+      "relation": "嫁于",
+      "tail": "息侯",
+      "attributes": {
+        "description": "息侯夫人",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "息侯",
+      "relation": "夫妻",
+      "tail": "息妫",
+      "attributes": {
+        "description": "夫妇关系",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "蔡哀侯献舞",
+      "relation": "娶于",
+      "tail": "陈国",
+      "attributes": {
+        "description": "与息侯同娶陈女，蔡先娶",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "息侯",
+      "relation": "娶于",
+      "tail": "陈国",
+      "attributes": {
+        "description": "后娶陈女，即息妫",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "息侯",
+      "relation": "流放于",
+      "tail": "汝水",
+      "attributes": {
+        "time": "息国灭亡后",
+        "description": "楚王封十家之邑，使守息祀",
+        "chapter": 17
+      },
+      "chapter": 17
+    },
+    {
+      "head": "息侯",
+      "relation": "冤杀",
+      "tail": "楚文王熊赀",
+      "attributes": {
+        "description": "虽未明言杀害，但‘忿郁而死’系楚无道所致",
+        "chapter": 17
+      },
+      "chapter": 17
+    }
+  ]
+}

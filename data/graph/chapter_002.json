@@ -1,0 +1,1230 @@
+{
+  "chapter": 2,
+  "chapter_name": "第二回",
+  "entities": [
+    {
+      "name": "褒姒",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "褒妃",
+          "妖婢",
+          "贱妾"
+        ],
+        "title": "王后（后立）",
+        "gender": "女",
+        "description": "周幽王宠妃，生伯服，擅权谋，性冷峻，从未开颜一笑，喜闻裂缯之声。",
+        "family": {
+          "mother": "未知",
+          "son": "伯服"
+        },
+        "faction": "虢石父-尹球佞臣集团",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "周幽王",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "幽主",
+          "吾王",
+          "朕"
+        ],
+        "title": "周天子",
+        "gender": "男",
+        "description": "西周第十二任君主，昏聩荒淫，宠信褒姒，废嫡立庶，烽火戏诸侯，致失信于诸侯，加速西周灭亡。",
+        "family": {
+          "wife": [
+            "申后",
+            "褒姒"
+          ],
+          "son": [
+            "宜臼",
+            "伯服"
+          ]
+        },
+        "faction": "褒姒-虢石父-尹球集团",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "宜臼",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "太子宜臼",
+          "殿下"
+        ],
+        "title": "太子（初）→ 庶人（后废）",
+        "gender": "男",
+        "description": "申后之子，原太子，因母被谗遭贬申国，后继位为周平王，开启东周。",
+        "family": {
+          "mother": "申后",
+          "father": "周幽王",
+          "half_brother": "伯服"
+        },
+        "faction": "申国-正统宗法派",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "申后",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "正宫",
+          "王后（初）"
+        ],
+        "title": "王后（初）→ 冷宫废后",
+        "gender": "女",
+        "description": "申侯之女，周幽王元配，贤德遭忌，被诬‘怨望咒诅’，废入冷宫。",
+        "family": {
+          "father": "申侯",
+          "son": "宜臼",
+          "husband": "周幽王"
+        },
+        "faction": "申国-宗法正统派",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "伯服",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "王子伯服"
+        ],
+        "title": "太子（后立）",
+        "gender": "男",
+        "description": "褒姒所生之子，幽王废宜臼后立为太子，西周灭亡时与幽王同死于骊山。",
+        "family": {
+          "mother": "褒姒",
+          "father": "周幽王",
+          "half_brother": "宜臼"
+        },
+        "faction": "褒姒-虢石父集团",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "虢石父",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "虢公"
+        ],
+        "title": "卿士（执政大臣）",
+        "gender": "男",
+        "description": "周幽王佞臣，揣摩上意，首倡废后立庶，献‘烽火戏诸侯’之计，致诸侯失信。",
+        "family": {},
+        "faction": "虢石父-尹球佞臣集团",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "尹球",
+      "type": "人物",
+      "attributes": {
+        "title": "卿士（执政大臣）",
+        "gender": "男",
+        "description": "周幽王佞臣，与虢石父共谋废立，赞褒姒‘德性贞静’，力推伯服为太子。",
+        "family": {},
+        "faction": "虢石父-尹球佞臣集团",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "申侯",
+      "type": "人物",
+      "attributes": {
+        "title": "申国国君（初为侯，后被削爵）",
+        "gender": "男",
+        "description": "姜姓诸侯，申后之父，宜臼之外祖父，上疏直谏幽王被斥为‘谋叛’，遭削爵讨伐。",
+        "family": {
+          "daughter": "申后",
+          "grandson": "宜臼"
+        },
+        "faction": "申国-宗法正统派",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "郑伯友",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "郑桓公"
+        ],
+        "title": "司徒（三公之一）",
+        "gender": "男",
+        "description": "周幽王司徒，忠直敢谏，预见到烽火戏诸侯将导致‘诸侯不信’，力阻未果，后死于犬戎之难。",
+        "family": {},
+        "faction": "周室正直卿士",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "太史伯阳父",
+      "type": "人物",
+      "attributes": {
+        "title": "太史",
+        "gender": "男",
+        "description": "周室史官，洞悉礼制纲常，见‘三纲已绝’而叹‘周亡可立而待’，告老归隐。",
+        "family": {},
+        "faction": "周室正直卿士",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "温媪",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "媪"
+        ],
+        "title": "医者（宫中侍医）",
+        "gender": "女",
+        "description": "申后宫人之母，通医术，受托携密信出宫，被搜出书信，遭幽王斩杀。",
+        "family": {
+          "daughter": "年长宫人"
+        },
+        "faction": "申后阵营",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "年长宫人",
+      "type": "人物",
+      "attributes": {
+        "title": "宫人",
+        "gender": "女",
+        "description": "申后身边年长侍女，献计‘诈病召温媪传书’，策划密信传递。",
+        "family": {
+          "mother": "温媪"
+        },
+        "faction": "申后阵营",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "宫监",
+      "type": "人物",
+      "attributes": {
+        "title": "宫门守卫监官",
+        "gender": "男",
+        "description": "奉褒姒命盘查温媪，搜出密信，押送琼台。",
+        "family": {},
+        "faction": "褒姒阵营",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "周",
+      "type": "国家",
+      "attributes": {
+        "name": "周",
+        "ruler": "周幽王",
+        "capital": "镐京",
+        "description": "西周王朝，以宗法分封制立国，此时纲纪崩坏，王权衰微。",
+        "status": "衰微将亡",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "申国",
+      "type": "国家",
+      "attributes": {
+        "name": "申国",
+        "ruler": "申侯",
+        "capital": "申（今河南南阳一带）",
+        "description": "姜姓诸侯国，申后母国，宜臼流放地，后成为平王东迁重要支持者。",
+        "status": "强盛诸侯国",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "镐京",
+      "type": "地点",
+      "attributes": {
+        "name": "镐京",
+        "type": "都城",
+        "location": "关中平原，今陕西西安西南",
+        "description": "西周国都，政治中心，幽王朝政令发布地。",
+        "significance": "西周王权象征，烽火信号接收中枢",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "骊山",
+      "type": "地点",
+      "attributes": {
+        "name": "骊山",
+        "type": "山岳",
+        "location": "镐京东南，今陕西临潼",
+        "description": "周王室离宫所在地，设烽燧二十所、大鼓数十架，为军事预警系统。",
+        "significance": "烽火戏诸侯发生地，西周灭亡标志性战场（后犬戎破此杀幽王）",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "琼台",
+      "type": "地点",
+      "attributes": {
+        "name": "琼台",
+        "type": "宫苑建筑",
+        "location": "镐京王宫内",
+        "description": "褒姒居所，密信被押送至此审阅。",
+        "significance": "褒姒专权决策中心",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "冷宫",
+      "type": "地点",
+      "attributes": {
+        "name": "冷宫",
+        "type": "宫室",
+        "location": "镐京王宫内",
+        "description": "废弃后妃居所，申后被废后囚禁之地。",
+        "significance": "王权背弃宗法的物理象征",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "申侯封地",
+      "type": "地点",
+      "attributes": {
+        "name": "申侯封地",
+        "type": "诸侯国疆域",
+        "location": "南阳盆地",
+        "description": "申国实际统治区域，宜臼流放及活动范围。",
+        "significance": "太子政治避难所与反幽王力量策源地",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "废嫡立庶事件",
+      "type": "事件",
+      "attributes": {
+        "name": "废嫡立庶事件",
+        "time": "幽王九年",
+        "location": "镐京王宫",
+        "participants": [
+          "周幽王",
+          "褒姒",
+          "虢石父",
+          "尹球",
+          "申后",
+          "宜臼",
+          "伯服"
+        ],
+        "cause": "褒姒得宠生子，欲固宠专权；虢石父等佞臣揣意逢迎。",
+        "process": "褒姒密遣耳目构陷申后→申后修书密寄宜臼→温媪携信被搜→幽王见信震怒→朝议废立→申后入冷宫、宜臼为庶人、褒姒立后、伯服立太子。",
+        "result": "宗法制度崩溃，三纲绝，群臣弃职，西周统治合法性瓦解。",
+        "significance": "西周灭亡的直接政治导火索，标志礼乐征伐自天子出转向自诸侯出",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "烽火戏诸侯事件",
+      "type": "event",
+      "attributes": {
+        "name": "烽火戏诸侯事件",
+        "time": "幽王九年（废嫡立庶后不久）",
+        "location": "骊山",
+        "participants": [
+          "周幽王",
+          "褒姒",
+          "虢石父",
+          "郑伯友",
+          "畿内诸侯"
+        ],
+        "cause": "褒姒从未笑，幽王悬赏千金求一笑；虢石父献计以烽火为戏。",
+        "process": "幽王携褒姒游骊山→夜举烽火擂鼓→诸侯疑镐京有变，急赴骊山→至则闻管弦声，方知被戏→褒姒抚掌大笑→幽王赏虢石父千金。",
+        "result": "诸侯失信于王室，‘他日有事，即使举烽，诸侯必不信矣’。",
+        "significance": "王室军事信用彻底破产，为犬戎入侵时无人勤王埋下祸根，成语‘千金买笑’出处",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "申后密信事件",
+      "type": "event",
+      "attributes": {
+        "name": "申后密信事件",
+        "time": "幽王九年（废立前）",
+        "location": [
+          "正宫",
+          "琼台"
+        ],
+        "participants": [
+          "申后",
+          "年长宫人",
+          "温媪",
+          "宫监",
+          "褒姒",
+          "周幽王"
+        ],
+        "cause": "申后思念宜臼，欲借密信促其谢罪返朝。",
+        "process": "宫人献计→申后诈病召温媪→枕边授书→温媪怀信出宫→宫监盘查搜身→书角外露→押至琼台→褒姒阅信构陷。",
+        "result": "温媪被杀；幽王决意废后；密信内容‘别作计较’成构陷关键证据。",
+        "significance": "褒姒集团系统性监控宫廷的实证，废立事件的关键转折点",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "温媪被杀事件",
+      "type": "event",
+      "attributes": {
+        "name": "温媪被杀事件",
+        "time": "幽王九年（密信事发当日）",
+        "location": "镐京王宫",
+        "participants": [
+          "周幽王",
+          "褒姒",
+          "温媪"
+        ],
+        "cause": "携带申后密信被查获。",
+        "process": "宫监押温媪至琼台→褒姒呈信于幽王→幽王认笔迹→问通书人→褒姒指认→幽王拔剑斩之。",
+        "result": "温媪身死；幽王暴虐失仁形象固化；‘冤血溅霜锋’。",
+        "significance": "王权滥用司法的典型案例，加速士大夫离心",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "司徒",
+      "type": "官职",
+      "attributes": {
+        "name": "司徒",
+        "rank": "三公（最高品级）",
+        "duties": "掌管土地、户籍、教化、赋税，辅佐天子治民。",
+        "holder": "郑伯友",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "卿士",
+      "type": "官职",
+      "attributes": {
+        "name": "卿士",
+        "rank": "执政大臣（位在三公下，百官之上）",
+        "duties": "总领朝政，参决军国大事，辅佐天子。",
+        "holder": [
+          "虢石父",
+          "尹球"
+        ],
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "东宫太傅",
+      "type": "官职",
+      "attributes": {
+        "name": "东宫太傅",
+        "rank": "太子师保（正一品）",
+        "duties": "教导、辅佐太子，匡正言行，监护东宫。",
+        "holder": "未知（被削职）",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "东宫少傅",
+      "type": "官职",
+      "attributes": {
+        "name": "东宫少傅",
+        "rank": "太子师保（从一品）",
+        "duties": "协助太傅教导太子，分管具体事务。",
+        "holder": "未知（被削职）",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "彩缯",
+      "type": "物品",
+      "attributes": {
+        "name": "彩缯",
+        "type": "丝织品（高级锦缎）",
+        "description": "申后赐予温媪的谢礼，后被褒姒剪裂以泄愤；幽王又命日进百匹供褒姒裂帛取乐。",
+        "owner": [
+          "申后",
+          "褒姒"
+        ],
+        "significance": "权力斗争的物化符号：申后用以酬恩，褒姒用以示威，幽王用以取悦，最终成为‘千金买笑’的媒介",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "烽火",
+      "type": "物品",
+      "attributes": {
+        "name": "烽火",
+        "type": "军事警报装置",
+        "description": "骊山烟墩所燃狼烟，直冲霄汉，为诸侯勤王信号；本为‘取信于诸侯’之重器。",
+        "owner": "周王室",
+        "significance": "王权信用的物理载体，被滥用后沦为儿戏，标志宗法秩序终结",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "千金",
+      "type": "物品",
+      "attributes": {
+        "name": "千金",
+        "type": "货币/赏赐",
+        "description": "幽王悬赏‘致褒后一笑者’之酬金，后赐虢石父。",
+        "owner": "周幽王",
+        "significance": "王权异化的象征——以国家财富购买个人欢愉，背离‘敬天法祖’根本",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "name": "狼烟",
+      "type": "物品",
+      "attributes": {
+        "name": "狼烟",
+        "type": "烽火信号",
+        "description": "燃烧狼粪产生的浓烟，升空极高，远距离可视，为周代标准警讯。",
+        "owner": "周王室",
+        "significance": "古代中国最早的国家级应急通信系统核心组件",
+        "first_chapter": 2,
+        "chapter": 2
+      },
+      "chapter": 2
+    }
+  ],
+  "relations": [
+    {
+      "head": "褒姒",
+      "relation": "夫妻",
+      "tail": "周幽王",
+      "attributes": {
+        "time": "幽王中期",
+        "description": "幽王宠幸褒姒，废申后立其为后",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申后",
+      "relation": "夫妻",
+      "tail": "周幽王",
+      "attributes": {
+        "time": "幽王早期",
+        "description": "元配王后，后被废",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "宜臼",
+      "relation": "父子",
+      "tail": "周幽王",
+      "attributes": {
+        "time": "出生起",
+        "description": "幽王长子，原太子",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "伯服",
+      "relation": "父子",
+      "tail": "周幽王",
+      "attributes": {
+        "time": "出生起",
+        "description": "幽王次子，褒姒所生",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "宜臼",
+      "relation": "母子",
+      "tail": "申后",
+      "attributes": {
+        "time": "出生起",
+        "description": "申后所生嫡子",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "伯服",
+      "relation": "母子",
+      "tail": "褒姒",
+      "attributes": {
+        "time": "出生起",
+        "description": "褒姒所生庶子",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申后",
+      "relation": "女儿",
+      "tail": "申侯",
+      "attributes": {
+        "time": "申后出嫁前",
+        "description": "申侯之女",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "宜臼",
+      "relation": "外孙",
+      "tail": "申侯",
+      "attributes": {
+        "time": "出生起",
+        "description": "申侯外孙",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "周幽王",
+      "relation": "君臣",
+      "tail": "虢石父",
+      "attributes": {
+        "time": "幽王朝",
+        "description": "虢石父为卿士，幽王倚为心腹",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "周幽王",
+      "relation": "君臣",
+      "tail": "尹球",
+      "attributes": {
+        "time": "幽王朝",
+        "description": "尹球为卿士，与虢石父共掌朝政",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "周幽王",
+      "relation": "君臣",
+      "tail": "郑伯友",
+      "attributes": {
+        "time": "幽王朝",
+        "description": "郑伯友为司徒，忠直进谏",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "周幽王",
+      "relation": "君臣",
+      "tail": "太史伯阳父",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "伯阳父为太史，谏而不听后告老",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申后",
+      "relation": "任职于",
+      "tail": "周",
+      "attributes": {
+        "time": "幽王早期",
+        "description": "任王后，六宫之主",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "褒姒",
+      "relation": "任职于",
+      "tail": "周",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "立为王后",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "宜臼",
+      "relation": "任职于",
+      "tail": "周",
+      "attributes": {
+        "time": "幽王早期",
+        "description": "立为太子",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "伯服",
+      "relation": "任职于",
+      "tail": "周",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "立为太子",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "虢石父",
+      "relation": "辅佐",
+      "tail": "周幽王",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "献废立、烽火之计，主导朝政",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "尹球",
+      "relation": "辅佐",
+      "tail": "周幽王",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "附和虢石父，力推褒姒伯服",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "郑伯友",
+      "relation": "辅佐",
+      "tail": "周幽王",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "以司徒身份力谏烽火不可戏",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "褒姒",
+      "relation": "冤杀",
+      "tail": "温媪",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "构陷密信案，致温媪被幽王斩杀",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "周幽王",
+      "relation": "冤杀",
+      "tail": "温媪",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "不审而斩，为褒姒泄愤",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "虢石父",
+      "relation": "朋友",
+      "tail": "尹球",
+      "attributes": {
+        "time": "幽王朝",
+        "description": "共为佞臣，协力扶伯服",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "褒姒",
+      "relation": "敌对",
+      "tail": "申后",
+      "attributes": {
+        "time": "幽王中期起",
+        "description": "争宠夺嫡，构陷申后怨望",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "褒姒",
+      "relation": "敌对",
+      "tail": "宜臼",
+      "attributes": {
+        "time": "幽王中期起",
+        "description": "视宜臼为性命威胁，屡进谗言",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申侯",
+      "relation": "敌对",
+      "tail": "虢石父",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "虢石父诬申侯‘久怀怨望’‘意在谋叛’",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申后",
+      "relation": "朋友",
+      "tail": "年长宫人",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "宫人献计传信，忠心辅佐",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申后",
+      "relation": "朋友",
+      "tail": "温媪",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "托付密信，信任其母女",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "褒姒",
+      "relation": "同盟",
+      "tail": "虢石父",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "密遣心腹联络，共谋废立",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "褒姒",
+      "relation": "同盟",
+      "tail": "尹球",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "暗通消息，协力相扶",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "宜臼",
+      "relation": "流放",
+      "tail": "申国",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "被发往申国‘听申侯教训’",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申后",
+      "relation": "流放",
+      "tail": "冷宫",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "被退入冷宫囚禁",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "褒姒",
+      "relation": "出生于",
+      "tail": "褒国",
+      "attributes": {
+        "time": "幼年",
+        "description": "褒姒为褒国女子，因国献于幽王",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申后",
+      "relation": "出生于",
+      "tail": "申国",
+      "attributes": {
+        "time": "幼年",
+        "description": "申侯之女，生于申国",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "周幽王",
+      "relation": "居住于",
+      "tail": "镐京",
+      "attributes": {
+        "time": "在位期间",
+        "description": "西周都城",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "褒姒",
+      "relation": "居住于",
+      "tail": "琼台",
+      "attributes": {
+        "time": "得宠后",
+        "description": "其居所，决策密谋之地",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申后",
+      "relation": "居住于",
+      "tail": "正宫",
+      "attributes": {
+        "time": "为后期间",
+        "description": "王后正殿",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "废嫡立庶事件",
+      "relation": "发生于",
+      "tail": "镐京",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "朝堂决议，宫中执行",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "烽火戏诸侯事件",
+      "relation": "发生于",
+      "tail": "骊山",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "骊山离宫设宴举烽",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申后密信事件",
+      "relation": "发生于",
+      "tail": "正宫",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "正宫诊脉授书",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申后密信事件",
+      "relation": "发生于",
+      "tail": "琼台",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "押送审阅之地",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "温媪被杀事件",
+      "relation": "发生于",
+      "tail": "镐京王宫",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "宫中当庭斩杀",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "骊山",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "time": "西周时期",
+        "description": "京畿要地，王室直辖",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "镐京",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "time": "西周时期",
+        "description": "国都",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申国",
+      "relation": "属于",
+      "tail": "周",
+      "attributes": {
+        "time": "西周时期",
+        "description": "分封诸侯国，藩屏王室",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "褒姒",
+      "relation": "参与",
+      "tail": "废嫡立庶事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "主谋构陷，推动废立",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "周幽王",
+      "relation": "参与",
+      "tail": "废嫡立庶事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "下旨执行",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "虢石父",
+      "relation": "参与",
+      "tail": "废嫡立庶事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "首倡并朝议推动",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "尹球",
+      "relation": "参与",
+      "tail": "废嫡立庶事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "附议并荐褒姒",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申后",
+      "relation": "参与",
+      "tail": "申后密信事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "主谋修书",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "年长宫人",
+      "relation": "参与",
+      "tail": "申后密信事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "献计策划",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "温媪",
+      "relation": "参与",
+      "tail": "申后密信事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "执行携信",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "褒姒",
+      "relation": "参与",
+      "tail": "申后密信事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "组织搜查，呈信构陷",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "周幽王",
+      "relation": "参与",
+      "tail": "烽火戏诸侯事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "决策并主持",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "褒姒",
+      "relation": "参与",
+      "tail": "烽火戏诸侯事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "同行观笑，为事件目的",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "虢石父",
+      "relation": "参与",
+      "tail": "烽火戏诸侯事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "献计者",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "郑伯友",
+      "relation": "参与",
+      "tail": "烽火戏诸侯事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "力谏未果",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "畿内诸侯",
+      "relation": "参与",
+      "tail": "烽火戏诸侯事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "应烽而至，受戏弄",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "废嫡立庶事件",
+      "relation": "导致",
+      "tail": "周室衰微",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "三纲绝，群臣弃职",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "烽火戏诸侯事件",
+      "relation": "导致",
+      "tail": "诸侯失信",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "‘他日有事，诸侯必不信矣’",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "烽火戏诸侯事件",
+      "relation": "引发",
+      "tail": "犬戎之难",
+      "attributes": {
+        "time": "数年后",
+        "description": "诸侯不救，犬戎遂破镐京杀幽王",
+        "chapter": 2
+      },
+      "chapter": 2
+    },
+    {
+      "head": "申后密信事件",
+      "relation": "引发",
+      "tail": "废嫡立庶事件",
+      "attributes": {
+        "time": "幽王九年",
+        "description": "成为废后直接导火索",
+        "chapter": 2
+      },
+      "chapter": 2
+    }
+  ]
+}

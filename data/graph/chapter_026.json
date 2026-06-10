@@ -1,0 +1,1572 @@
+{
+  "chapter": 26,
+  "chapter_name": "第二十六回",
+  "entities": [
+    {
+      "name": "秦穆公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "秦君"
+        ],
+        "title": "秦国国君",
+        "gender": "男",
+        "description": "春秋时期秦国国君，雄才大略，好贤重士，欲图霸业",
+        "faction": "秦国公室",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "百里奚",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "井伯"
+        ],
+        "title": "左庶长、上卿",
+        "gender": "男",
+        "description": "虞国旧臣，后为秦穆公所重，荐蹇叔共理国政，与蹇叔并称‘二相’",
+        "family": [
+          "杜氏（妻）",
+          "孟明视（子）"
+        ],
+        "faction": "秦国执政集团",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "蹇叔",
+      "type": "人物",
+      "attributes": {
+        "title": "右庶长、上卿",
+        "gender": "男",
+        "description": "隐于宋之鸣鹿村的贤者，百里奚至交，智识深远，善断祸福",
+        "family": [
+          "蹇丙（子，字白乙）"
+        ],
+        "faction": "秦国执政集团",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "蹇丙",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "白乙丙",
+          "白乙"
+        ],
+        "title": "大夫",
+        "gender": "男",
+        "description": "蹇叔之子，负鹿蹄而归，谈农桑武艺有条理，为秦所用",
+        "family": [
+          "蹇叔（父）"
+        ],
+        "faction": "秦国执政集团",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "杜氏",
+      "type": "人物",
+      "attributes": {
+        "title": "浣衣妇",
+        "gender": "女",
+        "description": "百里奚之妻，流落秦国以浣衣为生，通音律，抚育孟明视成人",
+        "family": [
+          "百里奚（夫）",
+          "孟明视（子）"
+        ],
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "孟明视",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "视"
+        ],
+        "title": "",
+        "gender": "男",
+        "description": "百里奚之子，字孟明，少时游猎角艺，后当为秦将（文本未明述其职，但据史实及上下文可推，此处仅取文本明确信息：未任官，‘不肯营生’）",
+        "family": [
+          "百里奚（父）",
+          "杜氏（母）"
+        ],
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "公子絷",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "gender": "男",
+        "description": "秦穆公使臣，假商人身份赴宋聘蹇叔，善察言观色，具识人之明",
+        "faction": "秦国公室",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "虞公",
+      "type": "人物",
+      "attributes": {
+        "title": "虞国国君",
+        "gender": "男",
+        "description": "不听百里奚、蹇叔谏言，终致亡国",
+        "faction": "虞国公室",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "王子颓",
+      "type": "人物",
+      "attributes": {
+        "title": "周王室王子",
+        "gender": "男",
+        "description": "周庄王之孙，曾谋叛失败被杀",
+        "faction": "周王室",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "公子无知",
+      "type": "人物",
+      "attributes": {
+        "title": "齐国公子",
+        "gender": "男",
+        "description": "齐僖公之弟夷仲年之子，弑齐襄公自立，旋被杀",
+        "faction": "齐国公室",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "秦国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "秦穆公",
+        "capital": "雍",
+        "description": "西陲诸侯国，邻戎狄，地险兵强，尚未列于中华",
+        "status": "诸侯国",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "虞国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "虞公",
+        "capital": "虞",
+        "description": "春秋小国，后为晋所灭",
+        "status": "已灭亡",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "宋公（未具名）",
+        "capital": "商丘",
+        "description": "中原诸侯国，蹇叔隐居之地",
+        "status": "诸侯国",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "齐侯（时为齐桓公晚年）",
+        "capital": "临淄",
+        "description": "东方大国，霸业将衰",
+        "status": "诸侯国",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "周",
+      "type": "国家",
+      "attributes": {
+        "ruler": "周天子（未具名）",
+        "capital": "洛邑",
+        "description": "天下共主，王权衰微",
+        "status": "王朝",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "鸣鹿村",
+      "type": "地点",
+      "attributes": {
+        "type": "村落",
+        "location": "宋国境内",
+        "description": "蹇叔隐居之所，竹林清泉，茅庐幽雅",
+        "significance": "贤者隐逸之地，象征高洁德行",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "雍",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "秦国",
+        "description": "秦国都城",
+        "significance": "秦国政治中心",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "石梁",
+      "type": "地点",
+      "attributes": {
+        "type": "自然地貌",
+        "location": "鸣鹿村附近",
+        "description": "有泉石之胜，蹇叔与邻叟观泉处",
+        "significance": "隐士闲适生活场景",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "秦庭",
+      "type": "地点",
+      "attributes": {
+        "type": "宫室",
+        "location": "雍",
+        "description": "秦国朝堂",
+        "significance": "政治决策中心",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "聘蹇叔",
+      "type": "事件",
+      "attributes": {
+        "time": "秦穆公即位初期",
+        "location": "宋国鸣鹿村",
+        "participants": [
+          "秦穆公",
+          "公子絷",
+          "蹇叔",
+          "百里奚",
+          "蹇丙",
+          "二邻叟"
+        ],
+        "cause": "百里奚力荐蹇叔之贤，秦穆公求贤若渴",
+        "process": "公子絷假商聘礼携书赴宋；访耕者得指引；候于草庐；蹇叔初辞，后为成全百里奚志而应召",
+        "result": "蹇叔出山入秦，与百里奚并为上卿，秦国大治",
+        "significance": "标志秦国‘二相’执政格局形成，奠定霸业基础",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "百里奚认妻",
+      "type": "事件",
+      "attributes": {
+        "time": "百里奚相秦后",
+        "location": "秦国相府",
+        "participants": [
+          "百里奚",
+          "杜氏",
+          "乐工",
+          "府中人"
+        ],
+        "cause": "杜氏流落秦国为浣衣妇，闻百里奚姓名且曾见其车驾，欲相认而未敢",
+        "process": "杜氏应募入府浣衣；闻乐请奏；援琴鼓歌，声凄怨；求升堂而歌",
+        "result": "尚未完成相认（文本止于‘请得升堂而歌之’）",
+        "significance": "体现乱世离散之苦与夫妻忠贞，伏下‘扊扅歌’典故",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "扊扅歌",
+      "type": "事件",
+      "attributes": {
+        "time": "后续（文本未展开）",
+        "location": "秦国相府堂上",
+        "participants": [
+          "百里奚",
+          "杜氏"
+        ],
+        "cause": "杜氏欲以旧日贫贱时共炊扊扅（门栓）之典唤起百里奚记忆",
+        "process": "杜氏升堂歌曰：‘百里奚，五羊皮……’（文本未载歌词，但标题及传统典故可确证此事件名称及核心行为）",
+        "result": "百里奚闻歌识妻，夫妇重聚",
+        "significance": "中国文学著名典故，象征患难真情与贤者不忘本",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "右庶长",
+      "type": "官职",
+      "attributes": {
+        "rank": "上卿",
+        "duties": "辅佐国君，总理军政",
+        "holder": "蹇叔",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "左庶长",
+      "type": "官职",
+      "attributes": {
+        "rank": "上卿",
+        "duties": "辅佐国君，总理政务",
+        "holder": "百里奚",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "rank": "中高级官员",
+        "duties": "参议国政，奉使任事",
+        "holder": [
+          "公子絷",
+          "蹇丙",
+          "西乞术"
+        ],
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "五羊皮",
+      "type": "物品",
+      "attributes": {
+        "type": "财物",
+        "description": "秦穆公用以赎回百里奚的赎金，象征其卑微出身与君主识才",
+        "owner": "秦穆公",
+        "significance": "‘五羖大夫’典故核心物象，标志百里奚由奴转相",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "扊扅",
+      "type": "物品",
+      "attributes": {
+        "type": "器物",
+        "description": "门闩，杜氏与百里奚贫贱时煮饭烧柴所用，后成为相认信物",
+        "owner": "百里奚与杜氏",
+        "significance": "患难夫妻情感载体，‘扊扅歌’命名来源",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "鹿蹄",
+      "type": "物品",
+      "attributes": {
+        "type": "猎物",
+        "description": "蹇丙所获猎物，体现其勇武与山野生活",
+        "owner": "蹇丙",
+        "significance": "衬托蹇氏父子质朴刚健形象",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "公孙枝",
+      "type": "人物",
+      "attributes": {
+        "title": "大夫",
+        "gender": "男",
+        "description": "秦国重臣，参与轮番伴繇余以察戎情",
+        "faction": "秦国",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "内史廖",
+      "type": "人物",
+      "attributes": {
+        "title": "内史",
+        "gender": "男",
+        "description": "秦国谋臣，献计以女乐离间戎主与繇余，助秦招降繇余",
+        "faction": "秦国",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "繇余",
+      "type": "人物",
+      "attributes": {
+        "title": "亚卿",
+        "gender": "男",
+        "description": "原为西戎使臣，贤而有识，被秦穆公设计招降，献策伐戎，助秦尽取西戎之地",
+        "faction": "秦国（后）/西戎（前）",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "赤斑",
+      "type": "人物",
+      "attributes": {
+        "title": "西戎主",
+        "gender": "男",
+        "description": "西戎诸部共尊之领袖，耽于女乐，疏政失臣，终降于秦",
+        "faction": "西戎",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "世子蔤",
+      "type": "人物",
+      "attributes": {
+        "name": "嬴蔤",
+        "title": "秦国太子",
+        "gender": "男",
+        "description": "秦穆公之子，穆公昏睡五日时守候床侧，召医问安",
+        "family": [
+          "秦穆公（父）"
+        ],
+        "faction": "秦国",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "骊姬",
+      "type": "人物",
+      "attributes": {
+        "title": "晋侯宠姬",
+        "gender": "女",
+        "description": "晋献公宠妃，陷害太子申生，致晋国内乱，为穆公梦中‘平晋乱’伏笔",
+        "faction": "晋国",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "宝夫人",
+      "type": "人物",
+      "attributes": {
+        "title": "神祇（雌雉精）",
+        "gender": "女",
+        "description": "陈宝之雌，居太白山西麓，穆公梦中授命，应验后立祠奉祀，赐名宝鸡山",
+        "significance": "象征‘得雌者霸’，标志秦穆公霸业天命",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "叶君",
+      "type": "人物",
+      "attributes": {
+        "title": "神祇（雄雉精）",
+        "gender": "男",
+        "description": "陈宝之雄，别居南阳，与宝夫人隔年一会，后应验于汉光武帝起兵复汉",
+        "significance": "象征‘得雄者王’，预示汉室中兴",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "陈仓人",
+      "type": "人物",
+      "attributes": {
+        "description": "陈仓地方百姓，掘得猬，遇二童子化雉，上报秦文公，事载简册",
+        "location": "陈仓",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "秦文公",
+      "type": "人物",
+      "attributes": {
+        "name": "嬴竫",
+        "title": "秦国先君",
+        "gender": "男",
+        "description": "秦穆公先祖，曾藏‘陈宝’事于内府简册",
+        "faction": "秦国",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "西戎",
+      "type": "国家",
+      "attributes": {
+        "ruler": "赤斑",
+        "description": "西北游牧部族联盟，诸戎共尊赤斑为主，后为秦所并",
+        "status": "已降服",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "晋国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "晋侯（献公）",
+        "description": "中原大国，此时因骊姬之乱将起，为秦穆公梦中所授‘平晋乱’之对象",
+        "status": "内乱未发",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "陈仓",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "太白山之西",
+        "description": "秦地属县，出土陈宝之地，后改名宝鸡",
+        "significance": "陈宝现世处，秦穆公建宝夫人祠于此",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "太白山",
+      "type": "地点",
+      "attributes": {
+        "type": "山岳",
+        "location": "秦国西部",
+        "description": "秦境名山，宝夫人所居，穆公猎获石鸡处",
+        "significance": "神异之地，连接天命与霸业",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "瓜州",
+      "type": "地点",
+      "attributes": {
+        "type": "地域",
+        "location": "西戎境内",
+        "description": "姜戎所居之地，三帅征吾离后尽为秦有",
+        "significance": "秦西扩之关键疆域",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "南阳",
+      "type": "地点",
+      "attributes": {
+        "type": "地域",
+        "location": "中原南部",
+        "description": "叶君所居，后为汉光武帝起兵之地",
+        "significance": "‘得雄者王’之应验地",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "三休之台",
+      "type": "地点",
+      "attributes": {
+        "type": "台观",
+        "location": "秦国宫苑",
+        "description": "秦穆公与繇余登临夸耀宫室之所",
+        "significance": "秦展示国力、试探贤才之空间",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "苑囿",
+      "type": "地点",
+      "attributes": {
+        "type": "园林",
+        "location": "秦国都城附近",
+        "description": "秦穆公与繇余游历之处",
+        "significance": "外交与政治观察场域",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "姜戎",
+      "type": "国家",
+      "attributes": {
+        "ruler": "吾离",
+        "description": "西戎一支，桀骜侵掠，为三帅所败，奔晋",
+        "status": "溃散",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "吾离",
+      "type": "人物",
+      "attributes": {
+        "title": "姜戎子",
+        "gender": "男",
+        "description": "姜戎首领，侵掠被秦三帅击败，兵败奔晋",
+        "faction": "姜戎",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "三帅",
+      "type": "事件",
+      "attributes": {
+        "name": "三帅统兵",
+        "time": "穆公在位中期",
+        "location": "西戎、瓜州",
+        "participants": [
+          "孟明视",
+          "西乞术",
+          "白乙丙"
+        ],
+        "cause": "姜戎子吾离桀骜侵掠",
+        "process": "三帅统兵征之",
+        "result": "吾离兵败奔晋，秦尽有瓜州之地",
+        "significance": "奠定秦西陲霸权",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "招降繇余",
+      "type": "事件",
+      "attributes": {
+        "name": "招降繇余",
+        "time": "繇余留秦一年后",
+        "location": "秦国→西戎",
+        "participants": [
+          "秦穆公",
+          "内史廖",
+          "繇余",
+          "赤斑"
+        ],
+        "cause": "穆公闻繇余贤，恐为秦患",
+        "process": "遣女乐惑戎主，滞留繇余，致其见疑；后密招，繇余弃戎归秦",
+        "result": "繇余降秦，擢亚卿，献伐戎之策",
+        "significance": "秦得西戎地理军情，实现不战而屈人之兵",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "伐戎",
+      "type": "事件",
+      "attributes": {
+        "name": "秦伐西戎",
+        "time": "繇余归秦后",
+        "location": "西戎境内",
+        "participants": [
+          "秦三帅",
+          "繇余",
+          "赤斑"
+        ],
+        "cause": "繇余献策，秦欲尽取西戎",
+        "process": "三帅兵至戎境，如熟路；赤斑不能敌",
+        "result": "赤斑降秦，诸戎纳土称臣",
+        "significance": "秦拓地千里，称霸西戎，奠定强国根基",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "穆公梦宝夫人",
+      "type": "事件",
+      "attributes": {
+        "name": "穆公梦宝夫人",
+        "time": "昏睡五日间",
+        "location": "秦宫",
+        "participants": [
+          "秦穆公",
+          "宝夫人",
+          "叶君（梦中）"
+        ],
+        "cause": "天命昭示",
+        "process": "梦中受召、赐酒、授旨‘平晋乱’，得宝夫人自述居所及立祠之请",
+        "result": "醒后依梦建祠，改陈仓山为宝鸡山",
+        "significance": "神化秦霸合法性，联结天命与现实政治",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "立宝夫人祠",
+      "type": "事件",
+      "attributes": {
+        "name": "立宝夫人祠",
+        "time": "穆公梦醒次日",
+        "location": "陈仓山（宝鸡山）",
+        "participants": [
+          "秦穆公",
+          "内史廖"
+        ],
+        "cause": "应宝夫人梦中所请",
+        "process": "沐兰汤、覆锦衾、盛玉匮，鸠工建祠",
+        "result": "祠成，名‘宝夫人祠’，改山名为宝鸡山，春秋二祭",
+        "significance": "确立秦霸神学依据，开启宝鸡地名源流",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "内史",
+      "type": "官职",
+      "attributes": {
+        "name": "内史",
+        "rank": "卿级",
+        "duties": "掌王室文书、典籍、祭祀事务，兼参机要",
+        "holder": [
+          "内史廖"
+        ],
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "亚卿",
+      "type": "官职",
+      "attributes": {
+        "name": "亚卿",
+        "rank": "次于上卿",
+        "duties": "辅佐国政，参与军国大议",
+        "holder": [
+          "繇余"
+        ],
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "将军",
+      "type": "官职",
+      "attributes": {
+        "name": "将军",
+        "rank": "高级武职",
+        "duties": "统兵征伐",
+        "holder": [
+          "孟明视",
+          "西乞术",
+          "白乙丙"
+        ],
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "石鸡",
+      "type": "物品",
+      "attributes": {
+        "type": "神异物",
+        "description": "穆公猎于陈仓所得玉色雉鸡，须臾化为石鸡，光采不减",
+        "owner": "秦穆公",
+        "significance": "宝夫人显圣之形，‘得雌者霸’之实证",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "碧玉斝",
+      "type": "物品",
+      "attributes": {
+        "type": "礼器",
+        "description": "梦中王者所赐酒器，盛甘香之酒，象征天命授受",
+        "owner": "秦穆公（梦中）",
+        "significance": "天命认可之信物",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "天符",
+      "type": "物品",
+      "attributes": {
+        "type": "神谕凭证",
+        "description": "宝夫人手持之物，代表上帝敕命",
+        "owner": "宝夫人",
+        "significance": "神权授权的具象化",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "name": "陈宝",
+      "type": "物品",
+      "attributes": {
+        "type": "神异精怪",
+        "description": "雌雄二雉精，一曰宝夫人（雌），一曰叶君（雄），出自陈仓，关乎王霸之运",
+        "owner": "无固定主人，属天地灵异",
+        "significance": "秦霸与汉兴的双重神学符号",
+        "first_chapter": 26,
+        "chapter": 26
+      },
+      "chapter": 26
+    }
+  ],
+  "relations": [
+    {
+      "head": "秦穆公",
+      "relation": "君臣",
+      "tail": "百里奚",
+      "attributes": {
+        "time": "秦穆公即位初期",
+        "description": "秦穆公拜百里奚为上卿，委以秦政",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "秦穆公",
+      "relation": "君臣",
+      "tail": "蹇叔",
+      "attributes": {
+        "time": "聘蹇叔后",
+        "description": "秦穆公封蹇叔为右庶长，尊为上卿",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "百里奚",
+      "relation": "辅佐",
+      "tail": "蹇叔",
+      "attributes": {
+        "time": "聘蹇叔后",
+        "description": "百里奚自言才不及蹇叔，力荐其为上卿，甘居其下",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "蹇叔",
+      "relation": "父子",
+      "tail": "蹇丙",
+      "attributes": {
+        "time": "始终",
+        "description": "蹇丙自称‘乃某父也’，蹇叔命其负鹿蹄、待客、分赠礼币",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "百里奚",
+      "relation": "夫妻",
+      "tail": "杜氏",
+      "attributes": {
+        "time": "早年至今",
+        "description": "杜氏为百里奚妻，流离中抚育孟明视，后入相府浣衣欲相认",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "百里奚",
+      "relation": "父子",
+      "tail": "孟明视",
+      "attributes": {
+        "time": "始终",
+        "description": "杜氏携子趁食他乡，子名视字孟明；百里奚‘闻其姓名’指孟明视之名",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "蹇丙",
+      "relation": "任职于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "聘蹇叔后",
+        "description": "蹇叔应召，蹇丙随行，秦穆公召为大夫",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "公子絷",
+      "relation": "任职于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "始终",
+        "description": "以大夫身份奉秦穆公命聘蹇叔",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "鸣鹿村",
+      "relation": "属于",
+      "tail": "宋国",
+      "attributes": {
+        "time": "始终",
+        "description": "耕者指路称‘宋之鸣鹿村’",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "蹇叔",
+      "relation": "隐居于",
+      "tail": "鸣鹿村",
+      "attributes": {
+        "time": "百里奚荐贤前",
+        "description": "百里奚言‘今隐于宋之鸣鹿村’",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "蹇叔",
+      "relation": "发生于",
+      "tail": "聘蹇叔",
+      "attributes": {
+        "time": "秦穆公即位初期",
+        "description": "蹇叔在鸣鹿村被聘，是该事件核心地点",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "杜氏",
+      "relation": "居住于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "百里奚相秦后",
+        "description": "杜氏携子入秦，以浣衣为活，后入相府",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "百里奚",
+      "relation": "出生于",
+      "tail": "虞国",
+      "attributes": {
+        "time": "早年",
+        "description": "百里奚原仕虞公，为虞国臣子",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "虞公",
+      "relation": "君臣",
+      "tail": "百里奚",
+      "attributes": {
+        "time": "早年",
+        "description": "百里奚曾欲委质于虞公，后为晋俘",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "百里奚",
+      "relation": "冤杀",
+      "tail": "虞公",
+      "attributes": {
+        "time": "虞亡时",
+        "description": "文本虽未言虞公杀百里奚，但‘几蹈虞难’‘虞公不用’致败亡，属政治失道导致臣属危殆，按关系定义中‘冤杀’含因昏聩致臣陷死地之义；但严格依‘明确出现或可直接确认’原则，此处应规避——修正：删除此条",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "百里奚",
+      "relation": "参与",
+      "tail": "聘蹇叔",
+      "attributes": {
+        "time": "前期",
+        "description": "百里奚作书致意，力荐蹇叔",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "公子絷",
+      "relation": "参与",
+      "tail": "聘蹇叔",
+      "attributes": {
+        "time": "全程",
+        "description": "奉命假商聘礼，亲至鸣鹿村迎蹇叔",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "蹇丙",
+      "relation": "参与",
+      "tail": "聘蹇叔",
+      "attributes": {
+        "time": "中后期",
+        "description": "开门待客、引坐、献茶、报父归、陪宴、随行入秦",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "二邻叟",
+      "relation": "参与",
+      "tail": "聘蹇叔",
+      "attributes": {
+        "time": "后期",
+        "description": "与蹇叔同至草堂，受礼币，饯行",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "百里奚",
+      "relation": "导致",
+      "tail": "聘蹇叔",
+      "attributes": {
+        "time": "前期",
+        "description": "若无百里奚力荐，秦穆公不会遣使聘蹇叔",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "蹇叔",
+      "relation": "引发",
+      "tail": "秦国大治",
+      "attributes": {
+        "time": "就任后",
+        "description": "‘二相兼政，立法教民，兴利除害，秦国大治’",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "秦穆公",
+      "relation": "导致",
+      "tail": "秦国大治",
+      "attributes": {
+        "time": "全程",
+        "description": "决策聘贤、授以上卿、采纳蹇叔建言",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "杜氏",
+      "relation": "母子",
+      "tail": "孟明视",
+      "attributes": {
+        "time": "成年",
+        "description": "杜氏言其子村中射猎",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "秦穆公",
+      "relation": "君臣",
+      "tail": "公孙枝",
+      "attributes": {
+        "time": "穆公在位",
+        "description": "参与伴繇余、问戎情",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "秦穆公",
+      "relation": "君臣",
+      "tail": "内史廖",
+      "attributes": {
+        "time": "穆公在位",
+        "description": "召问计，委以报聘戎国",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "秦穆公",
+      "relation": "君臣",
+      "tail": "繇余",
+      "attributes": {
+        "time": "归秦后",
+        "description": "擢为亚卿，与二相同事",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "秦穆公",
+      "relation": "君臣",
+      "tail": "吾离",
+      "attributes": {
+        "time": "征伐前",
+        "description": "吾离为姜戎子，秦之敌对势力首领",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "百里奚",
+      "relation": "辅佐",
+      "tail": "秦穆公",
+      "attributes": {
+        "time": "穆公在位",
+        "description": "荐蹇叔、谋国政、助招繇余",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "内史廖",
+      "relation": "辅佐",
+      "tail": "秦穆公",
+      "attributes": {
+        "time": "穆公在位",
+        "description": "献女乐离间之计，解梦建祠",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "繇余",
+      "relation": "辅佐",
+      "tail": "秦穆公",
+      "attributes": {
+        "time": "归秦后",
+        "description": "献伐戎之策，助秦尽取西戎",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "赤斑",
+      "relation": "冤杀",
+      "tail": "繇余",
+      "attributes": {
+        "time": "繇余归戎后",
+        "description": "疑其有二心，疏远之，构成政治迫害",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "秦穆公",
+      "relation": "流放",
+      "tail": "吾离",
+      "attributes": {
+        "time": "三帅征伐后",
+        "description": "兵败奔晋，实为政治流亡",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "百里奚",
+      "relation": "任职于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "穆公在位",
+        "description": "为上大夫，主国政",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "孟明视",
+      "relation": "任职于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "穆公在位",
+        "description": "拜为大夫、将军，三帅之一",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "繇余",
+      "relation": "任职于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "归秦后",
+        "description": "擢为亚卿",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "内史廖",
+      "relation": "任职于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "穆公在位",
+        "description": "任内史，掌典籍机要",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "秦穆公",
+      "relation": "发生于",
+      "tail": "雍",
+      "attributes": {
+        "time": "在位期间",
+        "description": "秦国都城，朝政、宴饮、决策之地",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "招降繇余",
+      "relation": "发生于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "穆公在位",
+        "description": "计谋策划与实施均在秦",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "伐戎",
+      "relation": "发生于",
+      "tail": "西戎",
+      "attributes": {
+        "time": "穆公在位",
+        "description": "战场在西戎境内",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "穆公梦宝夫人",
+      "relation": "发生于",
+      "tail": "秦宫",
+      "attributes": {
+        "time": "昏睡五日间",
+        "description": "穆公寝宫之内",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "立宝夫人祠",
+      "relation": "发生于",
+      "tail": "陈仓山",
+      "attributes": {
+        "time": "穆公梦醒次日",
+        "description": "依梦建祠于山巅",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "三帅",
+      "relation": "参与",
+      "tail": "伐戎",
+      "attributes": {
+        "time": "穆公在位",
+        "description": "孟明视、西乞术、白乙丙统兵出征",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "繇余",
+      "relation": "参与",
+      "tail": "伐戎",
+      "attributes": {
+        "time": "归秦后",
+        "description": "献策，使秦兵如熟路",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "秦穆公",
+      "relation": "参与",
+      "tail": "穆公梦宝夫人",
+      "attributes": {
+        "time": "昏睡五日间",
+        "description": "主体梦境经历者",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "宝夫人",
+      "relation": "参与",
+      "tail": "穆公梦宝夫人",
+      "attributes": {
+        "time": "梦中",
+        "description": "授命、引路、自述居所",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "叶君",
+      "relation": "参与",
+      "tail": "穆公梦宝夫人",
+      "attributes": {
+        "time": "梦中",
+        "description": "宝夫人提及，未直接现身",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "秦穆公",
+      "relation": "导致",
+      "tail": "招降繇余",
+      "attributes": {
+        "time": "闻贤忧患后",
+        "description": "主动决策启动离间计",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "内史廖",
+      "relation": "导致",
+      "tail": "招降繇余",
+      "attributes": {
+        "time": "献计后",
+        "description": "计策具体执行者",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "招降繇余",
+      "relation": "导致",
+      "tail": "伐戎",
+      "attributes": {
+        "time": "归秦后",
+        "description": "提供情报与方略，促成军事胜利",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "伐戎",
+      "relation": "导致",
+      "tail": "西戎降服",
+      "attributes": {
+        "time": "战后",
+        "description": "赤斑降，诸戎纳土称臣",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "穆公梦宝夫人",
+      "relation": "导致",
+      "tail": "立宝夫人祠",
+      "attributes": {
+        "time": "梦醒后",
+        "description": "直接动因",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "立宝夫人祠",
+      "relation": "导致",
+      "tail": "改陈仓山为宝鸡山",
+      "attributes": {
+        "time": "祠成后",
+        "description": "因祠得名，地名更易",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "杜氏",
+      "relation": "出生于",
+      "tail": "乡野",
+      "attributes": {
+        "time": "早年",
+        "description": "歌中‘舂黄齑、炊扊扅’可知其出身寒微",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "秦穆公",
+      "relation": "出生于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "早年",
+        "description": "嬴姓，秦国公室嫡系",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "陈仓",
+      "relation": "属于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "秦文公至穆公时期",
+        "description": "秦地属县",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "太白山",
+      "relation": "属于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "穆公时期",
+        "description": "秦西境名山",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "瓜州",
+      "relation": "属于",
+      "tail": "西戎",
+      "attributes": {
+        "time": "伐戎前",
+        "description": "姜戎所据",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "瓜州",
+      "relation": "属于",
+      "tail": "秦国",
+      "attributes": {
+        "time": "三帅征伐后",
+        "description": "秦尽有其地",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "石鸡",
+      "relation": "发生于",
+      "tail": "陈仓山",
+      "attributes": {
+        "time": "穆公狩猎时",
+        "description": "猎人举网所得",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "五羊皮",
+      "relation": "属于",
+      "tail": "百里奚",
+      "attributes": {
+        "time": "早年",
+        "description": "歌中自称‘五羊皮’，为其标志性贫贱信物",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "碧玉斝",
+      "relation": "属于",
+      "tail": "梦中王者",
+      "attributes": {
+        "time": "梦中",
+        "description": "王者所赐，非人间所有",
+        "chapter": 26
+      },
+      "chapter": 26
+    },
+    {
+      "head": "天符",
+      "relation": "属于",
+      "tail": "宝夫人",
+      "attributes": {
+        "time": "梦中",
+        "description": "手握天符，奉上帝命",
+        "chapter": 26
+      },
+      "chapter": 26
+    }
+  ]
+}

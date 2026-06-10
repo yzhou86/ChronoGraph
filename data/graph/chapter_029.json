@@ -1,0 +1,1272 @@
+{
+  "chapter": 29,
+  "chapter_name": "第二十九回",
+  "entities": [
+    {
+      "name": "晋惠公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "夷吾",
+          "公子夷吾"
+        ],
+        "title": "晋国国君",
+        "gender": "男",
+        "description": "晋献公之子，晋文公重耳之弟；靠秦穆公支持回国即位，背信弃义、猜忌功臣、淫乱宗室；在位期间诛杀里克、迫害丕郑父集团，引发内政危机。",
+        "family": {
+          "father": "晋献公",
+          "half_brother": [
+            "重耳",
+            "申生",
+            "奚齐",
+            "卓子"
+          ],
+          "stepmother": "贾君",
+          "maternal_aunt": "秦夫人"
+        },
+        "faction": "吕郤集团",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "里克",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国上卿、中军元帅",
+        "gender": "男",
+        "description": "晋国世卿，拥立惠公的关键功臣；原欲迎立重耳，因重耳辞让而助夷吾；后因谏言被疑、遭构陷，被迫自刎。",
+        "family": {
+          "alleged_ally": "丕郑父",
+          "political_mentor": "荀息"
+        },
+        "faction": "旧臣派",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "丕郑父",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "丕郑"
+        ],
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "与里克同属先君旧臣集团；出使秦国时闻里克被杀，心生疑惧，返国后密谋未遂，终被惠公所杀（虽本段未明写其死，但‘群臣多有不服者’及后续‘丕郑父之子丕豹’等上下文确证其结局）。",
+        "family": {
+          "son": "丕豹"
+        },
+        "faction": "旧臣派",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "郤芮",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国大夫、惠公心腹",
+        "gender": "男",
+        "description": "惠公宠臣，主导构陷里克、监控丕郑父、策划诱杀屠岸夷；与吕饴甥共掌权柄，代表新贵私党。",
+        "family": {
+          "cousin": "郤乞"
+        },
+        "faction": "吕郤集团",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "吕饴甥",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "子金"
+        ],
+        "title": "晋国大夫、惠公心腹",
+        "gender": "男",
+        "description": "与郤芮并称‘吕郤’，参与决策诛里克、拒秦使、设局除丕郑；精于权谋，识破秦使‘币重言甘’之诈。",
+        "faction": "吕郤集团",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "虢射",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "惠公亲信，与吕饴甥、郤芮同列‘一班私人’，排挤旧臣。",
+        "faction": "吕郤集团",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "荀息",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "荀叔"
+        ],
+        "title": "晋国大夫、顾命大臣",
+        "gender": "男",
+        "description": "晋献公托孤重臣，辅佐奚齐、卓子；被里克所杀（原文‘又杀顾命之臣荀息’），以死守节，获‘忠臣’令名。",
+        "faction": "先君旧臣",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "重耳",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "公子重耳",
+          "晋文公"
+        ],
+        "title": "晋国公子（流亡）",
+        "gender": "男",
+        "description": "晋献公嫡子，申生之弟，夷吾之兄；贤名远播，里克本欲奉迎；后流亡十九年，终成霸主。",
+        "family": {
+          "father": "晋献公",
+          "brother": [
+            "申生",
+            "夷吾",
+            "奚齐",
+            "卓子"
+          ]
+        },
+        "faction": "流亡正统派",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "申生",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "故太子申生",
+          "共世子"
+        ],
+        "title": "晋国太子（追谥）",
+        "gender": "男",
+        "description": "晋献公嫡长子，仁孝著称；被骊姬构陷，自缢于新城；死后显灵，斥夷吾不洁，托狐突传谕上帝改罚。",
+        "family": {
+          "father": "晋献公",
+          "brother": [
+            "重耳",
+            "夷吾",
+            "奚齐",
+            "卓子"
+          ],
+          "stepmother": "骊姬",
+          "wife": "贾君"
+        },
+        "faction": "先君正统",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "贾君",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "贾夫人"
+        ],
+        "title": "晋国夫人（申生妻）",
+        "gender": "女",
+        "description": "申生生前正妻；申生死后守节，惠公即位后强占之；以‘赎失身之罪’恳求惠公为申生平反。",
+        "family": {
+          "husband": "申生",
+          "stepson": "夷吾",
+          "maternal_niece": "秦夫人"
+        },
+        "faction": "宗室遗孀",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "秦夫人",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "秦穆公之女"
+        ],
+        "title": "秦国公主、晋献公妃",
+        "gender": "女",
+        "description": "秦穆公之女，晋献公夫人，贾君之姑母；托惠公善待贾君并接纳群公子，体现秦晋姻亲纽带。",
+        "family": {
+          "niece": "贾君",
+          "brother": "秦穆公"
+        },
+        "faction": "秦晋同盟",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "狐突",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "国舅"
+        ],
+        "title": "晋国大夫、太傅（申生师）",
+        "gender": "男",
+        "description": "申生太傅，德高望重；奉惠公命赴曲沃祭奠申生，途中遇申生显灵托梦，成为神谕传递者。",
+        "family": {
+          "student": "申生"
+        },
+        "faction": "先君旧臣",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "杜原款",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "太傅杜原款"
+        ],
+        "title": "晋国太傅（申生师）",
+        "gender": "男",
+        "description": "申生太傅，已故；在申生显灵场景中作为引导者出现，印证其忠臣身份与死后神格化。",
+        "family": {
+          "student": "申生"
+        },
+        "faction": "先君旧臣",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "屠岸夷",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国武士",
+        "gender": "男",
+        "description": "曾助里克弑君，有‘迎立之功’；被郤芮设计诱降，成为构陷丕郑父的关键工具人。",
+        "faction": "依附派",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "祁举",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "里克、丕郑父同党；因口出怨言被惠公欲诛，后参与丕郑父夜议，暴露谋逆嫌疑。",
+        "faction": "旧臣派",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "共华",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "里克同党；郊外向丕郑父通报里克案情，劝其入都，后参与夜议，属‘七舆大夫’之一。",
+        "faction": "旧臣派",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "贾华",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "里克同党；与祁举、共华、骓遄并列，因怨言被惠公记恨，参与丕郑父密谋。",
+        "faction": "旧臣派",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "骓遄",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "里克同党；与祁举、共华、贾华并列，属‘七舆大夫’集团，参与丕郑父夜议。",
+        "faction": "旧臣派",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "郤乞",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "郤芮堂弟；奉惠公命赴曲沃改葬申生，主持殓葬仪式，见证尸身‘臭转异香’神迹。",
+        "family": {
+          "cousin": "郤芮"
+        },
+        "faction": "吕郤集团",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "丕豹",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国大夫（后奔秦）",
+        "gender": "男",
+        "description": "丕郑父之子；父死后私告狐突申生显灵事；预言‘有晋国者其重耳乎’，后投奔秦国助穆公伐晋。",
+        "family": {
+          "father": "丕郑父"
+        },
+        "faction": "流亡正统派（继承）",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "冷至",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "秦国大夫",
+        "gender": "男",
+        "description": "秦穆公使臣，随丕郑父返晋报聘；因吕郤阻挠未能面见惠公，被遣返秦。",
+        "faction": "秦晋同盟",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "秦穆公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "秦伯"
+        ],
+        "title": "秦国国君",
+        "gender": "男",
+        "description": "秦夫人之兄，惠公外援；接受丕郑父聘礼，致书示好并索地，实为试探晋国内政。",
+        "family": {
+          "sister": "秦夫人"
+        },
+        "faction": "秦晋同盟",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "晋国",
+      "type": "国家",
+      "attributes": {
+        "name": "晋国",
+        "ruler": "晋惠公",
+        "capital": "绛",
+        "description": "春秋强国，姬姓诸侯；此时处于惠公背信、内乱初起阶段，君臣离心，旧臣凋零。",
+        "status": "动荡期",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "秦国",
+      "type": "国家",
+      "attributes": {
+        "name": "秦国",
+        "ruler": "秦穆公",
+        "capital": "雍",
+        "description": "晋国姻亲与战略伙伴；借地争端介入晋国内政，扶持重耳势力。",
+        "status": "上升期",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "绛",
+      "type": "地点",
+      "attributes": {
+        "name": "绛",
+        "type": "都城",
+        "location": "今山西翼城东南",
+        "description": "晋国都城，政治中心；惠公朝议、里克受命、丕郑父复命、吕郤密谋皆发生于此。",
+        "significance": "晋国权力中枢",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "曲沃",
+      "type": "地点",
+      "attributes": {
+        "name": "曲沃",
+        "type": "城邑",
+        "location": "今山西闻喜东北",
+        "description": "晋国宗庙重地，申生旧封；郤乞奉命至此掘墓改葬，民众空城送葬。",
+        "significance": "晋国宗法圣地",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "新城",
+      "type": "地点",
+      "attributes": {
+        "name": "新城",
+        "type": "城邑",
+        "location": "今山西闻喜附近（申生自缢处）",
+        "description": "申生自尽之地，初葬之所；狐突梦中申生显灵处，巫者传谕处。",
+        "significance": "申生冤魂所系之地",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "乔山",
+      "type": "地点",
+      "attributes": {
+        "name": "乔山",
+        "type": "山岳",
+        "location": "传说中仙山，或指中条山支脉",
+        "description": "申生死后被上帝册封为‘乔山之主’，获得神格，超越凡俗政治。",
+        "significance": "神权象征，申生神格化空间",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "汾阳",
+      "type": "地点",
+      "attributes": {
+        "name": "汾阳",
+        "type": "封地",
+        "location": "汾水之北，今山西临汾一带",
+        "description": "惠公许诺赐予里克而未兑现的田邑，成为里克怨望的直接导火索。",
+        "significance": "失信符号，政治契约破裂标志",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "负葵",
+      "type": "地点",
+      "attributes": {
+        "name": "负葵",
+        "type": "封地",
+        "location": "晋国境内，具体不详",
+        "description": "郤芮许诺割予屠岸夷三十万亩以换取其告发丕郑父的封地。",
+        "significance": "权谋交易标的",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "绛郊",
+      "type": "地点",
+      "attributes": {
+        "name": "绛郊",
+        "type": "郊野",
+        "location": "绛都近郊",
+        "description": "丕郑父返国途中闻里克被杀消息处；与共华会面地点。",
+        "significance": "政治危机传导节点",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "七舆大夫",
+      "type": "事件",
+      "attributes": {
+        "name": "七舆大夫集团",
+        "time": "惠公即位初期",
+        "location": "晋国",
+        "participants": [
+          "里克",
+          "丕郑父",
+          "祁举",
+          "共华",
+          "贾华",
+          "骓遄",
+          "屠岸夷（后叛）"
+        ],
+        "cause": "反对惠公背信、任人唯亲、迫害旧臣",
+        "process": "里克被诛后，余党密谋拥立重耳；丕郑父联络同党夜议，被吕郤侦知",
+        "result": "计划败露，丕郑父等被陆续诛杀，集团瓦解",
+        "significance": "惠公清洗旧臣的关键事件，加速政权合法性崩塌",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "里克之死",
+      "type": "事件",
+      "attributes": {
+        "name": "里克之死",
+        "time": "惠公即位后不久（约前650年）",
+        "location": "绛都里克府邸",
+        "participants": [
+          "里克",
+          "郤芮",
+          "晋惠公"
+        ],
+        "cause": "惠公猜忌其功高震主、与重耳有旧、谏言触怒权臣",
+        "process": "郤芮诬其‘与重耳内应外合’，惠公默许赐死；里克悲呼‘忠而获罪’，自刎",
+        "result": "开晋国君主诛杀功臣先例；群臣寒心，旧臣派系瓦解",
+        "significance": "晋国内政转折点，标志惠公统治进入恐怖时期",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "申生改葬",
+      "type": "事件",
+      "attributes": {
+        "name": "申生改葬",
+        "time": "里克死后数日",
+        "location": "曲沃",
+        "participants": [
+          "郤乞",
+          "曲沃民众",
+          "申生遗骸"
+        ],
+        "cause": "贾君恳求惠公为申生平反，惠公为安抚秦夫人及舆论而允诺",
+        "process": "郤乞择地、制棺椁、掘尸；尸臭顿转异香；隆重改葬于高原",
+        "result": "追谥‘共世子’；民众感泣；奠定申生神格化基础",
+        "significance": "政治平反与宗教神化双重仪式，缓和统治危机",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "申生显灵",
+      "type": "事件",
+      "attributes": {
+        "name": "申生显灵",
+        "time": "改葬三日后",
+        "location": "新城外馆（狐突暂居处）",
+        "participants": [
+          "狐突",
+          "杜原款",
+          "申生",
+          "巫者"
+        ],
+        "cause": "申生不满夷吾淫乱贾君、玷污宗庙，欲借神权干预政局",
+        "process": "狐突梦中见申生车驾，申生授意其奏请上帝改罚；七日后巫者传谕",
+        "result": "上帝改判：仅‘辱其身，斩其胤’（惠公被俘、子嗣断绝），保全晋国社稷",
+        "significance": "天命观对现实政治的干预，赋予重耳继位神圣合法性",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "丕郑父使秦",
+      "type": "事件",
+      "attributes": {
+        "name": "丕郑父使秦",
+        "time": "里克被杀前",
+        "location": "秦国→晋国绛郊",
+        "participants": [
+          "丕郑父",
+          "冷至",
+          "秦穆公"
+        ],
+        "cause": "回应秦穆公索地要求，携带厚礼与地券归还",
+        "process": "丕郑父携秦使冷至返晋，行至绛郊闻变，犹豫不决，与共华密谈",
+        "result": "未完成使命；返国后即被监控，终遭构陷",
+        "significance": "秦晋外交关键节点，暴露晋国内部裂痕",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "吕郤拒秦使",
+      "type": "事件",
+      "attributes": {
+        "name": "吕郤拒秦使",
+        "time": "丕郑父返国后",
+        "location": "绛都",
+        "participants": [
+          "吕饴甥",
+          "郤芮",
+          "晋惠公",
+          "冷至"
+        ],
+        "cause": "怀疑秦使与丕郑父合谋诱杀晋臣",
+        "process": "吕郤劝惠公暂缓遣使，先遣冷至返秦；伏兵监视丕郑父，坐实其‘阴谋’",
+        "result": "秦晋关系降温；为诛丕郑父制造借口",
+        "significance": "权臣操控外交，将外部压力转化为内部清洗工具",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "上卿",
+      "type": "官职",
+      "attributes": {
+        "name": "上卿",
+        "rank": "最高爵位（三公之下）",
+        "duties": "统领六军、参决国政、辅佐国君",
+        "holder": "里克",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "中军元帅",
+      "type": "官职",
+      "attributes": {
+        "name": "中军元帅",
+        "rank": "最高军职",
+        "duties": "统率晋国主力军队，战时总指挥",
+        "holder": "里克",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "大夫",
+        "rank": "卿士之下，士之上",
+        "duties": "分治采邑、参议朝政、领兵作战",
+        "holder": [
+          "丕郑父",
+          "郤芮",
+          "吕饴甥",
+          "虢射",
+          "祁举",
+          "共华",
+          "贾华",
+          "骓遄",
+          "郤乞",
+          "丕豹"
+        ],
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "太傅",
+      "type": "官职",
+      "attributes": {
+        "name": "太傅",
+        "rank": "三公之一（荣誉衔）",
+        "duties": "教导太子、辅佐君王、掌宗庙礼仪",
+        "holder": [
+          "狐突",
+          "杜原款"
+        ],
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "共世子",
+      "type": "官职",
+      "attributes": {
+        "name": "共世子",
+        "rank": "追谥太子称号",
+        "duties": "宗庙祭祀对象，道德楷模象征",
+        "holder": "申生",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "佩剑",
+      "type": "物品",
+      "attributes": {
+        "name": "佩剑",
+        "type": "兵器/礼器",
+        "description": "里克自刎所用之剑，象征士人尊严与决绝；其拔剑跃地大呼，强化悲剧英雄形象。",
+        "owner": "里克",
+        "significance": "忠臣气节的物化载体",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "衣衾棺椁冥器木偶",
+      "type": "物品",
+      "attributes": {
+        "name": "衣衾棺椁冥器木偶",
+        "type": "丧葬用品",
+        "description": "郤乞为申生改葬所备，‘极其整齐’，体现规格之高与诚意之重；尸臭转香为其神异佐证。",
+        "owner": "晋惠公（敕命）、郤乞（执行）",
+        "significance": "礼制重建与神迹发生的物质基础",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "地券",
+      "type": "物品",
+      "attributes": {
+        "name": "地券",
+        "type": "契约文书",
+        "description": "秦穆公索要晋国土地的书面凭证；惠公命‘原地券纳还’，表面退让实则拖延。",
+        "owner": "秦国（持有）→ 晋国（返还）",
+        "significance": "领土争端的法律凭证，外交博弈焦点",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "name": "礼币",
+      "type": "物品",
+      "attributes": {
+        "name": "礼币",
+        "type": "聘礼",
+        "description": "丕郑父携秦使所赍‘礼币数车’，包括玉帛、车马等，彰显秦晋邦交规格。",
+        "owner": "秦国（赠）→ 丕郑父（携）→ 晋惠公（收）",
+        "significance": "维系同盟的物质纽带，亦成政治猜忌诱因",
+        "first_chapter": 29,
+        "chapter": 29
+      },
+      "chapter": 29
+    }
+  ],
+  "relations": [
+    {
+      "head": "晋惠公",
+      "relation": "父子",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "出生时",
+        "description": "夷吾为献公诸子之一",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "晋惠公",
+      "relation": "兄弟",
+      "tail": "重耳",
+      "attributes": {
+        "time": "幼年",
+        "description": "同父异母兄弟",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "晋惠公",
+      "relation": "兄弟",
+      "tail": "申生",
+      "attributes": {
+        "time": "幼年",
+        "description": "申生为嫡长子，夷吾为庶子",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "晋惠公",
+      "relation": "兄弟",
+      "tail": "奚齐",
+      "attributes": {
+        "time": "幼年",
+        "description": "骊姬之子，申生政敌",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "晋惠公",
+      "relation": "兄弟",
+      "tail": "卓子",
+      "attributes": {
+        "time": "幼年",
+        "description": "骊姬之侄，继奚齐为君",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "申生",
+      "relation": "夫妻",
+      "tail": "贾君",
+      "attributes": {
+        "time": "申生为太子时",
+        "description": "贾君为申生正妻",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "贾君",
+      "relation": "stepmother",
+      "tail": "晋惠公",
+      "attributes": {
+        "time": "申生死后",
+        "description": "贾君为申生妻，夷吾为申生弟，故为叔嫂；惠公强占后形成事实乱伦",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "秦夫人",
+      "relation": "maternal_aunt",
+      "tail": "贾君",
+      "attributes": {
+        "time": "贾君婚前",
+        "description": "秦夫人为贾君姑母",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "里克",
+      "relation": "辅佐",
+      "tail": "晋惠公",
+      "attributes": {
+        "time": "惠公即位前",
+        "description": "里克主导迎立夷吾入国",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "里克",
+      "relation": "冤杀",
+      "tail": "晋惠公",
+      "attributes": {
+        "time": "即位后不久",
+        "description": "惠公默许郤芮赐死，明知其忠而诛之",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "里克",
+      "relation": "君臣",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "献公在位时",
+        "description": "里克为献公重臣，参与征伐",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "荀息",
+      "relation": "顾命之臣",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "献公临终",
+        "description": "受托辅佐奚齐、卓子",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "里克",
+      "relation": "弑",
+      "tail": "奚齐",
+      "attributes": {
+        "time": "献公卒后",
+        "description": "里克杀奚齐于丧次",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "里克",
+      "relation": "弑",
+      "tail": "卓子",
+      "attributes": {
+        "time": "奚齐死后",
+        "description": "里克杀卓子于朝堂",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "里克",
+      "relation": "弑",
+      "tail": "荀息",
+      "attributes": {
+        "time": "卓子死后",
+        "description": "荀息殉主，里克杀之以绝后患",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "郤芮",
+      "relation": "任职于",
+      "tail": "晋惠公",
+      "attributes": {
+        "time": "惠公即位后",
+        "description": "惠公亲信，掌机要",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "吕饴甥",
+      "relation": "任职于",
+      "tail": "晋惠公",
+      "attributes": {
+        "time": "惠公即位后",
+        "description": "与郤芮并为股肱",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "虢射",
+      "relation": "任职于",
+      "tail": "晋惠公",
+      "attributes": {
+        "time": "惠公即位后",
+        "description": "列入‘一班私人’",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "丕郑父",
+      "relation": "朋友",
+      "tail": "里克",
+      "attributes": {
+        "time": "惠公即位前",
+        "description": "同为旧臣，共谋国事；里克使人邀郑父，郑父亦虑其被窥",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "丕郑父",
+      "relation": "参与",
+      "tail": "七舆大夫",
+      "attributes": {
+        "time": "里克死后",
+        "description": "密邀祁举、共华等夜议",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "祁举",
+      "relation": "参与",
+      "tail": "七舆大夫",
+      "attributes": {
+        "time": "里克死后",
+        "description": "与共华、贾华、骓遄并列",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "共华",
+      "relation": "参与",
+      "tail": "七舆大夫",
+      "attributes": {
+        "time": "里克死后",
+        "description": "郊外会丕郑父，后参与夜议",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "贾华",
+      "relation": "参与",
+      "tail": "七舆大夫",
+      "attributes": {
+        "time": "里克死后",
+        "description": "与祁举等同列怨望集团",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "骓遄",
+      "relation": "参与",
+      "tail": "七舆大夫",
+      "attributes": {
+        "time": "里克死后",
+        "description": "七舆大夫成员",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "屠岸夷",
+      "relation": "参与",
+      "tail": "七舆大夫",
+      "attributes": {
+        "time": "被诱降前",
+        "description": "郤芮称其‘党于里克’，原属该集团",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "狐突",
+      "relation": "辅佐",
+      "tail": "申生",
+      "attributes": {
+        "time": "申生为太子时",
+        "description": "申生太傅",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "杜原款",
+      "relation": "辅佐",
+      "tail": "申生",
+      "attributes": {
+        "time": "申生为太子时",
+        "description": "申生太傅，与狐突同职",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "申生",
+      "relation": "发生于",
+      "tail": "新城",
+      "attributes": {
+        "time": "被构陷后",
+        "description": "申生自缢于新城",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "申生",
+      "relation": "发生于",
+      "tail": "曲沃",
+      "attributes": {
+        "time": "改葬时",
+        "description": "遗骸迁葬曲沃",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "申生",
+      "relation": "属于",
+      "tail": "乔山",
+      "attributes": {
+        "time": "死后",
+        "description": "上帝册封为乔山之主",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "里克",
+      "relation": "发生于",
+      "tail": "绛",
+      "attributes": {
+        "time": "受命、被诛",
+        "description": "里克府邸在绛都",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "丕郑父",
+      "relation": "发生于",
+      "tail": "绛郊",
+      "attributes": {
+        "time": "返国途中",
+        "description": "闻里克死讯处",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "丕郑父",
+      "relation": "发生于",
+      "tail": "绛",
+      "attributes": {
+        "time": "复命、夜议",
+        "description": "入城复命，家宅在绛",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "里克",
+      "relation": "导致",
+      "tail": "里克之死",
+      "attributes": {
+        "time": "谏言被疑",
+        "description": "劝畀地于秦被郤芮曲解为谋私，埋下杀机",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "郤芮",
+      "relation": "导致",
+      "tail": "里克之死",
+      "attributes": {
+        "time": "构陷时",
+        "description": "进谗‘与重耳内应外合’，促成惠公决断",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "丕郑父使秦",
+      "relation": "引发",
+      "tail": "吕郤拒秦使",
+      "attributes": {
+        "time": "丕郑父返国后",
+        "description": "吕郤疑其与秦合谋，故阻秦使",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "吕郤拒秦使",
+      "relation": "导致",
+      "tail": "丕郑父使秦失败",
+      "attributes": {
+        "time": "冷至被遣返",
+        "description": "使命中断，失信于秦",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "申生改葬",
+      "relation": "导致",
+      "tail": "申生显灵",
+      "attributes": {
+        "time": "改葬三日后",
+        "description": "隆重礼遇触发神异显现",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "申生显灵",
+      "relation": "导致",
+      "tail": "上帝改罚",
+      "attributes": {
+        "time": "七日后巫者传谕",
+        "description": "申生覆奏，减轻对晋国惩罚",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "晋惠公",
+      "relation": "流放",
+      "tail": "重耳",
+      "attributes": {
+        "time": "献公晚年",
+        "description": "献公听骊姬谗言，迫使重耳出亡；惠公即位后未召其归，实为延续流放",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "晋惠公",
+      "relation": "敌对",
+      "tail": "重耳",
+      "attributes": {
+        "time": "即位后",
+        "description": "惠公视重耳为最大威胁，悬赏捕杀",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "秦穆公",
+      "relation": "同盟",
+      "tail": "晋惠公",
+      "attributes": {
+        "time": "惠公即位初",
+        "description": "秦助夷吾入国，结甥舅之盟",
+        "chapter": 29
+      },
+      "chapter": 29
+    },
+    {
+      "head": "秦穆公",
+      "relation": "同盟",
+      "tail": "重耳",
+      "attributes": {
+        "time": "重耳流亡期",
+        "description": "秦穆公后纳重耳，嫁女助其返国",
+        "chapter": 29
+      },
+      "chapter": 29
+    }
+  ]
+}

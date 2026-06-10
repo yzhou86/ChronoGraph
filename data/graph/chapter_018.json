@@ -1,0 +1,1188 @@
+{
+  "chapter": 18,
+  "chapter_name": "第十八回",
+  "entities": [
+    {
+      "name": "齐桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姜小白",
+          "公子小白"
+        ],
+        "title": [
+          "齐侯",
+          "诸侯盟主",
+          "霸主"
+        ],
+        "gender": "男",
+        "description": "春秋五霸之首，齐国第十六任君主，以信义服诸侯，尊王攘夷，九合诸侯，一匡天下。",
+        "family": {
+          "father": "齐僖公",
+          "brother": "公子纠",
+          "杀兄得国": true
+        },
+        "faction": "齐国公室",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "鲁庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬同"
+        ],
+        "title": [
+          "鲁侯"
+        ],
+        "gender": "男",
+        "description": "鲁国第十六任君主，在柯地盟会遭曹沫劫持，后因桓公守信获还汶阳田。",
+        "family": {},
+        "faction": "鲁国公室",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "曹沫",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "曹刿之族？未明言，但常被后世并提；此处单称曹沫"
+        ],
+        "title": [
+          "鲁国将军"
+        ],
+        "gender": "男",
+        "description": "鲁国武士，于柯地盟会上持匕劫齐桓公，索回齐侵鲁之田，被赞为‘后世侠客之祖’。",
+        "family": {},
+        "faction": "鲁国军方",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "王子成父",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "齐国大将",
+          "上卿"
+        ],
+        "gender": "男",
+        "description": "齐桓公核心将领，参与柯盟后续军事行动及伐宋之役，愤慨欲劫鲁侯。",
+        "family": {},
+        "faction": "齐国军方",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "管仲",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "夷吾",
+          "仲父"
+        ],
+        "title": [
+          "齐相",
+          "相国"
+        ],
+        "gender": "男",
+        "description": "齐桓公首席执政大臣，法家先驱，治国理政、识人荐贤之典范；亲荐宁戚。",
+        "family": {},
+        "faction": "齐国文官集团核心",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "宁戚",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "齐国大夫"
+        ],
+        "gender": "男",
+        "description": "卫国野人，牧牛于峱山，以《浩浩白水》歌自荐，经管仲举荐、桓公亲试，拜为大夫，以雄辩说服宋公请盟。",
+        "family": {
+          "state_origin": "卫国"
+        },
+        "faction": "齐国新晋文士集团",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "婧",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "管仲爱妾"
+        ],
+        "gender": "女",
+        "description": "锺离人，通文有智，解《白水》诗喻仕进之志，助管仲识宁戚，是关键文化中介者。",
+        "family": {
+          "master": "管仲"
+        },
+        "faction": "齐国士人家庭附属",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "隰朋",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "齐国大夫"
+        ],
+        "gender": "男",
+        "description": "齐桓公重臣，伐宋时随军，谏止斩宁戚，称其‘见势不趋，见威不惕’。",
+        "family": {},
+        "faction": "齐国文官集团",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "东郭牙",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "齐国大夫"
+        ],
+        "gender": "男",
+        "description": "齐桓公近臣，参与伐宋军事行动。",
+        "family": {},
+        "faction": "齐国军政集团",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "周釐王",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬胡齐"
+        ],
+        "title": [
+          "周天子"
+        ],
+        "gender": "男",
+        "description": "东周第七位君主，授权齐桓公伐宋，体现‘尊王’政治合法性。",
+        "family": {},
+        "faction": "周王室",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "单蔑",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "单子"
+        ],
+        "title": [
+          "周王室大夫"
+        ],
+        "gender": "男",
+        "description": "周釐王所遣王师统帅，与齐军会伐宋，接受齐桓公转呈宋国贽礼并允其请盟。",
+        "family": {},
+        "faction": "周王室使臣",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "陈宣公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "杵臼"
+        ],
+        "title": [
+          "陈侯"
+        ],
+        "gender": "男",
+        "description": "陈国君主，响应齐桓公号召，率军参与伐宋，为前部。",
+        "family": {},
+        "faction": "陈国公室",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "曹庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "射姑"
+        ],
+        "title": [
+          "曹伯"
+        ],
+        "gender": "男",
+        "description": "曹国君主，与陈宣公一同从征伐宋，为前部。",
+        "family": {},
+        "faction": "曹国公室",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "戴叔皮",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": [
+          "宋国大夫"
+        ],
+        "gender": "男",
+        "description": "宋国谋臣，建议宋公轻慢宁戚以挫其气，失败后‘满面羞惭而退’。",
+        "family": {},
+        "faction": "宋国文官集团",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "寺人貂",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "竖貂"
+        ],
+        "title": [
+          "齐国宦官",
+          "内侍"
+        ],
+        "gender": "男",
+        "description": "齐桓公宠信近侍，质疑仓促封宁戚，主张先访其行迹，反衬桓公识人之决断。",
+        "family": {},
+        "faction": "齐国内廷",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "name": "齐",
+        "ruler": "齐桓公",
+        "capital": "临淄",
+        "description": "春秋强国，姜姓，以鱼盐之利富庶，桓公时期达霸业顶峰。",
+        "status": "诸侯盟主国",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "name": "鲁",
+        "ruler": "鲁庄公",
+        "capital": "曲阜",
+        "description": "周公旦封国，姬姓，重礼乐，柯盟受辱后因桓公守信获益。",
+        "status": "齐之同盟国（经柯盟修复）",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "name": "卫",
+        "ruler": "卫懿公（时在位，文中未提名但宁戚自称卫人）",
+        "capital": "楚丘（时）",
+        "description": "姬姓诸侯国，宁戚国籍，处于‘亡国之余’语境（指州吁、宣公乱政后）。",
+        "status": "人才输出国",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "name": "宋",
+        "ruler": "宋桓公（名御说，文中称‘宋公’；然按《左传》此时为宋闵公，但小说叙事以‘宋公’统称）",
+        "capital": "睢阳",
+        "description": "子姓诸侯国，商朝后裔，因‘不尊王命，不来赴会’遭齐率诸侯问罪。",
+        "status": "被讨伐国→请盟国",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "陈国",
+      "type": "国家",
+      "attributes": {
+        "name": "陈",
+        "ruler": "陈宣公",
+        "capital": "宛丘",
+        "description": "妫姓诸侯国，响应齐桓公伐宋号召，为前部。",
+        "status": "齐之同盟国",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "曹国",
+      "type": "国家",
+      "attributes": {
+        "name": "曹",
+        "ruler": "曹庄公",
+        "capital": "陶丘",
+        "description": "姬姓诸侯国，与陈国同为伐宋前部。",
+        "status": "齐之同盟国",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "name": "周",
+        "ruler": "周釐王",
+        "capital": "洛邑",
+        "description": "天下共主，虽权柄衰微，但‘奉天子之命’仍具政治合法性。",
+        "status": "名义宗主国",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "峱山",
+      "type": "地点",
+      "attributes": {
+        "name": "峱山",
+        "type": "山",
+        "location": "齐国南鄙，鄑邑境内（今山东临淄西南）",
+        "description": "管仲遇宁戚处，宁戚牧牛、叩角而歌之地，标志性人才发现空间。",
+        "significance": "齐国贤才选拔的地理象征，‘牛角歌’文化母题发生地",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "柯",
+      "type": "地点",
+      "attributes": {
+        "name": "柯",
+        "type": "城邑",
+        "location": "齐国西境，近鲁界（今山东阳谷东北）",
+        "description": "齐鲁盟会之地，曹沫劫齐桓公处，史称‘柯之盟’。",
+        "significance": "信义政治的试金石，桓公守约还田的道德高地",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "商邱",
+      "type": "地点",
+      "attributes": {
+        "name": "商邱",
+        "type": "都城",
+        "location": "宋国",
+        "description": "宋国都城，齐军伐宋时集结地（文中‘于商邱取齐’指齐军至宋境商邱一带）。",
+        "significance": "伐宋军事行动的核心地理坐标",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "睢阳",
+      "type": "地点",
+      "attributes": {
+        "name": "睢阳",
+        "type": "都城",
+        "location": "宋国",
+        "description": "宋国实际都城（商邱别称或误写，实为一地；《汉书》称睢阳为梁国都，但春秋宋都确在睢水之阳）。",
+        "significance": "宁戚说宋公的政治舞台，外交博弈中心",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "汶阳",
+      "type": "地点",
+      "attributes": {
+        "name": "汶阳",
+        "type": "田邑",
+        "location": "鲁国北部，汶水之北",
+        "description": "齐国曾侵占的鲁国土地，柯盟后桓公‘尽数交割还鲁’。",
+        "significance": "桓公信义的物质载体，‘不吝一片土’的具象化",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "南鄙",
+      "type": "地点",
+      "attributes": {
+        "name": "南鄙",
+        "type": "边境",
+        "location": "齐国南部边疆",
+        "description": "齐国南部边境地区，设‘邑宰’管理，原侵汶阳田即由此出。",
+        "significance": "齐国行政末梢，体现‘邑宰’基层治理职能",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "公馆",
+      "type": "地点",
+      "attributes": {
+        "name": "公馆",
+        "type": "馆驿",
+        "location": "柯地附近",
+        "description": "桓公为庄公设宴饯行之处，柯盟善后外交空间。",
+        "significance": "盟约落实的礼仪场所",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "柯之盟",
+      "type": "事件",
+      "attributes": {
+        "name": "柯之盟",
+        "time": "周釐王二年之前（约公元前681年）",
+        "location": "柯",
+        "participants": [
+          "齐桓公",
+          "鲁庄公",
+          "曹沫",
+          "王子成父",
+          "管仲"
+        ],
+        "cause": "齐桓公欲主盟诸侯，鲁庄公初不赴会，后被迫参会；曹沫欲雪三战败绩之耻。",
+        "process": "曹沫执匕劫桓公索地，桓公许诺；事后众将愤懑欲劫鲁侯，桓公以‘匹夫约言尚不失信’拒之；次日设宴饯行；命南鄙邑宰归还汶阳田。",
+        "result": "鲁国收回失地；齐桓公确立‘信义’霸主形象；诸侯闻风归附。",
+        "significance": "中国政治史上以信义而非武力实现霸权的经典范式，奠定桓公霸业基石",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "伐宋之役",
+      "type": "事件",
+      "attributes": {
+        "name": "伐宋之役",
+        "time": "周釐王二年春（公元前680年）",
+        "location": [
+          "宋界",
+          "商邱",
+          "睢阳"
+        ],
+        "participants": [
+          "齐桓公",
+          "管仲",
+          "宁戚",
+          "隰朋",
+          "王子成父",
+          "东郭牙",
+          "陈宣公",
+          "曹庄公",
+          "单蔑",
+          "戴叔皮",
+          "宋公"
+        ],
+        "cause": "宋公不尊王命，缺席北杏之会（前事），齐桓公奉周釐王命‘同往问罪’。",
+        "process": "齐遣使告周，请王师；周遣单蔑率师会齐；陈、曹引兵从征为前部；管仲先军至；桓公大军继进；宁戚献‘以德胜’策，单车入宋说降；宋公纳谏请盟，献贽；桓公转呈单子，单子允之；宋修聘于周。",
+        "result": "宋国谢罪请盟，承认齐之盟主地位；周王室权威形式性恢复；齐霸业进一步巩固。",
+        "significance": "‘尊王攘夷’战略的首次成功实践，标志齐桓公由区域霸主升级为天下共主代理人",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "宁戚叩角歌",
+      "type": "事件",
+      "attributes": {
+        "name": "宁戚叩角歌",
+        "time": "伐宋军出发前，齐桓公大军抵峱山时",
+        "location": "峱山",
+        "participants": [
+          "宁戚",
+          "管仲",
+          "桓公"
+        ],
+        "cause": "宁戚怀才不遇，欲自荐于齐桓公。",
+        "process": "宁戚牧牛时叩牛角而歌《南山灿》；管仲初遇不解，婧释《白水》诗；管仲召见，授书；三日后桓公至，宁戚复歌，桓公异之，召问，慷慨陈词，几被斩，终得拜大夫。",
+        "result": "宁戚获拜齐国大夫，参与国政；管仲荐贤机制成功验证。",
+        "significance": "中国古代‘布衣干政’典范，士人主动求仕的文化符号，‘侠客之祖’精神延伸",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "宁戚说宋",
+      "type": "事件",
+      "attributes": {
+        "name": "宁戚说宋",
+        "time": "伐宋之役期间，齐军驻界上时",
+        "location": "睢阳",
+        "participants": [
+          "宁戚",
+          "宋公",
+          "戴叔皮"
+        ],
+        "cause": "齐军压境，宋国危殆；宁戚主张‘以德胜’，自愿出使。",
+        "process": "宁戚单车入宋；宋公怠慢，宁戚长叹‘危哉乎宋国’；引周公典故讽其骄矜；析天下大势与宋之危局；劝以束脯为贽请盟；宋公悦而遣使随宁戚返齐。",
+        "result": "宋国谢罪请盟；避免兵戈；齐桓公不战而屈人之兵。",
+        "significance": "中国古代外交辞令巅峰之作，‘三寸之舌，强于百万之师’的实证",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "相国",
+      "type": "官职",
+      "attributes": {
+        "name": "相国",
+        "rank": "上卿（最高文官）",
+        "duties": "总领国政，辅佐君主，选贤与能，制定国策",
+        "holder": "管仲",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "大夫",
+        "rank": "卿大夫（中高级贵族官职）",
+        "duties": "参议国政，出使外交，统军作战，治理采邑",
+        "holder": [
+          "宁戚",
+          "隰朋",
+          "东郭牙",
+          "戴叔皮",
+          "单蔑"
+        ],
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "邑宰",
+      "type": "官职",
+      "attributes": {
+        "name": "邑宰",
+        "rank": "地方长官（相当于县长）",
+        "duties": "管理边境城邑，征收赋税，执行中央政令，处置田土交割",
+        "holder": "齐国南鄙某邑宰（未具名）",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "寺人",
+      "type": "官职",
+      "attributes": {
+        "name": "寺人",
+        "rank": "内廷近侍（宦官）",
+        "duties": "侍奉君主起居，传达诏命，参与机密",
+        "holder": "寺人貂",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "白玉十珏",
+      "type": "物品",
+      "attributes": {
+        "name": "白玉十珏",
+        "type": "礼器/贽礼",
+        "description": "宋国向齐桓公及周王室致歉请盟所献玉器，‘珏’为双玉合在一起的单位。",
+        "owner": "宋国",
+        "significance": "诸侯间政治和解的物质凭证，体现‘厚往薄来’的邦交原则",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "黄金千镒",
+      "type": "物品",
+      "attributes": {
+        "name": "黄金千镒",
+        "type": "货币/贽礼",
+        "description": "宋国所献黄金，一镒约20两，千镒为巨额财富，用以示诚。",
+        "owner": "宋国",
+        "significance": "经济实力的外交投射，换取政治安全",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "束脯",
+      "type": "物品",
+      "attributes": {
+        "name": "束脯",
+        "type": "贽礼",
+        "description": "一束干肉，古代士人初见尊长所执最简朴贽礼，宁戚建议宋公用此示谦卑。",
+        "owner": "宋国（拟献）",
+        "significance": "以礼制简朴对抗权力傲慢，凸显‘德胜’思想精髓",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "name": "牛角",
+      "type": "物品",
+      "attributes": {
+        "name": "牛角",
+        "type": "乐器/道具",
+        "description": "宁戚叩击以歌的牧牛工具，后成为寒士发声的象征物。",
+        "owner": "宁戚",
+        "significance": "底层知识分子的文化武器，‘叩角’成为主动争取话语权的意象",
+        "first_chapter": 18,
+        "chapter": 18
+      },
+      "chapter": 18
+    }
+  ],
+  "relations": [
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "管仲",
+      "attributes": {
+        "time": "周釐王二年",
+        "description": "桓公拜管仲为相，委以国政",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "宁戚",
+      "attributes": {
+        "time": "周釐王二年春",
+        "description": "桓公于灯烛下拜宁戚为大夫",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "隰朋",
+      "attributes": {
+        "time": "伐宋之役",
+        "description": "隰朋为桓公近臣，谏止斩宁戚",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "王子成父",
+      "attributes": {
+        "time": "柯之盟后",
+        "description": "成父愤愤不平，请劫鲁侯",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "东郭牙",
+      "attributes": {
+        "time": "伐宋之役",
+        "description": "东郭牙随桓公统领大军",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "齐桓公",
+      "relation": "君臣",
+      "tail": "寺人貂",
+      "attributes": {
+        "time": "宁戚拜官夜",
+        "description": "貂为内侍，进言访宁戚于卫",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "管仲",
+      "relation": "辅佐",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "长期",
+        "description": "管仲为桓公成就霸业之总设计师",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "管仲",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "桓公即位后",
+        "description": "任齐相，总揽国政",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "宁戚",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "周釐王二年春",
+        "description": "拜为大夫，与管仲同参国政",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "宁戚",
+      "relation": "辅佐",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "伐宋之役",
+        "description": "献策、说宋，助桓公不战而屈人之兵",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "宁戚",
+      "relation": "出生于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "早年",
+        "description": "自称‘卫之野人’",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "宁戚",
+      "relation": "居住于",
+      "tail": "峱山",
+      "attributes": {
+        "time": "遇管仲前",
+        "description": "牧牛于此",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "宁戚",
+      "relation": "参与",
+      "tail": "宁戚叩角歌",
+      "attributes": {
+        "time": "伐宋军出发前",
+        "description": "主动以歌自荐",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "宁戚",
+      "relation": "参与",
+      "tail": "宁戚说宋",
+      "attributes": {
+        "time": "伐宋之役期间",
+        "description": "单车入宋，成功游说",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "管仲",
+      "relation": "推荐",
+      "tail": "宁戚",
+      "attributes": {
+        "time": "峱山初遇后",
+        "description": "作书缄荐于桓公",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "婧",
+      "relation": "辅佐",
+      "tail": "管仲",
+      "attributes": {
+        "time": "峱山遇宁戚时",
+        "description": "解《白水》诗，助管仲识才",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "婧",
+      "relation": "属于",
+      "tail": "管仲",
+      "attributes": {
+        "time": "长期",
+        "description": "为管仲爱妾",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "王子成父",
+      "relation": "参与",
+      "tail": "柯之盟",
+      "attributes": {
+        "time": "柯盟后",
+        "description": "愤愤不平，请劫鲁侯",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "王子成父",
+      "relation": "参与",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "周釐王二年春",
+        "description": "随桓公统领大军",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "隰朋",
+      "relation": "参与",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "周釐王二年春",
+        "description": "随桓公统领大军",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "东郭牙",
+      "relation": "参与",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "周釐王二年春",
+        "description": "随桓公统领大军",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "陈宣公",
+      "relation": "同盟",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "伐宋之役",
+        "description": "引兵从征，为前部",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "曹庄公",
+      "relation": "同盟",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "伐宋之役",
+        "description": "引兵从征，为前部",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "单蔑",
+      "relation": "代表",
+      "tail": "周釐王",
+      "attributes": {
+        "time": "伐宋之役",
+        "description": "率王师会齐伐宋",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "单蔑",
+      "relation": "参与",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "伐宋之役",
+        "description": "与齐军会师，接受贽礼，允宋请盟",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "戴叔皮",
+      "relation": "辅佐",
+      "tail": "宋公",
+      "attributes": {
+        "time": "宁戚说宋时",
+        "description": "为宋公谋臣，献计轻慢宁戚",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "戴叔皮",
+      "relation": "敌对",
+      "tail": "宁戚",
+      "attributes": {
+        "time": "宁戚说宋时",
+        "description": "设计擒囚，失败后羞惭而退",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "鲁庄公",
+      "relation": "参与",
+      "tail": "柯之盟",
+      "attributes": {
+        "time": "柯盟时",
+        "description": "被曹沫劫持，后获还田",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "曹沫",
+      "relation": "参与",
+      "tail": "柯之盟",
+      "attributes": {
+        "time": "柯盟时",
+        "description": "执匕劫桓公，索还汶阳田",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "曹沫",
+      "relation": "导致",
+      "tail": "柯之盟",
+      "attributes": {
+        "time": "柯盟时",
+        "description": "其劫持行为直接触发盟约重订与桓公守信之举",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "齐国",
+      "relation": "发生于",
+      "tail": "峱山",
+      "attributes": {
+        "time": "伐宋前",
+        "description": "管仲遇宁戚之地",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "齐国",
+      "relation": "发生于",
+      "tail": "柯",
+      "attributes": {
+        "time": "柯盟时",
+        "description": "齐鲁盟会及劫持事件发生地",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "齐国",
+      "relation": "发生于",
+      "tail": "商邱",
+      "attributes": {
+        "time": "伐宋之役",
+        "description": "齐军伐宋之集结与取齐地",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "宋国",
+      "relation": "发生于",
+      "tail": "睢阳",
+      "attributes": {
+        "time": "宁戚说宋时",
+        "description": "外交谈判发生地",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "宋国",
+      "relation": "发生于",
+      "tail": "商邱",
+      "attributes": {
+        "time": "伐宋之役",
+        "description": "宋国都城，军事目标",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "鲁国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "长期",
+        "description": "姬姓封国，周之藩屏",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "齐国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "长期",
+        "description": "姜姓封国，奉天子之命行事",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "陈国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "长期",
+        "description": "妫姓封国",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "曹国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "长期",
+        "description": "姬姓封国",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "卫国",
+      "relation": "属于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "长期",
+        "description": "姬姓封国",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "柯之盟",
+      "relation": "导致",
+      "tail": "诸侯服齐",
+      "attributes": {
+        "time": "柯盟后",
+        "description": "卫、曹二国闻风谢罪请盟",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "伐宋之役",
+      "relation": "导致",
+      "tail": "宋国请盟",
+      "attributes": {
+        "time": "伐宋后",
+        "description": "宋公遣使，献贽，修聘于周",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "宁戚叩角歌",
+      "relation": "引发",
+      "tail": "宁戚拜大夫",
+      "attributes": {
+        "time": "歌后数日",
+        "description": "直接促成桓公破格擢升",
+        "chapter": 18
+      },
+      "chapter": 18
+    },
+    {
+      "head": "宁戚说宋",
+      "relation": "导致",
+      "tail": "伐宋之役结束",
+      "attributes": {
+        "time": "说宋成功后",
+        "description": "兵不血刃，宋国谢罪",
+        "chapter": 18
+      },
+      "chapter": 18
+    }
+  ]
+}

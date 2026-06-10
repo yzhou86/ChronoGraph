@@ -1,0 +1,640 @@
+{
+  "chapter": 34,
+  "chapter_name": "第三十四回",
+  "entities": [
+    {
+      "name": "重耳",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "公子重耳",
+          "晋文公（后称）"
+        ],
+        "title": "公子（晋国宗室）",
+        "gender": "男",
+        "description": "晋献公之子，晋国流亡公子，后为春秋五霸之一晋文公；此时正流亡齐国，沉溺安逸，被狐偃等人设计强行护送离齐以图复国大业。",
+        "family": {
+          "father": "晋献公",
+          "mother": "狐姬（已故）",
+          "spouse": "齐姜"
+        },
+        "faction": "晋国公子党（流亡集团）",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "齐姜",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姜氏",
+          "齐女姜氏"
+        ],
+        "title": "齐国公主，重耳夫人",
+        "gender": "女",
+        "description": "齐桓公之女，嫁与流亡公子重耳为妻；深明大义，助夫成志，忍痛割爱支持其离齐返晋，作词寄情，泪别于宫中。",
+        "family": {
+          "spouse": "重耳",
+          "father": "齐桓公"
+        },
+        "faction": "齐国宗室",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "狐偃",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "子犯"
+        ],
+        "title": "大夫、谋臣",
+        "gender": "男",
+        "description": "重耳舅父，晋国世族狐氏之后，流亡集团核心谋主；智勇兼备，深谋远虑，主导‘醉载出齐’之策，以非常手段促重耳弃安逸而赴大业。",
+        "family": {
+          "nephew": "重耳",
+          "sister": "狐姬（重耳生母）"
+        },
+        "faction": "重耳流亡集团",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "魏犨",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "魏武子"
+        ],
+        "title": "武士、车右",
+        "gender": "男",
+        "description": "晋国猛将，重耳心腹死士；力能扛鼎，忠勇刚烈，参与抬衾劫车、护卫夜行，后执戈侍卫时被重耳夺戈欲刺。",
+        "family": {},
+        "faction": "重耳流亡集团",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "颠颉",
+      "type": "人物",
+      "attributes": {
+        "title": "武士、从者",
+        "gender": "男",
+        "description": "重耳流亡亲信，与魏犨同为狐偃所召入宫执行密令，参与抬运重耳离宫行动。",
+        "family": {},
+        "faction": "重耳流亡集团",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "赵衰",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "赵成子"
+        ],
+        "title": "大夫、谋臣",
+        "gender": "男",
+        "description": "晋国贤臣，重耳重要辅佐者；此时已在齐境外接应，与狐偃等合兵一处，构成流亡集团战略支点。",
+        "family": {},
+        "faction": "重耳流亡集团",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "齐桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "公子小白"
+        ],
+        "title": "齐侯、霸主",
+        "gender": "男",
+        "description": "春秋首霸，齐国君主；收留并厚待重耳七年，赐以宗女齐姜为妻，提供政治庇护。",
+        "family": {
+          "daughter": "齐姜"
+        },
+        "faction": "齐国",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "晋献公",
+      "type": "人物",
+      "attributes": {
+        "title": "晋侯",
+        "gender": "男",
+        "description": "重耳之父，晋国第19任国君；因骊姬之乱迫害诸子，致重耳出奔，是重耳流亡的直接起因。",
+        "family": {
+          "son": "重耳"
+        },
+        "faction": "晋国公室（已故）",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "name": "齐",
+        "ruler": "齐桓公",
+        "capital": "临淄",
+        "description": "春秋强国，东方霸主，经济富庶、军力强盛；为重耳提供七年流亡庇护地。",
+        "status": "霸主国、强国",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "晋国",
+      "type": "国家",
+      "attributes": {
+        "name": "晋",
+        "ruler": "晋惠公（夷吾）/ 晋怀公（圉）（此时在位）",
+        "capital": "绛（今山西翼城东南）",
+        "description": "中原大国，军事强盛，政局动荡；重耳流亡目标国，其合法继承权遭篡夺，亟待归国夺位。",
+        "status": "内乱国、潜在霸主国",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "齐城",
+      "type": "地点",
+      "attributes": {
+        "name": "齐城",
+        "type": "都城",
+        "location": "齐国境内，即临淄",
+        "description": "齐国都城，重耳流亡居所所在地；事件‘醉载出齐’的发生起点。",
+        "significance": "流亡转折地：重耳在此由安逸转向复国征程的物理与心理分界点",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "临淄",
+      "type": "地点",
+      "attributes": {
+        "name": "临淄",
+        "type": "都城",
+        "location": "齐国核心地带（今山东淄博临淄区）",
+        "description": "齐国政治、经济、文化中心，春秋时期最大都市之一。",
+        "significance": "齐国霸权象征，重耳流亡生活七年之地",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "醉载出齐",
+      "type": "事件",
+      "attributes": {
+        "name": "醉载出齐",
+        "time": "公元前644年左右（重耳流亡齐国第七年，具体年份依《左传》推定）",
+        "location": "齐城（临淄）宫中及城郊",
+        "participants": [
+          "重耳",
+          "齐姜",
+          "狐偃",
+          "魏犨",
+          "颠颉",
+          "赵衰（接应）"
+        ],
+        "cause": "重耳沉溺齐国安逸生活，不愿继续流亡复国；狐偃等恐其志气消磨、错失时机，决意强行促行。",
+        "process": "狐偃察重耳醉态，密召魏犨、颠颉入宫，覆衾连席抬出；以厚褥安顿车上，连夜驱驰五六十里；黎明重耳醒觉，怒斥狐偃，夺魏犨戈欲刺。",
+        "result": "重耳被迫离开齐国，流亡路线重启；与赵衰会合，开启赴宋、楚、秦之旅，最终返晋即位。",
+        "significance": "重耳人生关键转折点，标志其从被动避祸转向主动争国；体现狐偃‘大义灭亲式’辅佐智慧，奠定晋文公霸业基石",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "公子",
+      "type": "官职",
+      "attributes": {
+        "name": "公子",
+        "rank": "宗室爵位（非实职，但具政治身份）",
+        "duties": "代表公室血脉，有继位资格；需修德习政，备国用",
+        "holder": "重耳",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "大夫",
+        "rank": "卿大夫（上大夫/中大夫等级）",
+        "duties": "参议国政、领邑治民、统军出征、辅佐君主或公子",
+        "holder": [
+          "狐偃",
+          "赵衰"
+        ],
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "武士",
+      "type": "官职",
+      "attributes": {
+        "name": "武士",
+        "rank": "低级武职（士阶层）",
+        "duties": "近身护卫、执戈从征、执行特殊使命",
+        "holder": [
+          "魏犨",
+          "颠颉"
+        ],
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "衾",
+      "type": "物品",
+      "attributes": {
+        "name": "衾",
+        "type": "寝具",
+        "description": "古代覆盖身体的厚被，此处为齐姜所用之物，覆于醉卧重耳身上，成为转移行动的关键掩护工具。",
+        "owner": "齐姜",
+        "significance": "情感载体（齐姜温柔守护）与行动媒介（遮蔽身形、便于抬运），象征‘柔情成全大义’",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "戈",
+      "type": "物品",
+      "attributes": {
+        "name": "戈",
+        "type": "兵器",
+        "description": "商周至春秋主流长柄格斗兵器，横刃可勾啄，魏犨所执侍卫用戈。",
+        "owner": "魏犨",
+        "significance": "冲突爆发物：重耳夺戈刺狐偃，直观呈现其愤怒与失控，亦反衬狐偃甘冒生命风险的忠诚与担当",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "name": "小车二乘",
+      "type": "物品",
+      "attributes": {
+        "name": "小车二乘",
+        "type": "交通工具",
+        "description": "两辆轻便马车，用于夜间秘密转移重耳；‘乘’为古代车辆单位，一乘含车、马、甲士。",
+        "owner": "重耳流亡集团（临时征用）",
+        "significance": "流亡执行力的物质基础，体现狐偃团队周密组织能力",
+        "first_chapter": 34,
+        "chapter": 34
+      },
+      "chapter": 34
+    }
+  ],
+  "relations": [
+    {
+      "head": "重耳",
+      "relation": "夫妻",
+      "tail": "齐姜",
+      "attributes": {
+        "time": "流亡齐国期间",
+        "description": "政治联姻，亦含真情；齐姜助夫离齐，作词泣别",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "重耳",
+      "relation": "父子",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "前672年—前651年",
+        "description": "重耳为晋献公与狐姬所生嫡子",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "齐姜",
+      "relation": "父女",
+      "tail": "齐桓公",
+      "attributes": {
+        "time": "不详",
+        "description": "齐桓公嫁女重耳，示恩宠与结盟意图",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "狐偃",
+      "relation": "舅甥",
+      "tail": "重耳",
+      "attributes": {
+        "time": "自幼至流亡全程",
+        "description": "狐偃为重耳母舅，终身辅佐，称‘子犯’",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "狐偃",
+      "relation": "辅佐",
+      "tail": "重耳",
+      "attributes": {
+        "time": "流亡十九年全程",
+        "description": "主导战略、策划行动、谏言匡正，为第一谋主",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "魏犨",
+      "relation": "辅佐",
+      "tail": "重耳",
+      "attributes": {
+        "time": "流亡期",
+        "description": "武力护卫核心，忠勇无贰",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "颠颉",
+      "relation": "辅佐",
+      "tail": "重耳",
+      "attributes": {
+        "time": "流亡期",
+        "description": "执行机密任务，属亲信武士集团",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "赵衰",
+      "relation": "辅佐",
+      "tail": "重耳",
+      "attributes": {
+        "time": "流亡期",
+        "description": "谋略副手，与狐偃并称‘狐赵’，后为晋国执政",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "重耳",
+      "relation": "任职于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "流亡七年",
+        "description": "受齐桓公庇护，居齐为客，非正式任职，但享有公子礼遇",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "狐偃",
+      "relation": "任职于",
+      "tail": "重耳流亡集团",
+      "attributes": {
+        "time": "流亡全程",
+        "description": "实际首席执政与军师",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "魏犨",
+      "relation": "任职于",
+      "tail": "重耳流亡集团",
+      "attributes": {
+        "time": "流亡全程",
+        "description": "车右、护卫长",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "齐城",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "始终",
+        "description": "齐国都城",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "临淄",
+      "relation": "属于",
+      "tail": "齐国",
+      "attributes": {
+        "time": "始终",
+        "description": "齐国都城，即齐城",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "重耳",
+      "relation": "出生于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "约前697年",
+        "description": "生于晋都绛",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "重耳",
+      "relation": "居住于",
+      "tail": "齐城",
+      "attributes": {
+        "time": "流亡第七年",
+        "description": "在齐桓公安排下居于宫室",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "齐姜",
+      "relation": "居住于",
+      "tail": "齐城",
+      "attributes": {
+        "time": "始终",
+        "description": "齐国公主，居于王宫",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "醉载出齐",
+      "relation": "发生于",
+      "tail": "齐城",
+      "attributes": {
+        "time": "公元前644年左右",
+        "description": "始于宫中醉卧，终于城郊登车",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "醉载出齐",
+      "relation": "参与",
+      "tail": "重耳",
+      "attributes": {
+        "time": "事件全程",
+        "description": "虽被动，但为事件核心当事人",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "醉载出齐",
+      "relation": "参与",
+      "tail": "齐姜",
+      "attributes": {
+        "time": "事前",
+        "description": "知情默许，覆衾送别，情感支持",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "醉载出齐",
+      "relation": "参与",
+      "tail": "狐偃",
+      "attributes": {
+        "time": "全程主导",
+        "description": "策划、指挥、辞别、承怒",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "醉载出齐",
+      "relation": "参与",
+      "tail": "魏犨",
+      "attributes": {
+        "time": "行动阶段",
+        "description": "入宫抬运、执戈护卫、被夺戈",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "醉载出齐",
+      "relation": "参与",
+      "tail": "颠颉",
+      "attributes": {
+        "time": "行动阶段",
+        "description": "入宫协同抬运",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "醉载出齐",
+      "relation": "参与",
+      "tail": "赵衰",
+      "attributes": {
+        "time": "接应阶段",
+        "description": "于城外预定地点合兵，保障后续行程",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "醉载出齐",
+      "relation": "导致",
+      "tail": "重耳离齐",
+      "attributes": {
+        "time": "即时",
+        "description": "直接结果",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "醉载出齐",
+      "relation": "引发",
+      "tail": "重耳怒斥狐偃",
+      "attributes": {
+        "time": "黎明车中",
+        "description": "重耳醒后情绪爆发",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "重耳",
+      "relation": "敌对",
+      "tail": "狐偃",
+      "attributes": {
+        "time": "黎明初醒时",
+        "description": "短暂激烈冲突，夺戈欲刺，后释然",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "重耳",
+      "relation": "朋友",
+      "tail": "狐偃",
+      "attributes": {
+        "time": "长期",
+        "description": "实为亦师亦友亦亲的复合关系，怒后仍倚重",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "狐偃",
+      "relation": "冤杀",
+      "tail": "无（未遂）",
+      "attributes": {
+        "time": "黎明车中",
+        "description": "重耳夺戈刺之，狐偃未伤，故为未遂冤杀意图",
+        "chapter": 34
+      },
+      "chapter": 34
+    },
+    {
+      "head": "重耳",
+      "relation": "流放",
+      "tail": "齐国",
+      "attributes": {
+        "time": "事件后",
+        "description": "非齐国主动流放，而是狐偃集团‘代为流放’以促其志，属策略性脱离",
+        "chapter": 34
+      },
+      "chapter": 34
+    }
+  ]
+}

@@ -1,0 +1,2361 @@
+{
+  "chapter": 11,
+  "chapter_name": "第十一回",
+  "entities": [
+    {
+      "name": "公子游",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "宋国使臣",
+        "gender": "male",
+        "description": "宋庄公派遣出使齐国的公子，传达伐郑请求",
+        "family": "",
+        "faction": "宋齐同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "齐僖公",
+      "type": "人物",
+      "attributes": {
+        "alias": "吕禄甫",
+        "title": "齐国君主",
+        "gender": "male",
+        "description": "齐国第十三任国君，齐襄公之父，卒于周桓王二十二年冬",
+        "family": "父：齐前庄公；子：诸儿（齐襄公）、无知；弟：夷仲年",
+        "faction": "宋齐同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "郑突",
+      "type": "人物",
+      "attributes": {
+        "alias": "郑厉公",
+        "title": "郑国君主",
+        "gender": "male",
+        "description": "郑庄公之子，逐兄郑昭公（忽）自立，后复位，时称郑厉公",
+        "family": "父：郑庄公；兄：郑昭公（忽）",
+        "faction": "鲁郑同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "郑昭公",
+      "type": "人物",
+      "attributes": {
+        "alias": "姬忽",
+        "title": "",
+        "gender": "male",
+        "description": "郑庄公长子，初立为君，被弟郑突驱逐",
+        "family": "父：郑庄公；弟：郑突（郑厉公）",
+        "faction": "",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "宋公",
+      "type": "人物",
+      "attributes": {
+        "alias": "宋庄公",
+        "title": "宋国君主",
+        "gender": "male",
+        "description": "宋国第十七任国主，与郑厉公有深仇，主导伐郑、助齐攻纪",
+        "family": "",
+        "faction": "宋齐同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "鲁桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": "姬允",
+        "title": "鲁国君主",
+        "gender": "male",
+        "description": "鲁国第十五任国君，与郑厉公结盟救纪，主持谷邱之盟",
+        "family": "",
+        "faction": "鲁郑同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "郑厉公",
+      "type": "人物",
+      "attributes": {
+        "alias": "姬突",
+        "title": "郑国君主",
+        "gender": "male",
+        "description": "即郑突，复位后谥号‘厉’，与鲁桓公协同救纪，后修武父之盟",
+        "family": "父：郑庄公；兄：郑昭公（忽）",
+        "faction": "鲁郑同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "纪侯",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "纪国君主",
+        "gender": "male",
+        "description": "纪国末代君主，遭齐国世仇围攻，向鲁、郑求援",
+        "family": "弟：嬴季",
+        "faction": "",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "嬴季",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "纪国将领",
+        "gender": "male",
+        "description": "纪侯之弟，率军出城助鲁郑联军击齐",
+        "family": "兄：纪侯",
+        "faction": "",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "公子溺",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国将领",
+        "gender": "male",
+        "description": "鲁桓公之子，率车战迎击齐将彭生",
+        "family": "父：鲁桓公",
+        "faction": "鲁郑同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "公子彭生",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国将领",
+        "gender": "male",
+        "description": "齐僖公麾下猛将，万夫不当，交战中箭几死",
+        "family": "",
+        "faction": "宋齐同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "秦子",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国将领",
+        "gender": "male",
+        "description": "与梁子合力助公子溺对抗彭生",
+        "family": "",
+        "faction": "鲁郑同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "梁子",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "鲁国将领",
+        "gender": "male",
+        "description": "与秦子并力架隔彭生",
+        "family": "",
+        "faction": "鲁郑同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "原繁",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "郑国将领",
+        "gender": "male",
+        "description": "郑厉公部将，引檀伯等直冲齐侯老营",
+        "family": "",
+        "faction": "鲁郑同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "檀伯",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "郑国将领",
+        "gender": "male",
+        "description": "随原繁冲锋齐营；后接任栎地守将",
+        "family": "",
+        "faction": "鲁郑同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "华督",
+      "type": "人物",
+      "attributes": {
+        "alias": "戴督",
+        "title": "宋国太宰",
+        "gender": "male",
+        "description": "宋国执政重臣，主张助齐攻纪",
+        "family": "",
+        "faction": "宋齐同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "南宫长万",
+      "type": "人物",
+      "attributes": {
+        "alias": "南宫万",
+        "title": "宋国将领",
+        "gender": "male",
+        "description": "主动请缨助齐攻纪，率兵车二百乘",
+        "family": "",
+        "faction": "宋齐同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "猛获",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "宋国先锋",
+        "gender": "male",
+        "description": "南宫长万副将，为宋军先锋",
+        "family": "",
+        "faction": "宋齐同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "齐襄公",
+      "type": "人物",
+      "attributes": {
+        "alias": "诸儿",
+        "title": "齐国君主",
+        "gender": "male",
+        "description": "齐僖公之子，继位后誓灭纪国，承父遗命",
+        "family": "父：齐僖公；叔：夷仲年；堂弟：无知",
+        "faction": "宋齐同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "夷仲年",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国大夫",
+        "gender": "male",
+        "description": "齐僖公同母弟，早逝，其子无知受僖公托付",
+        "family": "兄：齐僖公；子：无知",
+        "faction": "",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "无知",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国公子",
+        "gender": "male",
+        "description": "夷仲年之子，受齐僖公临终托付，礼秩如嫡子",
+        "family": "父：夷仲年；伯：齐僖公",
+        "faction": "",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "卫惠公",
+      "type": "人物",
+      "attributes": {
+        "alias": "姬朔",
+        "title": "卫国君主",
+        "gender": "male",
+        "description": "卫宣公之子，丧中即位，遣兵助齐攻纪",
+        "family": "父：卫宣公",
+        "faction": "宋齐同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "卫宣公",
+      "type": "人物",
+      "attributes": {
+        "alias": "姬晋",
+        "title": "卫国君主",
+        "gender": "male",
+        "description": "卫国第十五任君主，卒于卫惠公即位前",
+        "family": "子：卫惠公（姬朔）",
+        "faction": "",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "燕伯",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "燕国君主",
+        "gender": "male",
+        "description": "惧齐吞并而修好，亲率兵会齐，后因鲁桓公斥责而溃逃",
+        "family": "",
+        "faction": "宋齐同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "祭足",
+      "type": "人物",
+      "attributes": {
+        "alias": "祭仲",
+        "title": "郑国上卿",
+        "gender": "male",
+        "description": "郑国重臣，劝郑厉公避战保国，后遭厉公忌惮",
+        "family": "",
+        "faction": "鲁郑同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "子元",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "郑国大夫",
+        "gender": "male",
+        "description": "原郑国守栎大夫，已卒，由檀伯继任",
+        "family": "",
+        "faction": "鲁郑同盟",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "name": "宋",
+        "ruler": "宋庄公",
+        "capital": "商丘",
+        "description": "周代诸侯国，子姓，始封君微子启，地处中原，与郑世仇",
+        "status": "存续",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "name": "齐",
+        "ruler": "齐僖公",
+        "capital": "临淄",
+        "description": "姜姓诸侯国，周代重要强国，与纪国有八世血仇",
+        "status": "存续",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "name": "鲁",
+        "ruler": "鲁桓公",
+        "capital": "曲阜",
+        "description": "姬姓诸侯国，周公旦封地，重视礼法与姻亲关系",
+        "status": "存续",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "郑国",
+      "type": "国家",
+      "attributes": {
+        "name": "郑",
+        "ruler": "郑厉公",
+        "capital": "新郑",
+        "description": "姬姓诸侯国，郑庄公后分裂内乱，厉公与昭公争位",
+        "status": "存续",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "纪国",
+      "type": "国家",
+      "attributes": {
+        "name": "纪",
+        "ruler": "纪侯",
+        "capital": "纪城",
+        "description": "姜姓诸侯国，与齐为世仇，因谮哀公于周致其被烹，濒临灭亡",
+        "status": "危亡",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "name": "卫",
+        "ruler": "卫惠公",
+        "capital": "楚丘",
+        "description": "姬姓诸侯国，卫宣公卒后惠公即位，仓促遣兵助齐",
+        "status": "存续",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "燕国",
+      "type": "国家",
+      "attributes": {
+        "name": "燕",
+        "ruler": "燕伯",
+        "capital": "蓟",
+        "description": "姬姓诸侯国，远在北疆，惧齐而附之",
+        "status": "存续",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "蔡国",
+      "type": "国家",
+      "attributes": {
+        "name": "蔡",
+        "ruler": "蔡侯",
+        "capital": "上蔡",
+        "description": "姬姓诸侯国，受宋庄公贿赂参与伐郑",
+        "status": "存续",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "陈国",
+      "type": "国家",
+      "attributes": {
+        "name": "陈",
+        "ruler": "陈侯",
+        "capital": "宛丘",
+        "description": "妫姓诸侯国，受宋庄公贿赂参与伐郑",
+        "status": "存续",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "纪城",
+      "type": "地点",
+      "attributes": {
+        "name": "纪城",
+        "type": "capital",
+        "location": "山东寿光南",
+        "description": "纪国都城，被齐、卫、燕三国围困，后得鲁郑解围",
+        "significance": "纪国政治中心，齐世仇象征",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "渠门",
+      "type": "地点",
+      "attributes": {
+        "name": "渠门",
+        "type": "citygate",
+        "location": "郑国都城外郭",
+        "description": "郑国东郊重要城门，被宋军火攻攻破",
+        "significance": "郑国防御关键节点，陷落标志宋军深入",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "大逵",
+      "type": "地点",
+      "attributes": {
+        "name": "大逵",
+        "type": "road",
+        "location": "郑国都城内主干道",
+        "description": "通向宗庙的宽阔大道，宋军由此直抵太宫",
+        "significance": "象征王权与宗法空间",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "太宫",
+      "type": "地点",
+      "attributes": {
+        "name": "太宫",
+        "type": "palace",
+        "location": "郑国都城内",
+        "description": "郑国宗庙所在，宋军至此掠取椽木",
+        "significance": "国家神圣核心，遭亵渎激化郑国屈辱感",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "卢门",
+      "type": "地点",
+      "attributes": {
+        "name": "卢门",
+        "type": "citygate",
+        "location": "宋国都城商丘",
+        "description": "宋国城门，以郑国太宫椽木重建以辱郑",
+        "significance": "政治羞辱符号，体现宋郑世仇",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "栎",
+      "type": "地点",
+      "attributes": {
+        "name": "栎",
+        "type": "city",
+        "location": "河南禹州",
+        "description": "郑国重镇，原为子元守地，后由檀伯接任",
+        "significance": "郑国军事要塞与权力支点",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "谷邱",
+      "type": "地点",
+      "attributes": {
+        "name": "谷邱",
+        "type": "meeting_place",
+        "location": "宋鲁边境",
+        "description": "宋、鲁、燕三国盟会之地",
+        "significance": "同盟缔结地，后被鲁桓公指为‘口血未干’之证",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "武父",
+      "type": "地点",
+      "attributes": {
+        "name": "武父",
+        "type": "meeting_place",
+        "location": "郑国境内",
+        "description": "鲁郑重修盟约之地",
+        "significance": "鲁郑同盟再确认地标",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "东郊",
+      "type": "地点",
+      "attributes": {
+        "name": "东郊",
+        "type": "suburb",
+        "location": "郑国都城以东",
+        "description": "宋军大掠区域",
+        "significance": "战争破坏前沿，暴露郑国防御薄弱",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "齐僖公伐纪之战",
+      "type": "事件",
+      "attributes": {
+        "name": "齐僖公伐纪之战",
+        "time": "周桓王二十二年",
+        "location": "纪城",
+        "participants": [
+          "齐僖公",
+          "卫惠公",
+          "燕伯",
+          "纪侯",
+          "鲁桓公",
+          "郑厉公",
+          "嬴季"
+        ],
+        "cause": "齐先祖哀公被纪谮于周而烹，八世积怨",
+        "process": "齐约卫、燕围纪；纪告急于鲁；鲁郑合兵救纪；六国混战；宋军来援但遭鲁郑反冲击溃",
+        "result": "齐军大败，彭生中箭几死；纪国暂保；齐僖公愤恚成疾而卒",
+        "significance": "暴露齐国战略冒进；促成鲁郑同盟固化；加速齐国内政更迭（襄公立）；胡曾诗评为‘令人千载笑齐侯’",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "宋伐郑之役",
+      "type": "event",
+      "attributes": {
+        "name": "宋伐郑之役",
+        "time": "周桓王二十二年（齐僖公卒后）",
+        "location": "郑国东郊、渠门、大逵、太宫",
+        "participants": [
+          "宋庄公",
+          "猛获",
+          "郑厉公",
+          "祭足"
+        ],
+        "cause": "宋庄公恨郑入骨，且收郑赂金玉后反遭其辱",
+        "process": "宋贿齐蔡卫陈四国共伐郑；郑祭足主和，闭城不战；宋军大掠东郊，火攻破渠门，直入太宫掠椽",
+        "result": "宋军得胜而归，以郑椽建卢门；郑厉公郁郁不乐，萌杀祭足之意",
+        "significance": "凸显祭足务实外交与郑厉公权欲矛盾；成为郑国内乱伏笔",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "谷邱之盟",
+      "type": "事件",
+      "attributes": {
+        "name": "谷邱之盟",
+        "time": "此前年份（未具名，当在周桓王二十年前后）",
+        "location": "谷邱",
+        "participants": [
+          "宋庄公",
+          "鲁桓公",
+          "燕伯"
+        ],
+        "cause": "维系宋鲁燕三方政治互信",
+        "process": "三国歃血为盟",
+        "result": "盟约成立",
+        "significance": "被鲁桓公斥为‘口血未干’，凸显春秋盟誓脆弱性",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "武父之盟",
+      "type": "事件",
+      "attributes": {
+        "name": "武父之盟",
+        "time": "齐僖公卒后，周桓王二十二年末",
+        "location": "武父",
+        "participants": [
+          "鲁桓公",
+          "郑厉公"
+        ],
+        "cause": "巩固救纪后同盟关系",
+        "process": "鲁郑重申盟约",
+        "result": "鲁郑同盟制度化",
+        "significance": "奠定此后十余年齐鲁宋郑博弈基本阵营格局",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "齐僖公托孤",
+      "type": "事件",
+      "attributes": {
+        "name": "齐僖公托孤",
+        "time": "周桓王二十二年冬",
+        "location": "齐国宫室",
+        "participants": [
+          "齐僖公",
+          "诸儿",
+          "无知"
+        ],
+        "cause": "僖公病笃，安排身后国政与宗族",
+        "process": "召世子诸儿嘱灭纪为孝；召无知令诸儿善视；目瞑而崩",
+        "result": "诸儿即位为齐襄公；无知获超规格礼遇",
+        "significance": "埋下齐襄公后期内乱（无知弑君）祸根",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "太宰",
+      "type": "官职",
+      "attributes": {
+        "name": "太宰",
+        "rank": "正卿",
+        "duties": "掌邦治，统百官，佐君理政",
+        "holder": "华督",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "上卿",
+      "type": "官职",
+      "attributes": {
+        "name": "上卿",
+        "rank": "最高卿爵",
+        "duties": "总理国政，位在群臣之首",
+        "holder": "祭足",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "守栎大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "守栎大夫",
+        "rank": "地方重臣",
+        "duties": "镇守战略要邑栎地，统军理民",
+        "holder": "子元、檀伯",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "先锋",
+      "type": "官职",
+      "attributes": {
+        "name": "先锋",
+        "rank": "军职",
+        "duties": "率军先行，侦敌开路，突击攻坚",
+        "holder": "猛获",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "卢门之椽",
+      "type": "物品",
+      "attributes": {
+        "name": "卢门之椽",
+        "type": "architectural_component",
+        "description": "取自郑国太宫的屋椽，用于重建宋国卢门以示羞辱",
+        "owner": "宋国",
+        "significance": "政治报复实物载体，象征对郑国宗庙尊严的践踏",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "周桓王",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬林"
+        ],
+        "title": "周天子",
+        "gender": "男",
+        "description": "东周第五代君主，周平王之孙，周平王太子姬泄父之子。在位期间王权衰微，与郑国矛盾激化，曾率诸侯伐郑，战于繻葛，中祝聃箭伤肩部，史称‘繻葛之战’，标志周天子军事权威彻底崩塌。",
+        "family": {
+          "father": "周平王",
+          "son": [
+            "周庄王佗",
+            "王子克"
+          ]
+        },
+        "faction": "周王室",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "周公黑肩",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "黑肩",
+          "周公"
+        ],
+        "title": "周公（三公之一，辅政重臣）",
+        "gender": "男",
+        "description": "周王室宗室重臣，周桓王托孤大臣，受命主持‘兄终弟及’事宜，后因谋立王子克被周庄王诛杀（见后续回目，本段未发生但属其核心政治身份）。",
+        "family": {
+          "ruler": "周桓王"
+        },
+        "faction": "周王室",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "周庄王佗",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬佗",
+          "世子佗"
+        ],
+        "title": "周天子",
+        "gender": "男",
+        "description": "周桓王嫡长子，依宗法继位，是为周庄王。即位后迅速清除异己，诛杀周公黑肩以巩固王权。",
+        "family": {
+          "father": "周桓王",
+          "brother": [
+            "王子克"
+          ]
+        },
+        "faction": "周王室",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "王子克",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬克",
+          "次子克"
+        ],
+        "title": "王子",
+        "gender": "男",
+        "description": "周桓王次子，深受宠爱，被桓王托付于周公黑肩，意图‘兄终弟及’；后成为周庄王政治威胁，引发王室内乱（隐含后续事件）。",
+        "family": {
+          "father": "周桓王",
+          "brother": [
+            "周庄王佗"
+          ]
+        },
+        "faction": "周王室（潜在反对派）",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "雍纠",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "雍纠"
+        ],
+        "title": "郑国大夫",
+        "gender": "男",
+        "description": "祭足女婿，郑厉公心腹。受命刺杀岳父祭足，因酒后失言被妻祭氏识破，谋泄被杀。",
+        "family": {
+          "father-in-law": "祭足",
+          "wife": "祭氏"
+        },
+        "faction": "郑厉公亲信集团",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "祭氏",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "雍姬"
+        ],
+        "title": "",
+        "gender": "女",
+        "description": "祭足之女，雍纠之妻。聪慧警觉，善察色辨言，以‘父甚于夫’之伦理自觉选择忠孝立场，密告父谋，挽救祭足性命，间接决定郑国政局走向。",
+        "family": {
+          "father": "祭足",
+          "husband": "雍纠",
+          "mother": "祭足妻（未具名）"
+        },
+        "faction": "祭氏家族",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "祭足妻",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "雍姬母"
+        ],
+        "title": "",
+        "gender": "女",
+        "description": "祭足之妻，祭氏之母。以朴素伦理观点醒女儿‘父合于天，夫合于人’，成为祭氏抉择的关键思想依据。",
+        "family": {
+          "husband": "祭足",
+          "daughter": "祭氏"
+        },
+        "faction": "祭氏家族",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "强鉏",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "强鉏"
+        ],
+        "title": "祭足心腹武士/家臣",
+        "gender": "男",
+        "description": "祭足亲信，率勇士伏于东郊，执行擒杀雍纠之令，行动果决。",
+        "family": {
+          "master": "祭足"
+        },
+        "faction": "祭氏家族",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "公子阏",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "公子阏"
+        ],
+        "title": "郑国公子（宗室将领）",
+        "gender": "男",
+        "description": "郑国公室成员，受祭足指派率家甲百人于郊外接应，成功剿灭郑厉公伏兵。",
+        "family": {
+          "ruler": "郑厉公（名义）",
+          "allegiance": "祭足"
+        },
+        "faction": "祭氏阵营（临时效忠）",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "郑昭公忽",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "姬忽",
+          "昭公"
+        ],
+        "title": "郑国国君（前、后两度在位）",
+        "gender": "男",
+        "description": "郑庄公嫡长子，初立为君，后被郑厉公与宋国联手驱逐；本段末被祭足迎回复位，体现祭足‘不失信于旧君’的政治承诺。",
+        "family": {
+          "father": "郑庄公",
+          "brother": [
+            "郑厉公"
+          ]
+        },
+        "faction": "郑国公室（正统派）",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "公父定叔",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "公父定叔"
+        ],
+        "title": "郑国大夫",
+        "gender": "男",
+        "description": "祭足使者，奉命赴卫国迎接郑昭公忽返郑复位。",
+        "family": {
+          "employer": "祭足"
+        },
+        "faction": "祭氏阵营",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "祝聃",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "祝聃"
+        ],
+        "title": "郑国大夫、将军",
+        "gender": "男",
+        "description": "郑庄公麾下猛将，繻葛之战中射中周桓王肩部，是周郑关系彻底破裂的标志性人物（文本提及，属关键历史背景）。",
+        "family": {
+          "ruler": "郑庄公"
+        },
+        "faction": "郑国军功集团",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "宋君",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "宋庄公",
+          "宋殇公时期宋国君主"
+        ],
+        "title": "宋国国君",
+        "gender": "男",
+        "description": "郑厉公夺位时的关键外部支持者，以武力胁迫祭足接受厉公，并迫使雍纠与祭氏联姻（文本明确‘实出宋君所迫’），体现宋国对郑国内政的深度干预。",
+        "faction": "宋国公室",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "周",
+      "type": "国家",
+      "attributes": {
+        "name": "周",
+        "ruler": "周桓王",
+        "capital": "洛邑（成周）",
+        "description": "东周王室，名义天下共主，实际疆域仅限王畿，权威日衰，与郑国爆发繻葛之战后威信扫地。",
+        "status": "衰微但法统尚存",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "郑",
+      "type": "国家",
+      "attributes": {
+        "name": "郑",
+        "ruler": "郑厉公",
+        "capital": "新郑",
+        "description": "春秋初期强国，地处中原要冲，郑庄公时代‘小霸’，至厉公时陷入公室与世族激烈权力斗争。",
+        "status": "内政动荡，强臣专权",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "宋",
+      "type": "国家",
+      "attributes": {
+        "name": "宋",
+        "ruler": "宋君",
+        "capital": "商丘",
+        "description": "殷商后裔封国，重视礼法但常行霸道，深度介入郑国内政，扶植郑厉公上台。",
+        "status": "区域强权，干涉他国内政",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "卫",
+      "type": "国家",
+      "attributes": {
+        "name": "卫",
+        "ruler": "卫侯（未具名）",
+        "capital": "楚丘（或帝丘）",
+        "description": "郑昭公忽流亡所居之国，为郑国邻邦，与郑有政治往来。",
+        "status": "中等诸侯国",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "蔡",
+      "type": "国家",
+      "attributes": {
+        "name": "蔡",
+        "ruler": "蔡侯（未具名）",
+        "capital": "上蔡",
+        "description": "郑厉公政变失败后出奔之地，地理邻近郑国，为常见流亡目的地。",
+        "status": "小国",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "后圃",
+      "type": "地点",
+      "attributes": {
+        "name": "后圃",
+        "type": "宫苑",
+        "location": "郑国宫室之内",
+        "description": "郑厉公与雍纠密谈之所，环境私密，便于吐露真实意图。",
+        "significance": "政变密谋发源地",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "周池",
+      "type": "地点",
+      "attributes": {
+        "name": "周池",
+        "type": "水体（池沼）",
+        "location": "郑国境内（或特指某处池名，文本未详述）",
+        "description": "雍纠被斩首后弃尸之处。",
+        "significance": "政治清洗的物理标记",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "繻葛之战",
+      "type": "事件",
+      "attributes": {
+        "name": "繻葛之战",
+        "time": "周桓王十三年（公元前707年）",
+        "location": "繻葛（今河南长葛北）",
+        "participants": [
+          "周桓王",
+          "郑庄公",
+          "祝聃"
+        ],
+        "cause": "周桓王欲重振王权，削夺郑国卿权，免去郑庄公卿士之职；郑庄公拒朝，挑战王权。",
+        "process": "周桓王率陈、蔡、卫等诸侯联军伐郑，郑庄公布鱼丽之阵，祝聃射中周桓王肩部。",
+        "result": "周军大败，王权神圣性彻底瓦解，‘礼乐征伐自天子出’终结。",
+        "significance": "春秋时代开启的标志性事件，确立‘礼崩乐坏’政治格局；为本段‘周乃先君之仇’提供全部历史依据",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "周桓王托孤",
+      "type": "事件",
+      "attributes": {
+        "name": "周桓王托孤",
+        "time": "周桓王病笃之时（即位末年）",
+        "location": "周王宫",
+        "participants": [
+          "周桓王",
+          "周公黑肩"
+        ],
+        "cause": "桓王担忧嫡长子庄王佗难以驾驭权臣，又钟爱次子克，欲以‘兄终弟及’维系王室平衡。",
+        "process": "桓王召周公黑肩于床前，嘱其日后主持传位给王子克。",
+        "result": "周公黑肩承命；庄王即位后反诛黑肩，埋下王室内乱伏笔。",
+        "significance": "暴露周王室继承危机与宗法制度动摇",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "郑厉公即位",
+      "type": "事件",
+      "attributes": {
+        "name": "郑厉公即位",
+        "time": "郑昭公忽元年之后（约公元前701年）",
+        "location": "新郑",
+        "participants": [
+          "郑厉公",
+          "宋君",
+          "祭足"
+        ],
+        "cause": "郑昭公忽失政，宋国欲控制郑国，扶持亲宋势力。",
+        "process": "宋庄公诱执祭足，胁迫其迎立郑厉公；祭足屈从，昭公出奔。",
+        "result": "郑厉公登基，但权柄受制于祭足。",
+        "significance": "郑国进入‘君弱臣强’阶段，为本段政变埋下根源",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "雍纠谋刺祭足",
+      "type": "事件",
+      "attributes": {
+        "name": "雍纠谋刺祭足",
+        "time": "郑厉公在位中期（本段‘明年春三月’后）",
+        "location": [
+          "后圃",
+          "东郊"
+        ],
+        "participants": [
+          "郑厉公",
+          "雍纠",
+          "祭足",
+          "祭氏",
+          "强鉏",
+          "公子阏"
+        ],
+        "cause": "郑厉公不满祭足专权，忌惮其‘畏宋不敢改图’却仍掌控国政；雍纠欲取而代之。",
+        "process": "厉公授意→雍纠设计‘东郊设享’→祭氏识破→密告祭足→祭足布防→东郊擒杀雍纠→厉公伏兵被歼。",
+        "result": "雍纠被杀；郑厉公出奔蔡国；祭足迎昭公复位。",
+        "significance": "郑国公室与世族权力博弈的高潮，展现女性在政治危机中的关键作用；‘谋及妇人’成为后世警示典故",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "郑厉公出奔",
+      "type": "事件",
+      "attributes": {
+        "name": "郑厉公出奔",
+        "time": "雍纠被杀当夜",
+        "location": "新郑→蔡国",
+        "participants": [
+          "郑厉公"
+        ],
+        "cause": "刺杀祭足失败，失去国内军政支持。",
+        "process": "闻讯惊惧，仓皇逃离郑国，投奔蔡国。",
+        "result": "郑国政权由祭足主导，昭公复位。",
+        "significance": "君权彻底让位于卿权的标志性事件",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "昭公复位",
+      "type": "事件",
+      "attributes": {
+        "name": "昭公复位",
+        "time": "郑厉公出奔后不久",
+        "location": "新郑",
+        "participants": [
+          "祭足",
+          "公父定叔",
+          "郑昭公忽"
+        ],
+        "cause": "祭足践行‘不失信于旧君’的政治承诺，亦为巩固自身合法性。",
+        "process": "祭足遣使至卫迎昭公，昭公返郑即位。",
+        "result": "郑昭公第二次为君，祭足继续执政。",
+        "significance": "体现春秋世族政治中‘信义’作为权力合法性的工具性运用",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "大宰",
+      "type": "官职",
+      "attributes": {
+        "name": "大宰",
+        "rank": "最高行政长官（相当于后世丞相）",
+        "duties": "掌建邦之六典，佐王治邦国，总领百官，考核政绩",
+        "holder": [
+          "祭足"
+        ],
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "司徒",
+      "type": "官职",
+      "attributes": {
+        "name": "司徒",
+        "rank": "六卿之一（正卿级）",
+        "duties": "掌管土地、户籍、赋税、教化，主管民政与工程营建",
+        "holder": [
+          "雍纠（拟任，未实授）"
+        ],
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "大夫",
+        "rank": "贵族等级（卿之下、士之上）",
+        "duties": "食采邑、领军队、任具体政务或军职",
+        "holder": [
+          "雍纠",
+          "祝聃",
+          "公父定叔"
+        ],
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "公子",
+      "type": "官职",
+      "attributes": {
+        "name": "公子",
+        "rank": "宗室爵位（非实职官，但具政治身份）",
+        "duties": "宗室近支，可任军政要职，参与国政，有继位资格",
+        "holder": [
+          "公子阏",
+          "郑厉公",
+          "郑昭公忽"
+        ],
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "鸩酒",
+      "type": "物品",
+      "attributes": {
+        "name": "鸩酒",
+        "type": "毒酒",
+        "description": "以鸩鸟羽毛浸泡的烈性毒酒，饮之立毙，古代常用暗杀工具。",
+        "owner": [
+          "雍纠"
+        ],
+        "significance": "阴谋实施的核心媒介，象征政治斗争的残酷性与隐蔽性",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "name": "粟帛",
+      "type": "物品",
+      "attributes": {
+        "name": "粟帛",
+        "type": "赈灾物资",
+        "description": "粟（粮食）与帛（丝织品），用于安抚东郊战后流民，兼具政治怀柔与经济功能。",
+        "owner": [
+          "郑国公室"
+        ],
+        "significance": "祭足‘赍粟帛往彼安抚居民’是其执政合法性的日常实践，亦成为雍纠设伏的合理借口",
+        "first_chapter": 11,
+        "chapter": 11
+      },
+      "chapter": 11
+    }
+  ],
+  "relations": [
+    {
+      "head": "公子游",
+      "relation": "政治:任职于",
+      "tail": "宋国",
+      "attributes": {
+        "time": "",
+        "description": "奉宋庄公命出使齐国",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公",
+      "relation": "政治:君臣",
+      "tail": "公子游",
+      "attributes": {
+        "time": "",
+        "description": "接见宋使",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑突",
+      "relation": "政治:君臣",
+      "tail": "祭足",
+      "attributes": {
+        "time": "",
+        "description": "祭足为郑厉公上卿",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "政治:君臣",
+      "tail": "公子溺",
+      "attributes": {
+        "time": "",
+        "description": "公子溺为鲁桓公之子兼将领",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "纪侯",
+      "relation": "家庭:兄弟",
+      "tail": "嬴季",
+      "attributes": {
+        "time": "",
+        "description": "嬴季为纪侯之弟",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公",
+      "relation": "家庭:父子",
+      "tail": "诸儿",
+      "attributes": {
+        "time": "",
+        "description": "诸儿为齐僖公世子",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公",
+      "relation": "家庭:兄弟",
+      "tail": "夷仲年",
+      "attributes": {
+        "time": "",
+        "description": "夷仲年为齐僖公同母弟",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "夷仲年",
+      "relation": "家庭:父子",
+      "tail": "无知",
+      "attributes": {
+        "time": "",
+        "description": "无知为夷仲年之子",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "卫宣公",
+      "relation": "家庭:父子",
+      "tail": "卫惠公",
+      "attributes": {
+        "time": "",
+        "description": "卫惠公为卫宣公之子",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "宋庄公",
+      "relation": "政治:君臣",
+      "tail": "华督",
+      "attributes": {
+        "time": "",
+        "description": "华督为宋国太宰",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "宋庄公",
+      "relation": "政治:君臣",
+      "tail": "南宫长万",
+      "attributes": {
+        "time": "",
+        "description": "南宫长万为宋国大将",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "宋庄公",
+      "relation": "政治:君臣",
+      "tail": "猛获",
+      "attributes": {
+        "time": "",
+        "description": "猛获为宋国先锋",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑厉公",
+      "relation": "政治:君臣",
+      "tail": "檀伯",
+      "attributes": {
+        "time": "周桓王二十二年",
+        "description": "檀伯继子元为守栎大夫",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑厉公",
+      "relation": "政治:君臣",
+      "tail": "原繁",
+      "attributes": {
+        "time": "",
+        "description": "原繁为郑军将领",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公",
+      "relation": "政治:托付",
+      "tail": "无知",
+      "attributes": {
+        "time": "周桓王二十二年冬",
+        "description": "临终嘱诸儿善视无知",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公",
+      "relation": "政治:托付",
+      "tail": "诸儿",
+      "attributes": {
+        "time": "周桓王二十二年冬",
+        "description": "嘱灭纪为孝，不得入庙",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "社会:同盟",
+      "tail": "郑厉公",
+      "attributes": {
+        "time": "救纪前后",
+        "description": "鲁郑同盟形成并固化",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "宋庄公",
+      "relation": "社会:同盟",
+      "tail": "齐僖公",
+      "attributes": {
+        "time": "伐纪期间",
+        "description": "宋齐同盟，互为声援",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "宋庄公",
+      "relation": "社会:同盟",
+      "tail": "蔡侯",
+      "attributes": {
+        "time": "伐郑时",
+        "description": "宋贿蔡共伐郑",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "宋庄公",
+      "relation": "社会:同盟",
+      "tail": "卫惠公",
+      "attributes": {
+        "time": "伐郑时",
+        "description": "宋贿卫共伐郑",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "宋庄公",
+      "relation": "社会:同盟",
+      "tail": "陈侯",
+      "attributes": {
+        "time": "伐郑时",
+        "description": "宋贿陈共伐郑",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "社会:敌对",
+      "tail": "宋庄公",
+      "attributes": {
+        "time": "攻宋之策期间",
+        "description": "鲁郑合谋伐宋",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "社会:敌对",
+      "tail": "齐僖公",
+      "attributes": {
+        "time": "纪城军前",
+        "description": "因纪国问题正面交战",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "鲁桓公",
+      "relation": "社会:敌对",
+      "tail": "燕伯",
+      "attributes": {
+        "time": "纪城战场",
+        "description": "鲁斥燕背盟，燕溃逃",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公",
+      "relation": "社会:敌对",
+      "tail": "纪侯",
+      "attributes": {
+        "time": "伐纪全程",
+        "description": "八世世仇，誓不两存",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "纪侯",
+      "relation": "空间:发生于",
+      "tail": "纪城",
+      "attributes": {
+        "time": "",
+        "description": "纪国都城，战事核心地",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公伐纪之战",
+      "relation": "事件:参与",
+      "tail": "齐僖公",
+      "attributes": {
+        "time": "周桓王二十二年",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公伐纪之战",
+      "relation": "事件:参与",
+      "tail": "卫惠公",
+      "attributes": {
+        "time": "周桓王二十二年",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公伐纪之战",
+      "relation": "事件:参与",
+      "tail": "燕伯",
+      "attributes": {
+        "time": "周桓王二十二年",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公伐纪之战",
+      "relation": "事件:参与",
+      "tail": "纪侯",
+      "attributes": {
+        "time": "周桓王二十二年",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公伐纪之战",
+      "relation": "事件:参与",
+      "tail": "鲁桓公",
+      "attributes": {
+        "time": "周桓王二十二年",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公伐纪之战",
+      "relation": "事件:参与",
+      "tail": "郑厉公",
+      "attributes": {
+        "time": "周桓王二十二年",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公伐纪之战",
+      "relation": "事件:参与",
+      "tail": "嬴季",
+      "attributes": {
+        "time": "周桓王二十二年",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "宋伐郑之役",
+      "relation": "事件:参与",
+      "tail": "宋庄公",
+      "attributes": {
+        "time": "周桓王二十二年",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "宋伐郑之役",
+      "relation": "事件:参与",
+      "tail": "猛获",
+      "attributes": {
+        "time": "周桓王二十二年",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "宋伐郑之役",
+      "relation": "事件:参与",
+      "tail": "郑厉公",
+      "attributes": {
+        "time": "周桓王二十二年",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "宋伐郑之役",
+      "relation": "事件:参与",
+      "tail": "祭足",
+      "attributes": {
+        "time": "周桓王二十二年",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "谷邱之盟",
+      "relation": "事件:参与",
+      "tail": "宋庄公",
+      "attributes": {
+        "time": "此前",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "谷邱之盟",
+      "relation": "事件:参与",
+      "tail": "鲁桓公",
+      "attributes": {
+        "time": "此前",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "谷邱之盟",
+      "relation": "事件:参与",
+      "tail": "燕伯",
+      "attributes": {
+        "time": "此前",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "武父之盟",
+      "relation": "事件:参与",
+      "tail": "鲁桓公",
+      "attributes": {
+        "time": "周桓王二十二年末",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "武父之盟",
+      "relation": "事件:参与",
+      "tail": "郑厉公",
+      "attributes": {
+        "time": "周桓王二十二年末",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公托孤",
+      "relation": "事件:参与",
+      "tail": "齐僖公",
+      "attributes": {
+        "time": "周桓王二十二年冬",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公托孤",
+      "relation": "事件:参与",
+      "tail": "诸儿",
+      "attributes": {
+        "time": "周桓王二十二年冬",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "齐僖公托孤",
+      "relation": "事件:参与",
+      "tail": "无知",
+      "attributes": {
+        "time": "周桓王二十二年冬",
+        "description": "",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "卢门之椽",
+      "relation": "空间:属于",
+      "tail": "宋国",
+      "attributes": {
+        "time": "宋伐郑后",
+        "description": "用于重建卢门",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "卢门之椽",
+      "relation": "事件:导致",
+      "tail": "郑厉公郁郁不乐",
+      "attributes": {
+        "time": "宋伐郑后",
+        "description": "直接刺激郑厉公权势焦虑",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "周桓王",
+      "relation": "父子",
+      "tail": "周庄王佗",
+      "attributes": {
+        "time": "生前",
+        "description": "嫡长子继位",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "周桓王",
+      "relation": "父子",
+      "tail": "王子克",
+      "attributes": {
+        "time": "生前",
+        "description": "次子，受宠托孤",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "周桓王",
+      "relation": "君臣",
+      "tail": "周公黑肩",
+      "attributes": {
+        "time": "病笃托孤时",
+        "description": "临终委以托孤重任",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "周庄王佗",
+      "relation": "君臣",
+      "tail": "周公黑肩",
+      "attributes": {
+        "time": "即位后",
+        "description": "后因谋立王子克被诛",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑厉公",
+      "relation": "兄弟",
+      "tail": "郑昭公忽",
+      "attributes": {
+        "time": "幼年",
+        "description": "同父异母兄弟，政敌",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑厉公",
+      "relation": "君臣",
+      "tail": "祭足",
+      "attributes": {
+        "time": "即位初期",
+        "description": "厉公倚重，后转为忌惮",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祭足",
+      "relation": "岳父",
+      "tail": "雍纠",
+      "attributes": {
+        "time": "婚前",
+        "description": "政治联姻，实为宋君所迫",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "雍纠",
+      "relation": "夫妻",
+      "tail": "祭氏",
+      "attributes": {
+        "time": "婚后",
+        "description": "婚姻成为权力博弈的交汇点",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祭氏",
+      "relation": "母子",
+      "tail": "祭足妻",
+      "attributes": {
+        "time": "成长期",
+        "description": "母亲伦理训导促成其政治抉择",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祭足",
+      "relation": "任职于",
+      "tail": "郑",
+      "attributes": {
+        "time": "庄公至厉公时期",
+        "description": "三朝执政卿",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑厉公",
+      "relation": "任职于",
+      "tail": "郑",
+      "attributes": {
+        "time": "前701年—本段事发时",
+        "description": "名义国君，实权受限",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祝聃",
+      "relation": "任职于",
+      "tail": "郑",
+      "attributes": {
+        "time": "郑庄公时期",
+        "description": "繻葛之战主将",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "宋君",
+      "relation": "辅佐",
+      "tail": "郑厉公",
+      "attributes": {
+        "time": "郑厉公即位前",
+        "description": "以武力胁迫祭足，助其夺位",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祭足",
+      "relation": "辅佐",
+      "tail": "郑昭公忽",
+      "attributes": {
+        "time": "首次即位时",
+        "description": "拥立并执政",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祭足",
+      "relation": "辅佐",
+      "tail": "郑厉公",
+      "attributes": {
+        "time": "厉公即位初期",
+        "description": "表面辅佐，实为制衡",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑厉公",
+      "relation": "冤杀",
+      "tail": "雍纠",
+      "attributes": {
+        "time": "东郊事败后",
+        "description": "虽未亲手杀，但系其授意且导致死亡",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "雍纠",
+      "relation": "参与",
+      "tail": "雍纠谋刺祭足",
+      "attributes": {
+        "time": "春日",
+        "description": "主谋与执行者",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祭足",
+      "relation": "参与",
+      "tail": "雍纠谋刺祭足",
+      "attributes": {
+        "time": "春日",
+        "description": "被刺目标，反制主导者",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑厉公",
+      "relation": "参与",
+      "tail": "雍纠谋刺祭足",
+      "attributes": {
+        "time": "春日",
+        "description": "发起者与幕后主使",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祭氏",
+      "relation": "参与",
+      "tail": "雍纠谋刺祭足",
+      "attributes": {
+        "time": "事前数日",
+        "description": "关键信息泄露者与转折点",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "雍纠谋刺祭足",
+      "relation": "导致",
+      "tail": "郑厉公出奔",
+      "attributes": {
+        "time": "当夜",
+        "description": "直接因果关系",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "雍纠谋刺祭足",
+      "relation": "引发",
+      "tail": "昭公复位",
+      "attributes": {
+        "time": "数日后",
+        "description": "祭足政治清算与信用重建之举",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑厉公",
+      "relation": "敌对",
+      "tail": "祭足",
+      "attributes": {
+        "time": "即位中期",
+        "description": "君权与卿权不可调和之冲突",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祭足",
+      "relation": "敌对",
+      "tail": "郑厉公",
+      "attributes": {
+        "time": "即位中期",
+        "description": "权臣对失控君主的防范与反制",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑厉公",
+      "relation": "同盟",
+      "tail": "宋君",
+      "attributes": {
+        "time": "夺位前后",
+        "description": "政治军事同盟",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祭足",
+      "relation": "同盟",
+      "tail": "郑昭公忽",
+      "attributes": {
+        "time": "两次在位期间",
+        "description": "政治互信基础",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "周",
+      "relation": "发生于",
+      "tail": "繻葛之战",
+      "attributes": {
+        "time": "周桓王十三年",
+        "description": "王室与诸侯战争",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑",
+      "relation": "发生于",
+      "tail": "雍纠谋刺祭足",
+      "attributes": {
+        "time": "春日",
+        "description": "核心政治事件发生地",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "东郊",
+      "relation": "发生于",
+      "tail": "雍纠谋刺祭足",
+      "attributes": {
+        "time": "春日",
+        "description": "具体实施地点",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "后圃",
+      "relation": "发生于",
+      "tail": "雍纠谋刺祭足",
+      "attributes": {
+        "time": "春日早间",
+        "description": "密谋策源地",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "周池",
+      "relation": "发生于",
+      "tail": "雍纠谋刺祭足",
+      "attributes": {
+        "time": "春日当日",
+        "description": "尸体处置地",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祭足",
+      "relation": "出生于",
+      "tail": "郑",
+      "attributes": {
+        "time": "不详",
+        "description": "郑国世族",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑厉公",
+      "relation": "出生于",
+      "tail": "郑",
+      "attributes": {
+        "time": "不详",
+        "description": "郑国公室",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "雍纠",
+      "relation": "居住于",
+      "tail": "郑",
+      "attributes": {
+        "time": "婚前婚后",
+        "description": "郑国大夫，居新郑",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祭氏",
+      "relation": "居住于",
+      "tail": "郑",
+      "attributes": {
+        "time": "婚后",
+        "description": "随夫居，但常归宁",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑厉公",
+      "relation": "流放",
+      "tail": "蔡",
+      "attributes": {
+        "time": "春日当夜",
+        "description": "政变失败后被迫出奔",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "郑昭公忽",
+      "relation": "流放",
+      "tail": "卫",
+      "attributes": {
+        "time": "首次被废后",
+        "description": "政治避难",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "雍纠",
+      "relation": "属于",
+      "tail": "郑国大夫阶层",
+      "attributes": {
+        "time": "在世时",
+        "description": "世族依附型官员",
+        "chapter": 11
+      },
+      "chapter": 11
+    },
+    {
+      "head": "祭足",
+      "relation": "属于",
+      "tail": "郑国世族（祭氏）",
+      "attributes": {
+        "time": "终身",
+        "description": "家族政治资本核心",
+        "chapter": 11
+      },
+      "chapter": 11
+    }
+  ]
+}

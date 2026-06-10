@@ -1,0 +1,2646 @@
+{
+  "chapter": 6,
+  "chapter_name": "第六回",
+  "entities": [
+    {
+      "name": "石碏",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "上卿",
+        "gender": "男",
+        "description": "卫国老臣，以大义灭亲著称，设计诛杀弑君逆子石厚及州吁",
+        "family": {
+          "father": "",
+          "mother": "",
+          "son": "石厚",
+          "spouse": "",
+          "brother": ""
+        },
+        "faction": "卫国公室忠臣",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "石厚",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "上大夫",
+        "gender": "男",
+        "description": "石碏之子，助州吁弑卫桓公，参与伐郑，后被其父设计诱至陈国伏诛",
+        "family": {
+          "father": "石碏",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": ""
+        },
+        "faction": "州吁集团",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "州吁",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "卫君（伪）",
+        "gender": "男",
+        "description": "卫庄公庶子，弑兄卫桓公自立，未获周王册命，旋即被陈、卫合诛",
+        "family": {
+          "father": "卫庄公",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": "卫桓公"
+        },
+        "faction": "篡位集团",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "卫桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "卫君",
+        "gender": "男",
+        "description": "卫庄公嫡长子，被弟州吁弑杀",
+        "family": {
+          "father": "卫庄公",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": "州吁"
+        },
+        "faction": "卫国正统",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "卫庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "卫君",
+        "gender": "男",
+        "description": "卫国君主，州吁与卫桓公之父",
+        "family": {
+          "father": "",
+          "mother": "",
+          "son": [
+            "州吁",
+            "卫桓公"
+          ],
+          "spouse": "",
+          "brother": ""
+        },
+        "faction": "卫国公室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "陈桓公",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "陈侯",
+        "gender": "男",
+        "description": "陈国君主，忠顺周王，依石碏密书擒杀州吁、石厚",
+        "family": {
+          "father": "",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": ""
+        },
+        "faction": "陈国公室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "子针",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "陈国大夫",
+        "gender": "男",
+        "description": "陈国大夫，石碏故交，协助执行擒拿州吁、石厚之计",
+        "family": {
+          "father": "",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": ""
+        },
+        "faction": "陈国公室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "右宰丑",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "右宰",
+        "gender": "男",
+        "description": "卫国右宰，奉石碏命赴濮邑诛杀州吁",
+        "family": {
+          "father": "",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": ""
+        },
+        "faction": "卫国公室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "獳羊肩",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "家臣",
+        "gender": "男",
+        "description": "石碏家臣，奉命赴陈都诛杀石厚",
+        "family": {
+          "father": "",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": ""
+        },
+        "faction": "石碏私属",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "公子晋",
+      "type": "人物",
+      "attributes": {
+        "alias": "卫宣公",
+        "title": "卫侯",
+        "gender": "男",
+        "description": "卫庄公之子，卫桓公之弟，州吁被诛后由邢迎归即位，是为卫宣公",
+        "family": {
+          "father": "卫庄公",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": [
+            "州吁",
+            "卫桓公"
+          ]
+        },
+        "faction": "卫国正统",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "郑庄公",
+      "type": "人物",
+      "attributes": {
+        "alias": "寤生",
+        "title": "郑伯、王朝卿士",
+        "gender": "男",
+        "description": "郑国君主，周王室卿士，率军抵御五国伐郑，后假托王命伐宋",
+        "family": {
+          "father": "",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": ""
+        },
+        "faction": "郑国公室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "公子冯",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "",
+        "gender": "男",
+        "description": "郑国公子，因宋伐郑失守长葛而逃归郑国",
+        "family": {
+          "father": "郑庄公",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": ""
+        },
+        "faction": "郑国公室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "祭足",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "大夫",
+        "gender": "男",
+        "description": "郑国重臣，为郑庄公谋划结好鲁、陈以孤立宋国",
+        "family": {
+          "father": "",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": ""
+        },
+        "faction": "郑国公室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "颍考叔",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "大夫",
+        "gender": "男",
+        "description": "郑国使臣，持国书赴陈谢罪纳还俘获，促成郑陈和解",
+        "family": {
+          "father": "",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": ""
+        },
+        "faction": "郑国公室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "公子佗",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "陈国公子",
+        "gender": "男",
+        "description": "陈桓公之弟，劝谏陈侯接纳郑国讲和",
+        "family": {
+          "father": "",
+          "mother": "",
+          "son": "",
+          "spouse": "",
+          "brother": "陈桓公"
+        },
+        "faction": "陈国公室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "卫国",
+      "type": "国家",
+      "attributes": {
+        "name": "卫",
+        "ruler": "卫宣公（公子晋）",
+        "capital": "朝歌",
+        "description": "周代诸侯国，姬姓，始封君康叔，地处中原北部",
+        "status": "已平内乱，恢复正统",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "陈国",
+      "type": "国家",
+      "attributes": {
+        "name": "陈",
+        "ruler": "陈桓公",
+        "capital": "宛丘",
+        "description": "周代诸侯国，妫姓，舜后，地处中原东南，朝聘周王不缺",
+        "status": "稳定，忠顺王室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "郑国",
+      "type": "国家",
+      "attributes": {
+        "name": "郑",
+        "ruler": "郑庄公",
+        "capital": "新郑",
+        "description": "周代诸侯国，姬姓，地处中原腹地，郑庄公为王朝卿士，军事强盛",
+        "status": "强盛，积极对外经略",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "宋国",
+      "type": "国家",
+      "attributes": {
+        "name": "宋",
+        "ruler": "",
+        "capital": "商丘",
+        "description": "周代诸侯国，子姓，殷商后裔，参与五国伐郑之首谋",
+        "status": "敌对国，郑庄公伐宋目标",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "鲁国",
+      "type": "国家",
+      "attributes": {
+        "name": "鲁",
+        "ruler": "",
+        "capital": "曲阜",
+        "description": "周代诸侯国，姬姓，周公旦后裔，与郑有外交往来潜力",
+        "status": "待结盟对象",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "蔡国",
+      "type": "国家",
+      "attributes": {
+        "name": "蔡",
+        "ruler": "",
+        "capital": "上蔡",
+        "description": "周代诸侯国，姬姓，参与五国伐郑",
+        "status": "曾为州吁同盟",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "濮邑",
+      "type": "地点",
+      "attributes": {
+        "name": "濮邑",
+        "type": "城邑",
+        "location": "卫国境内",
+        "description": "卫国属地，州吁被囚并处决之所",
+        "significance": "州吁伏诛之地",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "太庙",
+      "type": "地点",
+      "attributes": {
+        "name": "太庙",
+        "type": "宗庙",
+        "location": "陈国都城宛丘",
+        "description": "陈国祭祀先祖之庙，州吁、石厚在此被擒",
+        "significance": "陈国行礼与执法之神圣场所",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "邢",
+      "type": "地点",
+      "attributes": {
+        "name": "邢",
+        "type": "诸侯国/城邑",
+        "location": "河北中南部",
+        "description": "姬姓诸侯国，公子晋流亡所居之地",
+        "significance": "卫宣公即位前避难地",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "长葛",
+      "type": "地点",
+      "attributes": {
+        "name": "长葛",
+        "type": "城邑",
+        "location": "郑国境内",
+        "description": "郑国边邑，被宋兵攻破",
+        "significance": "宋郑冲突前沿",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "洛京",
+      "type": "地点",
+      "attributes": {
+        "name": "洛京",
+        "type": "都城",
+        "location": "成周（今洛阳）",
+        "description": "东周王都，周天子居所",
+        "significance": "诸侯合法性的最终确认地",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "州吁弑君之乱",
+      "type": "事件",
+      "attributes": {
+        "name": "州吁弑君之乱",
+        "time": "卫桓公十六年（约前719年）",
+        "location": "卫国朝歌",
+        "participants": [
+          "州吁",
+          "石厚",
+          "卫桓公"
+        ],
+        "cause": "州吁觊觎君位，石厚贪功助逆",
+        "process": "州吁弑兄卫桓公自立，石厚辅佐，未获周王册命，国人不服",
+        "result": "州吁、石厚被石碏设计诱至陈国，遭擒杀；公子晋即位为卫宣公",
+        "significance": "石碏大义灭亲，匡正纲常，成为儒家伦理典范",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "五国伐郑",
+      "type": "事件",
+      "attributes": {
+        "name": "五国伐郑",
+        "time": "郑庄公十六年（约前719年）",
+        "location": "郑国东鄙",
+        "participants": [
+          "卫州吁",
+          "宋殇公",
+          "陈桓公",
+          "蔡人",
+          "鲁隐公（未实际出兵）"
+        ],
+        "cause": "宋、卫欲扶公子冯归郑夺位，借州吁新立需立威之机",
+        "process": "五国联军围郑东门五日，石厚胜郑一阵后班师；鲁、陈、蔡贺胜后各自退兵",
+        "result": "无实质战果，联军解围而去",
+        "significance": "暴露州吁政权合法性不足与联盟松散",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "石碏献策擒二逆",
+      "type": "事件",
+      "attributes": {
+        "name": "石碏献策擒二逆",
+        "time": "州吁即位后不久",
+        "location": [
+          "卫国",
+          "陈国"
+        ],
+        "participants": [
+          "石碏",
+          "州吁",
+          "石厚",
+          "陈桓公",
+          "子针"
+        ],
+        "cause": "州吁、石厚弑君篡位，石碏欲正国法、全大义",
+        "process": "石碏佯献计助州吁朝周，实密书陈桓公请执二逆；陈设伏于太庙擒之",
+        "result": "州吁、石厚被分囚于濮邑与陈都，后由卫使诛杀",
+        "significance": "以智谋与大义终结叛乱，确立政治伦理标杆",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "郑庄公假命伐宋",
+      "type": "事件",
+      "attributes": {
+        "name": "郑庄公假命伐宋",
+        "time": "州吁被诛后",
+        "location": [
+          "郑国",
+          "陈国",
+          "宋国边境"
+        ],
+        "participants": [
+          "郑庄公",
+          "祭足",
+          "颍考叔",
+          "陈桓公",
+          "宋国"
+        ],
+        "cause": "宋主兵伐郑，州吁事毕后郑欲报宋仇",
+        "process": "郑先遣使请成于陈被拒；改用边吏侵掠示威，再遣颍考叔纳还俘获、修好；陈许和；继而联合齐、鲁伐宋",
+        "result": "郑陈和解，宋势孤，郑开启对宋战略优势",
+        "significance": "体现郑庄公务实外交与权变谋略",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "上卿",
+      "type": "官职",
+      "attributes": {
+        "name": "上卿",
+        "rank": "最高爵位（三公之下，六卿之首）",
+        "duties": "辅佐国君，总领国政",
+        "holder": "石碏",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "右宰",
+      "type": "官职",
+      "attributes": {
+        "name": "右宰",
+        "rank": "卿级副职",
+        "duties": "掌邦治、刑狱、礼仪等事务",
+        "holder": "右宰丑",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "上大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "上大夫",
+        "rank": "大夫等级中最高者",
+        "duties": "参议国政，出使、统军等",
+        "holder": "石厚",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "白璧一双",
+      "type": "物品",
+      "attributes": {
+        "name": "白璧一双",
+        "type": "礼器",
+        "description": "白色玉璧一对，古代贵重聘礼或聘问之物",
+        "owner": "州吁",
+        "significance": "州吁遣使聘问石碏所用礼物，表敬意实为求援",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "白粟五百锺",
+      "type": "物品",
+      "attributes": {
+        "name": "白粟五百锺",
+        "type": "粮食",
+        "description": "优质粟米五百锺（一锺约合六斛四斗），为厚重聘礼",
+        "owner": "州吁",
+        "significance": "与白璧同为州吁拉拢石碏的政治馈赠",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "黻冕车服",
+      "type": "物品",
+      "attributes": {
+        "name": "黻冕车服",
+        "type": "礼制器物",
+        "description": "周王赐予诸侯的礼服、冠冕与车驾，象征合法册命",
+        "owner": "周王",
+        "significance": "诸侯即位合法性的终极凭证，石碏所言‘禀命于王朝为正’之具象",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "陈侯",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "陈国君主",
+        "gender": "男",
+        "description": "陈国国君，与郑国修好",
+        "family": "",
+        "faction": "陈国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "周桓王",
+      "type": "人物",
+      "attributes": {
+        "alias": "姬林",
+        "title": "周天子",
+        "gender": "男",
+        "description": "东周第三位周王，即位三年，与郑庄公矛盾激化",
+        "family": "周平王之孙，周王室宗室",
+        "faction": "周王室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "周公黑肩",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "周王室卿士、周公",
+        "gender": "男",
+        "description": "周桓王重臣，支持郑国，暗中结好郑以图辅佐次子克夺嫡",
+        "family": "",
+        "faction": "周王室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "沱",
+      "type": "人物",
+      "attributes": {
+        "alias": "周庄王",
+        "title": "周王太子",
+        "gender": "男",
+        "description": "周桓王长子，法定继承人",
+        "family": "周桓王之子",
+        "faction": "周王室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "克",
+      "type": "人物",
+      "attributes": {
+        "alias": "王子克",
+        "title": "王子",
+        "gender": "男",
+        "description": "周桓王次子，受宠，被托付周公黑肩辅翼，有夺嫡之谋",
+        "family": "周桓王之子",
+        "faction": "周王室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "世子忽",
+      "type": "人物",
+      "attributes": {
+        "alias": "郑昭公",
+        "title": "郑国太子",
+        "gender": "男",
+        "description": "郑庄公长子，监国守荥阳，遭宋卫联军袭扰",
+        "family": "郑庄公之子",
+        "faction": "郑国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "宋殇公",
+      "type": "人物",
+      "attributes": {
+        "alias": "子与夷",
+        "title": "宋国君主",
+        "gender": "男",
+        "description": "宋国第十五任国君，屡兴兵事，惧郑假王命伐宋",
+        "family": "",
+        "faction": "宋国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "孔父嘉",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "宋国司马",
+        "gender": "男",
+        "description": "宋国最高军事长官，献计袭郑以解宋围，率军攻戴",
+        "family": "",
+        "faction": "宋国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "卫宣公",
+      "type": "人物",
+      "attributes": {
+        "alias": "子晋",
+        "title": "卫国君主",
+        "gender": "男",
+        "description": "卫国第十五任国君，收宋重赂，出兵袭郑",
+        "family": "",
+        "faction": "卫国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "齐僖公",
+      "type": "人物",
+      "attributes": {
+        "alias": "吕禄甫",
+        "title": "齐国君主",
+        "gender": "男",
+        "description": "齐国第十三任国君，与宋、卫会盟瓦屋，后应郑鲁之约伐宋",
+        "family": "",
+        "faction": "齐国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "鲁隐公",
+      "type": "人物",
+      "attributes": {
+        "alias": "姬息姑",
+        "title": "鲁国君主",
+        "gender": "男",
+        "description": "鲁国第十四任国君，与齐通婚，受郑赂而助伐宋",
+        "family": "",
+        "faction": "鲁国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "公子翚",
+      "type": "人物",
+      "attributes": {
+        "alias": "羽父",
+        "title": "鲁国公子、将军",
+        "gender": "男",
+        "description": "贪横之徒，率鲁军二百乘助郑伐宋，首战老挑大捷",
+        "family": "",
+        "faction": "鲁国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "夷仲年",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "齐国公子、将军",
+        "gender": "男",
+        "description": "齐僖公之弟，率齐军三百乘助郑伐宋，攻防城",
+        "family": "",
+        "faction": "齐国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "公子吕",
+      "type": "人物",
+      "attributes": {
+        "alias": "子封",
+        "title": "郑国大夫、将军",
+        "gender": "男",
+        "description": "郑庄公心腹将领，接应颍考叔攻郜，后守荥阳",
+        "family": "",
+        "faction": "郑国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "高渠弥",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "郑国大夫、将军",
+        "gender": "男",
+        "description": "郑庄公将领，接应公孙阏攻防城",
+        "family": "",
+        "faction": "郑国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "公孙阏",
+      "type": "人物",
+      "attributes": {
+        "alias": "子都",
+        "title": "郑国大夫、将军",
+        "gender": "男",
+        "description": "郑国著名美男子与猛将，与颍考叔争车，攻破防城",
+        "family": "",
+        "faction": "郑国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "虢公忌父",
+      "type": "人物",
+      "attributes": {
+        "alias": "",
+        "title": "虢国君主、周王室右卿士",
+        "gender": "男",
+        "description": "周桓王欲用以代郑伯执政，后任右卿士分郑权",
+        "family": "",
+        "faction": "虢国/周王室",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "周王室",
+      "type": "国家",
+      "attributes": {
+        "ruler": "周桓王",
+        "capital": "洛邑（成周）",
+        "description": "天下共主，权威衰微，与郑国矛盾尖锐",
+        "status": "名义共主",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "齐国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "齐僖公",
+        "capital": "临淄",
+        "description": "姜姓诸侯国，东方大国，与鲁通婚，参与伐宋",
+        "status": "独立诸侯国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "郕国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "",
+        "capital": "",
+        "description": "姬姓小国，郑拟传檄召之",
+        "status": "独立诸侯国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "许国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "",
+        "capital": "许",
+        "description": "姜姓小国，郑拟传檄召之",
+        "status": "独立诸侯国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "戴国",
+      "type": "国家",
+      "attributes": {
+        "ruler": "",
+        "capital": "戴",
+        "description": "子姓小国，位于宋郑之间，遭宋卫联军假道攻伐",
+        "status": "独立诸侯国",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "瓦屋",
+      "type": "地点",
+      "attributes": {
+        "type": "地名",
+        "location": "宋、卫、齐交界处",
+        "description": "宋、卫、齐三国会盟之地",
+        "significance": "诸侯和议场所",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "犬邱",
+      "type": "地点",
+      "attributes": {
+        "type": "地名",
+        "location": "宋、卫之间",
+        "description": "宋殇公遣使与卫宣公密议郑事之地",
+        "significance": "宋卫密谋地点",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "老挑",
+      "type": "地点",
+      "attributes": {
+        "type": "地名",
+        "location": "宋国境内",
+        "description": "郑鲁联军首战之地，公子翚大破宋军",
+        "significance": "伐宋战役首胜地",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "郜城",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "宋国境内",
+        "description": "宋国属邑，被颍考叔与公子翚攻破",
+        "significance": "郑军攻克之宋邑",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "防城",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "宋国境内",
+        "description": "宋国属邑，被公孙阏与夷仲年攻破",
+        "significance": "郑军攻克之宋邑",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "荥阳",
+      "type": "地点",
+      "attributes": {
+        "type": "城邑",
+        "location": "郑国西部",
+        "description": "郑国重要城邑，世子忽与祭足守御之地，遭宋卫联军袭掠",
+        "significance": "郑国西部门户",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "王城",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "洛邑附近",
+        "description": "周王居所之一，孔父嘉遣人打探之处",
+        "significance": "周王室政治中心",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "温",
+      "type": "地点",
+      "attributes": {
+        "type": "地名",
+        "location": "周王畿内",
+        "description": "周王室属地，产麦，曾被郑取",
+        "significance": "周郑矛盾导火索之一",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "成周",
+      "type": "地点",
+      "attributes": {
+        "type": "都城",
+        "location": "洛邑东部",
+        "description": "周王室东都，产禾，曾被郑取",
+        "significance": "周郑矛盾导火索之一",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "石门",
+      "type": "地点",
+      "attributes": {
+        "type": "地名",
+        "location": "齐、郑之间",
+        "description": "齐侯与郑庄公约会之地",
+        "significance": "齐郑早期盟会地",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "中邱",
+      "type": "地点",
+      "attributes": {
+        "type": "地名",
+        "location": "齐、郑之间",
+        "description": "齐、郑约定取齐（会师）之地",
+        "significance": "齐郑军事协调地",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "伐宋之役",
+      "type": "事件",
+      "attributes": {
+        "time": "周桓王三年冬十一月之后",
+        "location": "宋国境内（老挑、郜城、防城等）",
+        "participants": [
+          "郑庄公",
+          "祭足",
+          "颍考叔",
+          "公子翚",
+          "夷仲年",
+          "公孙阏",
+          "公子吕",
+          "高渠弥",
+          "宋殇公",
+          "孔父嘉"
+        ],
+        "cause": "郑庄公欲假周王命讨宋不朝之罪，扩大霸权",
+        "process": "郑先朝周受辱，归途伪托王命；联合齐、鲁伐宋；首战老挑获胜；分兵克郜、防二城；宋卫联军袭郑荥阳；郑闻讯回援",
+        "result": "郑军连克宋邑，宋国震动；宋卫转攻戴国；郑国本土遭袭但未陷落",
+        "significance": "郑庄公挟天子以令诸侯策略的首次大规模实践，标志周王室权威进一步崩塌",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "瓦屋之盟",
+      "type": "事件",
+      "attributes": {
+        "time": "伐宋之役前",
+        "location": "瓦屋",
+        "participants": [
+          "宋殇公",
+          "卫宣公",
+          "齐僖公"
+        ],
+        "cause": "宋惧郑假王命伐宋，邀卫、齐调停",
+        "process": "宋遣使密告卫，卫纠合齐，三国瓦屋歃血为盟",
+        "result": "郑庄公缺席，盟约实质破裂；齐表面应承，实怀观望",
+        "significance": "宋试图以外交化解危机失败，反促郑加速军事行动",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "袭郑之役",
+      "type": "事件",
+      "attributes": {
+        "time": "伐宋之役中期",
+        "location": "荥阳及戴国一带",
+        "participants": [
+          "孔父嘉",
+          "右宰丑",
+          "世子忽",
+          "祭足",
+          "戴国人"
+        ],
+        "cause": "宋为解伐宋之围，采纳孔父嘉之策，赂卫联蔡袭郑",
+        "process": "宋卫联军轻兵袭荥阳，掠郭外；转攻戴国，遭拒后围城交战",
+        "result": "郑国遭袭但守住了荥阳；戴国固守；宋卫陷入戴城战事",
+        "significance": "宋国反击战术成功牵制郑军，体现诸侯间战略联动",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "周郑交恶",
+      "type": "事件",
+      "attributes": {
+        "time": "周桓王即位三年（伐宋前）",
+        "location": "洛邑（成周）",
+        "participants": [
+          "周桓王",
+          "郑庄公",
+          "祭足",
+          "周公黑肩"
+        ],
+        "cause": "郑庄公长期专权于周政，侵夺温麦、成周禾；周桓王欲削其权",
+        "process": "郑庄公入朝贺正；桓王言语讥讽赐黍米；郑受辱而归；周公黑肩私赠彩缯示好；桓王改置虢公为右卿士",
+        "result": "郑庄公彻底失去周王室信任；卿士之权被分；郑转而公然假王命行事",
+        "significance": "周王室与最强诸侯决裂的标志性事件，礼乐征伐自诸侯出成为现实",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "卿士",
+      "type": "官职",
+      "attributes": {
+        "rank": "最高卿位",
+        "duties": "辅佐周王处理王室政务、统帅王师、代表王室册命诸侯",
+        "holder": "郑庄公（左）、虢公忌父（右）",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "司马",
+      "type": "官职",
+      "attributes": {
+        "rank": "宋国最高军事长官",
+        "duties": "掌管军政、军赋、军事指挥",
+        "holder": "孔父嘉",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "右卿士",
+      "type": "官职",
+      "attributes": {
+        "rank": "周王室最高卿位之一",
+        "duties": "与左卿士共理王政，实际权重常高于左卿士",
+        "holder": "虢公忌父",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "左卿士",
+      "type": "官职",
+      "attributes": {
+        "rank": "周王室最高卿位之一",
+        "duties": "与右卿士共理王政，郑庄公时任此职但已成虚名",
+        "holder": "郑庄公",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "世子",
+      "type": "官职",
+      "attributes": {
+        "rank": "储君",
+        "duties": "监国理政，代行君权",
+        "holder": "世子忽",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "蝥弧",
+      "type": "物品",
+      "attributes": {
+        "type": "旗帜",
+        "description": "郑庄公所建大纛，上书'奉天讨罪'，象征奉王命讨伐",
+        "owner": "郑庄公",
+        "significance": "郑国发动伐宋战争的政治合法性象征",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "彤弓弧矢",
+      "type": "物品",
+      "attributes": {
+        "type": "礼器/兵器",
+        "description": "周王赏赐诸侯的仪仗兵器，此处被郑庄公悬于车以示奉王命",
+        "owner": "郑庄公",
+        "significance": "伪造王命的关键物证，用以号令诸侯",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "彩缯",
+      "type": "物品",
+      "attributes": {
+        "type": "丝织品",
+        "description": "周公黑肩私赠郑庄公的二车彩帛",
+        "owner": "郑庄公",
+        "significance": "被郑用于伪装十车'王赐'黍米，制造奉命假象",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "name": "黍米十车",
+      "type": "物品",
+      "attributes": {
+        "type": "粮食",
+        "description": "周桓王赐予郑庄公的十车黍米，含羞辱意味",
+        "owner": "郑庄公",
+        "significance": "周郑交恶的直接物证，后被郑用作政治宣传道具",
+        "first_chapter": 6,
+        "chapter": 6
+      },
+      "chapter": 6
+    }
+  ],
+  "relations": [
+    {
+      "head": "石碏",
+      "relation": "父子",
+      "tail": "石厚",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "州吁",
+      "relation": "兄弟",
+      "tail": "卫桓公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "卫桓公",
+      "relation": "兄弟",
+      "tail": "州吁",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "州吁",
+      "relation": "兄弟",
+      "tail": "公子晋",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "公子晋",
+      "relation": "兄弟",
+      "tail": "州吁",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "卫庄公",
+      "relation": "父子",
+      "tail": "州吁",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "卫庄公",
+      "relation": "父子",
+      "tail": "卫桓公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "卫庄公",
+      "relation": "父子",
+      "tail": "公子晋",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "石碏",
+      "relation": "任职于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "州吁",
+      "relation": "任职于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "石厚",
+      "relation": "任职于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "陈桓公",
+      "relation": "任职于",
+      "tail": "陈国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "子针",
+      "relation": "任职于",
+      "tail": "陈国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "右宰丑",
+      "relation": "任职于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "獳羊肩",
+      "relation": "任职于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "祭足",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "颍考叔",
+      "relation": "任职于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "石碏",
+      "relation": "辅佐",
+      "tail": "卫庄公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "石厚",
+      "relation": "辅佐",
+      "tail": "州吁",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "石碏",
+      "relation": "冤杀",
+      "tail": "石厚",
+      "attributes": {
+        "time": "",
+        "description": "石碏主动设计诱杀，非冤屈，但属大义灭亲之极端行为",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "州吁",
+      "relation": "冤杀",
+      "tail": "卫桓公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "石碏",
+      "relation": "朋友",
+      "tail": "子针",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "州吁",
+      "relation": "敌对",
+      "tail": "卫桓公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "敌对",
+      "tail": "宋国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "敌对",
+      "tail": "卫国（州吁时期）",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "陈国",
+      "relation": "同盟",
+      "tail": "卫国（州吁时期）",
+      "attributes": {
+        "time": "",
+        "description": "曾借兵助州吁伐郑",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "卫国（州吁时期）",
+      "relation": "同盟",
+      "tail": "陈国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "石碏",
+      "relation": "出生于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "州吁",
+      "relation": "出生于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "石厚",
+      "relation": "出生于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "出生于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "陈桓公",
+      "relation": "出生于",
+      "tail": "陈国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "州吁弑君之乱",
+      "relation": "发生于",
+      "tail": "卫国",
+      "attributes": {
+        "time": "卫桓公十六年",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "五国伐郑",
+      "relation": "发生于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "郑庄公十六年",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "石碏献策擒二逆",
+      "relation": "发生于",
+      "tail": "陈国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公假命伐宋",
+      "relation": "发生于",
+      "tail": "宋国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "州吁弑君之乱",
+      "relation": "导致",
+      "tail": "州吁被杀",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "州吁弑君之乱",
+      "relation": "导致",
+      "tail": "石厚被杀",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "石碏献策擒二逆",
+      "relation": "引发",
+      "tail": "州吁被杀",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "石碏献策擒二逆",
+      "relation": "引发",
+      "tail": "石厚被杀",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "五国伐郑",
+      "relation": "参与",
+      "tail": "州吁",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "五国伐郑",
+      "relation": "参与",
+      "tail": "石厚",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "五国伐郑",
+      "relation": "参与",
+      "tail": "陈桓公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "五国伐郑",
+      "relation": "参与",
+      "tail": "宋殇公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "五国伐郑",
+      "relation": "参与",
+      "tail": "蔡人",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公假命伐宋",
+      "relation": "参与",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公假命伐宋",
+      "relation": "参与",
+      "tail": "祭足",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公假命伐宋",
+      "relation": "参与",
+      "tail": "颍考叔",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公假命伐宋",
+      "relation": "参与",
+      "tail": "陈桓公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "州吁弑君之乱",
+      "relation": "参与",
+      "tail": "州吁",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "州吁弑君之乱",
+      "relation": "参与",
+      "tail": "石厚",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "州吁弑君之乱",
+      "relation": "参与",
+      "tail": "卫桓公",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "陈侯",
+      "relation": "君臣",
+      "tail": "公子佗",
+      "attributes": {
+        "time": "",
+        "description": "公子佗为陈侯之子，奉命报聘郑国",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "祭足",
+      "attributes": {
+        "time": "",
+        "description": "祭足为郑庄公首席卿士与谋臣",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "颍考叔",
+      "attributes": {
+        "time": "",
+        "description": "颍考叔为郑庄公大夫，参与伐宋",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "公子吕",
+      "attributes": {
+        "time": "",
+        "description": "公子吕为郑庄公将领，参与伐宋并接应",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "高渠弥",
+      "attributes": {
+        "time": "",
+        "description": "高渠弥为郑庄公将领，参与伐宋并接应",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "公孙阏",
+      "attributes": {
+        "time": "",
+        "description": "公孙阏为郑庄公将领，攻破防城",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "君臣",
+      "tail": "世子忽",
+      "attributes": {
+        "time": "",
+        "description": "世子忽为郑庄公之子，监国守荥阳",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "宋殇公",
+      "relation": "君臣",
+      "tail": "孔父嘉",
+      "attributes": {
+        "time": "",
+        "description": "孔父嘉为宋殇公司马，献策袭郑",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "卫宣公",
+      "relation": "君臣",
+      "tail": "右宰丑",
+      "attributes": {
+        "time": "",
+        "description": "右宰丑为卫宣公所遣将领",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "齐僖公",
+      "relation": "君臣",
+      "tail": "夷仲年",
+      "attributes": {
+        "time": "",
+        "description": "夷仲年为齐僖公之弟，率军助郑伐宋",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "鲁隐公",
+      "relation": "君臣",
+      "tail": "公子翚",
+      "attributes": {
+        "time": "",
+        "description": "公子翚为鲁隐公之臣，率军助郑伐宋",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "周桓王",
+      "relation": "君臣",
+      "tail": "周公黑肩",
+      "attributes": {
+        "time": "",
+        "description": "周公黑肩为周桓王卿士",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "周桓王",
+      "relation": "君臣",
+      "tail": "虢公忌父",
+      "attributes": {
+        "time": "",
+        "description": "虢公忌父被周桓王任命为右卿士",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "周桓王",
+      "relation": "君臣",
+      "tail": "郑庄公",
+      "attributes": {
+        "time": "",
+        "description": "郑庄公原为周王室左卿士",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "周公黑肩",
+      "relation": "辅佐",
+      "tail": "克",
+      "attributes": {
+        "time": "",
+        "description": "周公黑肩受周桓王托付辅翼王子克",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "父子",
+      "tail": "世子忽",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "周桓王",
+      "relation": "父子",
+      "tail": "沱",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "周桓王",
+      "relation": "父子",
+      "tail": "克",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "陈国",
+      "relation": "同盟",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "陈郑两国因郑修好而和好",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑国",
+      "relation": "敌对",
+      "tail": "宋国",
+      "attributes": {
+        "time": "",
+        "description": "郑以王命为由伐宋",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑国",
+      "relation": "敌对",
+      "tail": "卫国",
+      "attributes": {
+        "time": "",
+        "description": "卫受宋赂袭郑，郑卫交战",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "宋国",
+      "relation": "同盟",
+      "tail": "卫国",
+      "attributes": {
+        "time": "",
+        "description": "宋卫密谋并联合袭郑",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "宋国",
+      "relation": "同盟",
+      "tail": "齐国",
+      "attributes": {
+        "time": "",
+        "description": "宋齐在瓦屋会盟",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "齐国",
+      "relation": "同盟",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "",
+        "description": "齐鲁世为婚姻，政治同盟",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑国",
+      "relation": "同盟",
+      "tail": "齐国",
+      "attributes": {
+        "time": "",
+        "description": "郑齐联合伐宋",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑国",
+      "relation": "同盟",
+      "tail": "鲁国",
+      "attributes": {
+        "time": "",
+        "description": "郑鲁联合伐宋，并许以宋地",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "宋国",
+      "relation": "敌对",
+      "tail": "蔡国",
+      "attributes": {
+        "time": "",
+        "description": "蔡国未响应郑的檄召，且曾与宋共事",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "戴国",
+      "relation": "敌对",
+      "tail": "宋国",
+      "attributes": {
+        "time": "",
+        "description": "宋卫联军假道攻戴，戴人闭门拒之",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "戴国",
+      "relation": "敌对",
+      "tail": "卫国",
+      "attributes": {
+        "time": "",
+        "description": "卫军参与攻戴",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "参与",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "祭足",
+      "relation": "参与",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "颍考叔",
+      "relation": "参与",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "公子翚",
+      "relation": "参与",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "夷仲年",
+      "relation": "参与",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "公孙阏",
+      "relation": "参与",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "宋殇公",
+      "relation": "参与",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "孔父嘉",
+      "relation": "参与",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "宋殇公",
+      "relation": "参与",
+      "tail": "瓦屋之盟",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "卫宣公",
+      "relation": "参与",
+      "tail": "瓦屋之盟",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "齐僖公",
+      "relation": "参与",
+      "tail": "瓦屋之盟",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "孔父嘉",
+      "relation": "参与",
+      "tail": "袭郑之役",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "右宰丑",
+      "relation": "参与",
+      "tail": "袭郑之役",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "世子忽",
+      "relation": "参与",
+      "tail": "袭郑之役",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "祭足",
+      "relation": "参与",
+      "tail": "袭郑之役",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "参与",
+      "tail": "周郑交恶",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "周桓王",
+      "relation": "参与",
+      "tail": "周郑交恶",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "周公黑肩",
+      "relation": "参与",
+      "tail": "周郑交恶",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "虢公忌父",
+      "relation": "参与",
+      "tail": "周郑交恶",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "郑庄公",
+      "relation": "发生于",
+      "tail": "洛邑",
+      "attributes": {
+        "time": "",
+        "description": "郑庄公入周朝见发生于洛邑",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "伐宋之役",
+      "relation": "发生于",
+      "tail": "老挑",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "伐宋之役",
+      "relation": "发生于",
+      "tail": "郜城",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "伐宋之役",
+      "relation": "发生于",
+      "tail": "防城",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "袭郑之役",
+      "relation": "发生于",
+      "tail": "荥阳",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "袭郑之役",
+      "relation": "发生于",
+      "tail": "戴国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "瓦屋之盟",
+      "relation": "发生于",
+      "tail": "瓦屋",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "周郑交恶",
+      "relation": "发生于",
+      "tail": "洛邑",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "宋殇公",
+      "relation": "出生于",
+      "tail": "宋国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "周桓王",
+      "relation": "出生于",
+      "tail": "周王室",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "颍考叔",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "祭足",
+      "relation": "居住于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "蝥弧",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "彤弓弧矢",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "彩缯",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "黍米十车",
+      "relation": "属于",
+      "tail": "郑国",
+      "attributes": {
+        "time": "",
+        "description": "",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "伐宋之役",
+      "relation": "导致",
+      "tail": "袭郑之役",
+      "attributes": {
+        "time": "",
+        "description": "宋为解伐宋之围而发动袭郑",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "周郑交恶",
+      "relation": "导致",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "",
+        "description": "郑失周信，转而假王命扩张",
+        "chapter": 6
+      },
+      "chapter": 6
+    },
+    {
+      "head": "瓦屋之盟",
+      "relation": "引发",
+      "tail": "伐宋之役",
+      "attributes": {
+        "time": "",
+        "description": "郑庄公缺席致盟约破裂，加速军事行动",
+        "chapter": 6
+      },
+      "chapter": 6
+    }
+  ]
+}

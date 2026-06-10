@@ -1,0 +1,980 @@
+{
+  "chapter": 27,
+  "chapter_name": "第二十七回",
+  "entities": [
+    {
+      "name": "晋献公",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "献公",
+          "君"
+        ],
+        "title": "晋国国君",
+        "gender": "男",
+        "description": "晋武公之子，春秋时期晋国第十九任国君，好色多疑，宠信骊姬，废嫡立庶，致晋国内乱开端。",
+        "family": {
+          "father": "晋武公",
+          "spouse": [
+            "齐姜",
+            "骊姬"
+          ],
+          "children": [
+            "申生",
+            "重耳",
+            "夷吾",
+            "奚齐",
+            "卓子"
+          ]
+        },
+        "faction": "骊姬集团（晚期）",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "申生",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "世子",
+          "太子",
+          "曲沃主"
+        ],
+        "title": "晋国太子",
+        "gender": "男",
+        "description": "晋献公与齐姜所生嫡长子，仁孝守礼，封于曲沃，深得民心，为骊姬集团首要清除目标。",
+        "family": {
+          "father": "晋献公",
+          "mother": "齐姜",
+          "siblings": [
+            "重耳",
+            "夷吾",
+            "奚齐",
+            "卓子"
+          ]
+        },
+        "faction": "传统宗法派（以里克、丕郑父、狐突为代表）",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "骊姬",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "夫人",
+          "骊戎之女"
+        ],
+        "title": "晋献公夫人",
+        "gender": "女",
+        "description": "骊戎国君之女，美貌善谋，工于心计，为立己子奚齐为嗣，系统构陷太子申生，主导‘三罪构陷’（戏母、弑父、毒胙）。",
+        "family": {
+          "spouse": "晋献公",
+          "children": [
+            "奚齐",
+            "卓子"
+          ]
+        },
+        "faction": "骊姬集团（核心）",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "优施",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "优人",
+          "中大夫"
+        ],
+        "title": "晋国优伶（宫廷艺人），后得宠为中大夫",
+        "gender": "男",
+        "description": "骊姬心腹，精通音律与心理操控，以《暇豫》歌讽喻‘菀枯’，成功策反里克中立，是构陷行动关键执行者。",
+        "family": {},
+        "faction": "骊姬集团（核心执行层）",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "里克",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "大夫",
+          "里大夫"
+        ],
+        "title": "晋国上卿、大将",
+        "gender": "男",
+        "description": "功勋卓著（灭虞虢），申生重要支持者；经优施诱导后选择‘中立’，客观上加速申生孤立，后参与迎立惠公、诛杀奚齐。",
+        "family": {
+          "wife": "孟"
+        },
+        "faction": "原属申生派，后转为骑墙派（文本中明确‘中立’）",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "荀息",
+      "type": "人物",
+      "attributes": {
+        "alias": [],
+        "title": "晋国大夫、太傅",
+        "gender": "男",
+        "description": "以‘一璧一马’智取虞虢，深得献公信任；被骊姬拉拢为奚齐、卓子之傅，成为新储君集团理论支柱。",
+        "family": {},
+        "faction": "骊姬集团（智囊层）",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "丕郑父",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "大夫丕郑父"
+        ],
+        "title": "晋国大夫",
+        "gender": "男",
+        "description": "清醒的政治家，力劝里克不可中立，主张积极营救申生；后因反对奚齐继位被献公所忌。",
+        "family": {},
+        "faction": "申生派（务实派）",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "狐突",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "伯氏",
+          "太师"
+        ],
+        "title": "晋国太师、重臣",
+        "gender": "男",
+        "description": "申生太傅杜原款之师，德高望重，闭门不出却密切关注政局；密遣人报信予申生，体现其忠贞与政治远见。",
+        "family": {},
+        "faction": "申生派（元老派）",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "杜原款",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "太傅"
+        ],
+        "title": "晋国太子太傅",
+        "gender": "男",
+        "description": "申生首席辅臣，力劝申生申辩、出奔，申生死后慷慨陈词揭露毒胙阴谋，被骊姬下令锤杀。",
+        "family": {},
+        "faction": "申生派（核心辅臣）",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "东关五",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "大夫东关五"
+        ],
+        "title": "晋国将军",
+        "gender": "男",
+        "description": "骊姬党羽，奉命率军讨伐曲沃，执行对申生的军事围剿。",
+        "family": {},
+        "faction": "骊姬集团（军事执行层）",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "梁五",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "大夫梁五"
+        ],
+        "title": "晋国将军",
+        "gender": "男",
+        "description": "东关五副将，同为骊姬亲信，参与曲沃军事行动。",
+        "family": {},
+        "faction": "骊姬集团（军事执行层）",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "孟",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "里克内子"
+        ],
+        "title": "里克之妻",
+        "gender": "女",
+        "description": "在优施设宴中出席，赐酒肉予优施，见证《暇豫》歌讽喻全过程。",
+        "family": {
+          "spouse": "里克"
+        },
+        "faction": {},
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "齐姜",
+      "type": "人物",
+      "attributes": {
+        "alias": [
+          "申生之母",
+          "故夫人"
+        ],
+        "title": "晋献公原配夫人",
+        "gender": "女",
+        "description": "申生生母，已故；其神主祠在曲沃，成为骊姬构陷申生‘不孝’与‘毒胙’的关键道具。",
+        "family": {
+          "son": "申生",
+          "husband": "晋献公"
+        },
+        "faction": "已故，象征正统宗法",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "晋国",
+      "type": "国家",
+      "attributes": {
+        "name": "晋",
+        "ruler": "晋献公",
+        "capital": "绛",
+        "description": "春秋五霸之一，此时处于扩张期（并虞、虢），但因储位之争陷入内乱前夜。",
+        "status": "强盛但政局不稳",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "曲沃",
+      "type": "地点",
+      "attributes": {
+        "name": "曲沃",
+        "type": "封邑/别都",
+        "location": "晋国南部，近绛都",
+        "description": "晋国宗庙所在、旧都，申生封地，政治地位崇高，有齐姜别祠。",
+        "significance": "宗法正统象征，申生势力根基，骊姬构陷的核心地理坐标",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "绛",
+      "type": "地点",
+      "attributes": {
+        "name": "绛",
+        "type": "都城",
+        "location": "今山西翼城东南",
+        "description": "晋献公时期晋国正式都城，政治中枢，骊姬宫室、朝堂、毒胙事发地。",
+        "significance": "权力中心，构陷事件主要发生地",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "囿",
+      "type": "地点",
+      "attributes": {
+        "name": "囿",
+        "type": "皇家苑囿",
+        "location": "绛都近郊",
+        "description": "晋献公游猎、观景之所，骊姬设计‘蜜涂发引蜂蝶—申生挥袖’场景，制造调戏假象。",
+        "significance": "空间构陷关键场景，视觉诬陷实施地",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "翟桓",
+      "type": "地点",
+      "attributes": {
+        "name": "翟桓",
+        "type": "田猎地",
+        "location": "晋国西北边境",
+        "description": "晋献公出田之地，其离宫期间为骊姬伪造‘齐姜托梦’提供时间窗口。",
+        "significance": "时间-空间双重操纵支点",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "齐姜别祠",
+      "type": "地点",
+      "attributes": {
+        "name": "齐姜别祠",
+        "type": "宗庙祠堂",
+        "location": "曲沃",
+        "description": "供奉已故夫人齐姜的专祠，申生依礼祭祀，成为骊姬嫁祸‘毒胙’的宗教合法性外衣。",
+        "significance": "礼制工具化典型，伪神圣性来源",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "骊姬构陷申生事件",
+      "type": "事件",
+      "attributes": {
+        "name": "骊姬构陷申生事件",
+        "time": "晋献公晚年（约前656年）",
+        "location": [
+          "绛",
+          "囿",
+          "曲沃",
+          "齐姜别祠"
+        ],
+        "participants": [
+          "骊姬",
+          "优施",
+          "晋献公",
+          "申生",
+          "里克",
+          "丕郑父",
+          "狐突",
+          "杜原款",
+          "东关五",
+          "梁五"
+        ],
+        "cause": "骊姬欲立己子奚齐为嗣，消除申生威胁；利用献公多疑、好色、厌老心理。",
+        "process": "① 优施以《暇豫》歌策反里克中立；② 骊姬召申生宴饮、游囿诬其调戏；③ 伪造齐姜托梦，诱申生祭母，毒其胙肉献于献公。",
+        "result": "申生自缢于曲沃；杜原款被锤杀；里克、丕郑父等大臣噤声；奚齐确立为储君。",
+        "significance": "标志晋国宗法制度崩溃起点，引发‘骊姬之乱’，直接导致重耳、夷吾出亡，奠定晋文公霸业历史前提",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "优施讽喻《暇豫》歌事件",
+      "type": "事件",
+      "attributes": {
+        "name": "优施讽喻《暇豫》歌事件",
+        "time": "构陷初期（申生被召入绛前）",
+        "location": "里克府邸",
+        "participants": [
+          "优施",
+          "里克",
+          "孟"
+        ],
+        "cause": "骊姬需瓦解申生政治同盟，首选动摇里克。",
+        "process": "优施携特羊之飨赴里克家，酒酣起舞，歌《暇豫》，以‘菀（繁茂）’喻申生母子得势，‘枯（枯槁）’喻失势将祸，暗示申生危在旦夕。",
+        "result": "里克彻夜难眠，次日称足疾不朝，实质放弃干预，申生彻底孤立。",
+        "significance": "心理战典范，以文艺隐喻完成政治策反，暴露晋国高层道德溃败",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "毒胙嫁祸事件",
+      "type": "事件",
+      "attributes": {
+        "name": "毒胙嫁祸事件",
+        "time": "晋献公田猎返宫当日",
+        "location": "绛宫",
+        "participants": [
+          "骊姬",
+          "晋献公",
+          "申生",
+          "小内侍",
+          "犬"
+        ],
+        "cause": "完成对申生‘弑君’罪名的物证构建。",
+        "process": "骊姬将鸩酒、毒肉献于献公，当众试毒（沥地坟起、犬死、内侍七窍流血），伪作悲愤状控诉申生弑父。",
+        "result": "献公暴怒，决意诛申生；群臣慑服，无人敢言；申生闻讯自尽。",
+        "significance": "礼制性犯罪（祭胙）被武器化，暴露宗法礼器沦为政治凶器",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "申生自缢事件",
+      "type": "事件",
+      "attributes": {
+        "name": "申生自缢事件",
+        "time": "毒胙事件次日",
+        "location": "曲沃",
+        "participants": [
+          "申生",
+          "杜原款",
+          "狐突（间接）"
+        ],
+        "cause": "申生拒绝‘逃死’‘恶君’‘彰父恶’，坚守‘仁不恶君，智不重困，勇不逃死’儒家式伦理准则。",
+        "process": "申生留书致狐突，北向再拜，自缢；东关五兵至仅执杜原款。",
+        "result": "申生成为宗法悲剧符号；杜原款就义明志；骊姬集团表面胜利。",
+        "significance": "中国早期士人精神标杆事件，深刻影响后世忠臣叙事范式",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "特羊之飨",
+      "type": "物品",
+      "attributes": {
+        "name": "特羊之飨",
+        "type": "宴飨礼器/食品",
+        "description": "古代隆重宴席，以整只公羊（特羊）为最高规格祭品/待客之礼；骊姬代优施备此，凸显其事之郑重与阴谋之精密。",
+        "owner": "骊姬（筹备）、优施（使用）",
+        "significance": "礼制表象下的政治陷阱载体，‘飨’字暗含‘享’（占有）与‘飨’（献祭）双重暴力",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "《暇豫》歌",
+      "type": "物品",
+      "attributes": {
+        "name": "《暇豫》歌",
+        "type": "乐歌/政治隐喻文本",
+        "description": "优施所作讽喻歌，以‘菀枯’比喻政治势力兴衰，直指申生母子危局，是全文最精炼的政治预言。",
+        "owner": "优施",
+        "significance": "中国最早载于小说的‘政治歌谣’，开创以文艺实施政治策反的叙事传统",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "胙",
+      "type": "物品",
+      "attributes": {
+        "name": "胙",
+        "type": "祭祀供品（祭肉）",
+        "description": "申生祭齐姜后所余祭肉，按礼须献于国君；骊姬将其毒化，成为构陷‘弑君’的核心物证。",
+        "owner": "申生（制备）、骊姬（投毒）、晋献公（受献）",
+        "significance": "宗法礼器异化为政治凶器的典型，‘胙’字本义‘福佑’，此处反讽为‘灾祸’",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "鸩酒",
+      "type": "物品",
+      "attributes": {
+        "name": "鸩酒",
+        "type": "毒药",
+        "description": "以鸩鸟羽毛浸泡的烈性毒酒，骊姬用于毒胙事件中测试与栽赃，象征极致阴毒。",
+        "owner": "骊姬",
+        "significance": "先秦顶级毒物符号，强化骊姬‘妖妇’形象的历史建构",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "铜锤",
+      "type": "物品",
+      "attributes": {
+        "name": "铜锤",
+        "type": "刑具/武器",
+        "description": "献公命力士所持，击碎杜原款头颅，执行对直言者的肉体消灭。",
+        "owner": "晋献公（下令）、力士（执行）",
+        "significance": "王权暴力具象化，与‘礼乐’形成尖锐对照",
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "上卿",
+      "type": "官职",
+      "attributes": {
+        "name": "上卿",
+        "rank": "最高爵位（一等）",
+        "duties": "辅佐国君、统帅军队、主持朝政",
+        "holder": [
+          "里克"
+        ],
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "太傅",
+      "type": "官职",
+      "attributes": {
+        "name": "太傅",
+        "rank": "三公级（辅导储君）",
+        "duties": "教导太子德行、学问、治国之道，监护其成长",
+        "holder": [
+          "杜原款",
+          "荀息（后为奚齐、卓子）"
+        ],
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "中大夫",
+      "type": "官职",
+      "attributes": {
+        "name": "中大夫",
+        "rank": "中级贵族官职（位列卿大夫之间）",
+        "duties": "侍奉君主、参与议政、执行王命",
+        "holder": [
+          "优施"
+        ],
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "name": "将军",
+      "type": "官职",
+      "attributes": {
+        "name": "将军",
+        "rank": "军事统帅（非固定常设，战时任命）",
+        "duties": "统兵征伐、镇守边邑",
+        "holder": [
+          "东关五",
+          "梁五"
+        ],
+        "first_chapter": 27,
+        "chapter": 27
+      },
+      "chapter": 27
+    }
+  ],
+  "relations": [
+    {
+      "head": "骊姬",
+      "relation": "夫妻",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "献公晚年",
+        "description": "骊姬为献公夫人，专宠后宫",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "申生",
+      "relation": "父子",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "申生在世时",
+        "description": "申生为献公与齐姜所生嫡子",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "申生",
+      "relation": "母子",
+      "tail": "齐姜",
+      "attributes": {
+        "time": "申生幼年至齐姜卒",
+        "description": "齐姜为申生生母，早卒",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "奚齐",
+      "relation": "父子",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "献公晚年",
+        "description": "骊姬所生，献公欲立为嗣",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "卓子",
+      "relation": "父子",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "献公晚年",
+        "description": "骊姬所生，与奚齐同为构陷申生受益者",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "里克",
+      "relation": "朋友",
+      "tail": "丕郑父",
+      "attributes": {
+        "time": "构陷期间",
+        "description": "二人同为申生支持者，密议对策",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "里克",
+      "relation": "朋友",
+      "tail": "狐突",
+      "attributes": {
+        "time": "申生死后",
+        "description": "狐突密报申生，里克称疾不朝，存在政治默契",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "里克",
+      "relation": "辅佐",
+      "tail": "申生",
+      "attributes": {
+        "time": "申生为太子时",
+        "description": "里克功高位重，为申生重要政治依靠",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "荀息",
+      "relation": "辅佐",
+      "tail": "奚齐",
+      "attributes": {
+        "time": "骊姬得势后",
+        "description": "献公命荀息为奚齐、卓子之傅",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "荀息",
+      "relation": "任职于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "献公时期",
+        "description": "以智取虞虢闻名，任大夫",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "优施",
+      "relation": "任职于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "献公晚年",
+        "description": "由优伶擢升为中大夫",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "里克",
+      "relation": "任职于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "献公时期",
+        "description": "上卿，灭虞虢主将",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "杜原款",
+      "relation": "任职于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "申生为太子时",
+        "description": "太子太傅",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "东关五",
+      "relation": "任职于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "构陷后期",
+        "description": "奉命讨伐曲沃的将军",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "梁五",
+      "relation": "任职于",
+      "tail": "晋国",
+      "attributes": {
+        "time": "构陷后期",
+        "description": "东关五副将",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "申生",
+      "relation": "居住于",
+      "tail": "曲沃",
+      "attributes": {
+        "time": "为太子时",
+        "description": "封地，政治基地",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "晋献公",
+      "relation": "居住于",
+      "tail": "绛",
+      "attributes": {
+        "time": "在位期间",
+        "description": "晋国都城",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "齐姜别祠",
+      "relation": "属于",
+      "tail": "曲沃",
+      "attributes": {
+        "time": "申生在世时",
+        "description": "建于申生封地，供奉其母",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "骊姬构陷申生事件",
+      "relation": "参与",
+      "tail": "骊姬",
+      "attributes": {
+        "time": "全过程",
+        "description": "主谋",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "骊姬构陷申生事件",
+      "relation": "参与",
+      "tail": "优施",
+      "attributes": {
+        "time": "全过程",
+        "description": "核心执行者",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "骊姬构陷申生事件",
+      "relation": "参与",
+      "tail": "晋献公",
+      "attributes": {
+        "time": "决策与执行",
+        "description": "被利用的最高权力者",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "骊姬构陷申生事件",
+      "relation": "参与",
+      "tail": "申生",
+      "attributes": {
+        "time": "被动卷入",
+        "description": "受害者",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "优施讽喻《暇豫》歌事件",
+      "relation": "发生于",
+      "tail": "里克府邸",
+      "attributes": {
+        "time": "构陷初期",
+        "description": "优施设宴地点",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "毒胙嫁祸事件",
+      "relation": "发生于",
+      "tail": "绛宫",
+      "attributes": {
+        "time": "献公返宫日",
+        "description": "试毒、哭诉、定罪现场",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "申生自缢事件",
+      "relation": "发生于",
+      "tail": "曲沃",
+      "attributes": {
+        "time": "毒胙次日",
+        "description": "申生封地，最终殉节地",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "申生",
+      "relation": "出生于",
+      "tail": "曲沃",
+      "attributes": {
+        "time": "出生时",
+        "description": "按周代惯例，太子生于都城或封邑，申生长期居曲沃，视为出生地",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "骊姬",
+      "relation": "敌对",
+      "tail": "申生",
+      "attributes": {
+        "time": "献公晚年",
+        "description": "根本利益冲突：储位之争",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "骊姬",
+      "relation": "敌对",
+      "tail": "里克",
+      "attributes": {
+        "time": "构陷前期",
+        "description": "骊姬视里克为最大障碍",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "里克",
+      "relation": "敌对",
+      "tail": "东关五",
+      "attributes": {
+        "time": "曲沃讨伐时",
+        "description": "政治阵营对立",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "优施",
+      "relation": "辅佐",
+      "tail": "骊姬",
+      "attributes": {
+        "time": "全程",
+        "description": "骊姬首席谋士",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "骊姬",
+      "relation": "冤杀",
+      "tail": "杜原款",
+      "attributes": {
+        "time": "申生死后",
+        "description": "骊姬屏后急呼，令献公杀之",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "晋献公",
+      "relation": "冤杀",
+      "tail": "申生",
+      "attributes": {
+        "time": "申生自缢后",
+        "description": "虽未亲手杀，但下诏讨伐致其死，负终极责任",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "骊姬",
+      "relation": "导致",
+      "tail": "申生自缢事件",
+      "attributes": {
+        "time": "构陷完成时",
+        "description": "直接因果：三步构陷逼申生绝路",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "优施讽喻《暇豫》歌事件",
+      "relation": "引发",
+      "tail": "里克中立",
+      "attributes": {
+        "time": "歌后当夜",
+        "description": "里克彻夜思虑，次日称疾不朝",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "毒胙嫁祸事件",
+      "relation": "导致",
+      "tail": "申生自缢事件",
+      "attributes": {
+        "time": "事件次日",
+        "description": "申生闻讯后决意赴死",
+        "chapter": 27
+      },
+      "chapter": 27
+    },
+    {
+      "head": "里克",
+      "relation": "中立而两无所为",
+      "tail": "申生",
+      "attributes": {
+        "time": "构陷中期",
+        "description": "里克自述策略，客观致申生孤立无援",
+        "chapter": 27
+      },
+      "chapter": 27
+    }
+  ]
+}
